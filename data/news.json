@@ -1,9 +1,18 @@
 {
-  "updated_at": "2026-11-28 19:36:37 +0700",
-  "total": 25,
+  "updated_at": "2026-11-29 03:41:04 +0700",
+  "total": 24,
   "items": [
     {
       "id": 1,
+      "title": "Tin nóng bóng đá 28.11: Quang Hải chưa chính thức chia tay đội tuyển Việt Nam",
+      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2811-quang-hai-chua-chinh-thuc-chia-tay-doi-tuyen-viet-nam-1808203.ldo",
+      "date": "Saturday, 28 November 2026 18:30:00 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 2,
       "title": "Sử dụng trung vệ đang gây tranh cãi, Chelsea thua trận thứ 3 liên tiếp ở Premier League",
       "link": "https://tuoitre.vn/su-dung-trung-ve-dang-gay-tranh-cai-chelsea-thua-tran-thu-3-lien-tiep-o-premier-league-100261128061559108.htm",
       "date": "11/28/2026 6:29:00 AM",
@@ -12,7 +21,16 @@
       "content": "Rạng sáng 28-11, Chelsea đã để thua Nottingham 2-3 trên sân khách, ở trận đấu sớm vòng 12 Giải ngoại hạng Anh (Premier League)."
     },
     {
-      "id": 2,
+      "id": 3,
+      "title": "Bảng xếp hạng mới nhất V-League: HAGL thoát đáy ngoạn mục, Hà Nội bứt phá thần tốc",
+      "link": "https://thanhnien.vn/bang-xep-hang-moi-nhat-v-league-hagl-thoat-day-ngoan-muc-ha-noi-but-pha-than-toc-185261128202150178.htm",
+      "date": "Sat, 28 Nov 26 21:22:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/ho-thanh-minh-minh-tu-17958753883671210653737-0-0-1600-2560-crop-17958754424391920554365-0-0-1047-2000-crop-179587546101559130116.jpg",
+      "content": "Bảng xếp hạng mới nhất V-League 2026 - 2027 ở vòng 9 chứng kiến HAGL và CLB Hà Nội cùng bứt lên sau những cuộc lội ngược dòng ngoạn mục trước CLB CA TP.HCM và CLB Hà Tĩnh."
+    },
+    {
+      "id": 4,
       "title": "Bố Chu Ngọc Nguyễn Lực: Vỡ òa khi con trai ghi bàn cho U.17 Việt Nam tại World Cup",
       "link": "https://thanhnien.vn/bo-chu-ngoc-nguyen-luc-vo-oa-khi-con-trai-ghi-ban-cho-u17-viet-nam-tai-world-cup-185261128113845303.htm",
       "date": "Sat, 28 Nov 26 12:05:00 +0700",
@@ -21,7 +39,34 @@
       "content": "Sau hành trình tại U.17 World Cup 2026, các cầu thủ U.17 Việt Nam đã hạ cánh xuống sân bay Nội Bài trong vòng tay chờ đón của gia đình."
     },
     {
-      "id": 3,
+      "id": 5,
+      "title": "Dự đoán tỷ số V-League hôm nay: Thanh Hóa thắng CLB TP.Đồng Nai, Thể Công Viettel và Hải Phòng chia điểm",
+      "link": "https://thanhnien.vn/du-doan-ty-so-v-league-hom-nay-thanh-hoa-thang-clb-tpdong-nai-the-cong-viettel-va-hai-phong-chia-diem-18526112822271422.htm",
+      "date": "Sun, 29 Nov 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/6-23-1920x1280-1795879233197932529507-81-0-1086-1920-crop-179587936113920480956.jpg",
+      "content": "Vòng 9 V-League 2026-2027 khép lại với 2 trận đấu hấp dẫn trong ngày 29.11. CLB Thanh Hóa có cơ hội giành 3 điểm khi đón tiếp đội cuối bảng TP.Đồng Nai. Trong khi đó, CLB Thể Công Viettel được dự báo sẽ có trận đấu không hề dễ dàng khi làm khách của Hải Phòng."
+    },
+    {
+      "id": 6,
+      "title": "Chờ đợi gì ở Ban Chấp hành VFF khóa X, đại hội nhiệm kỳ dời sang ngày nào?",
+      "link": "https://thanhnien.vn/cho-doi-gi-o-ban-chap-hanh-vff-khoa-x-dai-hoi-nhiem-ky-doi-sang-ngay-nao-185261128212011938.htm",
+      "date": "Sun, 29 Nov 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/22a1-179587542492857986411-0-0-640-1024-crop-1795875439644702720184.jpg",
+      "content": "Liên đoàn Bóng đá VN (VFF) giai đoạn 2022 - 2026 đã hoàn thành sứ mệnh xây dựng nền tảng cho các cấp độ đội tuyển quốc gia, qua đó để lại trọng trách bồi đắp và nâng tầm bóng đá nước nhà lên đẳng cấp châu Á cho Ban Chấp hành khóa X (2027 - 2031)."
+    },
+    {
+      "id": 7,
+      "title": "Cầu thủ dân tộc Tà Ôi 'giải cứu' Hà Nội FC ở V-League",
+      "link": "https://vnexpress.net/cau-thu-dan-toc-ta-oi-giai-cuu-ha-noi-fc-o-v-league-5150097.html",
+      "date": "Sat, 28 Nov 2026 22:41:10 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/28/16_1795877365-1795880275.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jzm_NV4MwYqQM-WXLP7Hjw",
+      "content": "Hà Nội- Trong thế bị dẫn bàn và chơi thiếu người, tiền đạo dân tộc Tà Ôi Hồ Thanh Minh tỏa sáng giúp Hà Nội FC thắng ngược 2-1 ở vòng 9 V-League 2026-2027 tối 28/11."
+    },
+    {
+      "id": 8,
       "title": "NÓNG: Chelsea đạt thoả thuận chiêu mộ sao 17 tuổi ngay lập tức - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPek4yZ0NnQmJldDFoMnBNNW9MMk1rMDVYa1BEN1hsWERWSDN6N1hOWDlmY1pBY3VZYW03ZTQ3M3hZRDZQMFgzNEI1QVV0Nm9BZHhqSDVCeVdyMkplcTBMd1pHY0F1Z3hDdXF0VE1LNHFwS1c0V0I2eFZsTUx6RnhZdk4tZmlXdGdXdHZyT0pLX2N4X2pqZEJHVlVFSklZOTQ5SDVHVHFENA?oc=5",
       "date": "Sat, 28 Nov 2026 08:32:00 GMT",
@@ -30,7 +75,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 4,
+      "id": 9,
       "title": "Đừng để U.17 Việt Nam chơi vơi giữa giấc mơ World Cup",
       "link": "https://thanhnien.vn/dung-de-u17-viet-nam-choi-voi-giua-giac-mo-world-cup-185261128125144822.htm",
       "date": "Sat, 28 Nov 26 14:17:00 +0700",
@@ -39,25 +84,7 @@
       "content": "Tiềm năng của U.17 Việt Nam sẽ bị lãng phí, nếu bóng đá nước nhà không có bệ đỡ đủ tốt để phát huy hết những gì lứa cầu thủ này có."
     },
     {
-      "id": 5,
-      "title": "Con trai của Ronaldo lập cú đúp, cổ vũ bố chinh phục cột mốc 1.000 bàn",
-      "link": "https://laodong.vn/the-thao/con-trai-cua-ronaldo-lap-cu-dup-co-vu-bo-chinh-phuc-cot-moc-1000-ban-1808083.ldo",
-      "date": "Saturday, 28 November 2026 15:32:30 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": ""
-    },
-    {
-      "id": 6,
-      "title": "Con trai Ronaldo ghi cú đúp, cổ vũ bố hướng tới cột mốc 1.000 bàn",
-      "link": "https://vnexpress.net/con-trai-ronaldo-ghi-cu-dup-co-vu-bo-huong-toi-cot-moc-1-000-ban-5149980.html",
-      "date": "Sat, 28 Nov 2026 13:44:07 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/28/large-1795848078-1416-1795848103.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6512V-Kj9_a5cnmxeLFY9A",
-      "content": "Arab Saudi- Cristiano Ronaldo Junior ghi hai bàn, trong đó có một từ sút phạt, giúp Al Nassr hòa Al Ittihad 2-2 ở giải U17 Arab Saudi ngày 27/11."
-    },
-    {
-      "id": 7,
+      "id": 10,
       "title": "Chelsea khủng hoảng, Xabi Alonso thừa nhận sự thật đáng lo",
       "link": "https://laodong.vn/bong-da-quoc-te/chelsea-khung-hoang-xabi-alonso-thua-nhan-su-that-dang-lo-1807791.ldo",
       "date": "Saturday, 28 November 2026 07:38:21 +07:00",
@@ -66,34 +93,88 @@
       "content": ""
     },
     {
-      "id": 8,
-      "title": "U.17 Việt Nam không thể tạo bất ngờ, thua U.17 Mali 0-2: Chia tay World Cup với nhiều tiếc nuối",
-      "link": "https://thanhnien.vn/u17-viet-nam-khong-the-tao-bat-ngo-thua-u17-mali-0-2-chia-tay-world-cup-voi-nhieu-tiec-nuoi-185261126215132314.htm",
-      "date": "Thu, 26 Nov 26 21:53:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/26/dai-nhan-bo-lo-co-hoi-dang-tiec-17957044622681513025219-705-0-4099-6483-crop-17957045265611681280726.jpg",
-      "content": "Dù thi đấu kiên cường và giữ sạch lưới trong suốt hiệp 1, đội tuyển U.17 Việt Nam vẫn không thể tạo bất ngờ trước sức mạnh của U.17 Mali. Thất bại 0-2 ở lượt trận cuối vòng bảng khiến thầy trò HLV Cristiano Roland chính thức dừng bước tại FIFA U.17 World Cup 2026, khép lại hành trình với nhiều dấu ấn nhưng cũng không ít tiếc nuối."
-    },
-    {
-      "id": 9,
-      "title": "Man United urged to hijack Premier League rivals’ January transfer plot - talkSPORT",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlNPMFJOb2tDSnVBVWt3LUFXSmdidlhXVnJsLUlvVTJDSE1HVnBobHVhV0c5MDN1bmtOWVA3NHAwY3BZcERjY0dhMFBQcmNKQTVGbzBjR2lROW5YMWN1RjF3X2VfNDlsNmNob2JRelE5RlhqLWx2YXl1Tjk2WDdTVzVyOUszZ2djdGhlbEJNWEpIN2Y2WXoxd2JIZkx0Zw?oc=5",
-      "date": "Sat, 28 Nov 2026 08:57:46 GMT",
-      "source": "Google News EN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "Chuyển nhượng MU 27/11: Bom tấn 60 triệu Euro gật đầu; Tạm biệt nhé Rashford? - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHRmNjJJbDN1QWotT19WWG5SQ2dub3F2bWdzQWxTQ3UxTmtGNll2TENMTmR3X0o4Nmw5UUItVnV2Z2M3OTUwcFkwOURtTWlHWHp1QlNGTkpMUmRGMzlhUGgwN1JZWVJuRDQ4cVZSbU5Bc1JGZGxDTTBPMGJXbHlsT0RsZ0ZLSVptTXZyNVZNdjNINU1GNENQVlg3TEkxX016VmY0eWNFWFR5UTJzazNHNXVhajBqcWFo?oc=5",
-      "date": "Sat, 28 Nov 2026 06:45:51 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 11,
+      "title": "3 sao trẻ giải Thụy Điển có giá trị tăng vọt năm 2026 - yeuthethao.net.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUR5cGlsN0JzQzZSLUg2b3ZjdldEWFdiR1JiZzBGSTlaRVZXLXV3b2ctTG95UTRVWjhueVdvN1VDb3d5LXpNWUpYS1VMenVLVmM4c2tJTVVVZzM1U1I4a0daYmgxeENGNHVfekdoUDM0M3VoQWpYOEVzdTRWSnRMOG5Pbk5WUDNHSWdvc0dXQm5NSHJzOTNJ?oc=5",
+      "date": "Sat, 28 Nov 2026 15:58:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 12,
+      "title": "Tin bóng đá tối 28/11: Một ngôi sao sẵn sàng rời Arsenal vào tháng 1 - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYU5uWW4tZUtHSzEzZlR5TjEwYnlIMDlramx4ZHZGQUtYc01mZ21zazZESFd5ZHlOY0FpZVhESS1TSGcxNVNuUjMtbFJ4T0lhYjdSYjBzOVBnaDdObmRHMnNEeEo5dU9UeWJIbjZzUVA3WERKdDFYRVhERTlhNWFBeS1Ieml3NVRFOFFoVlNpb2FfQUVXa01DR0dOT0tzMmFYYVJOWk9sYzM3OHNMZFRmSE81MUM?oc=5",
+      "date": "Sat, 28 Nov 2026 15:33:52 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 13,
+      "title": "Al-Nassr thắng tối thiểu Al Hazem, Ronaldo tiếc nuối với cú sút trúng xà",
+      "link": "https://laodong.vn/the-thao/al-nassr-thang-toi-thieu-al-hazem-ronaldo-tiec-nuoi-voi-cu-sut-trung-xa-1808288.ldo",
+      "date": "Saturday, 28 November 2026 22:01:48 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": ""
+    },
+    {
+      "id": 14,
+      "title": "Europe-chasing Leeds can 'dream big' - Farke",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 28 Nov 2026 17:23:45 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5dd9/live/9a30f700-eb4f-11f1-99a1-253766e7ad8b.jpg",
+      "content": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003."
+    },
+    {
+      "id": 15,
+      "title": "Lịch thi đấu chi tiết vòng 32 đội U.17 World Cup: Đá giờ đẹp, xem kênh nào?",
+      "link": "https://thanhnien.vn/lich-thi-dau-chi-tiet-vong-32-doi-u17-world-cup-da-gio-dep-xem-kenh-nao-185261128132556587.htm",
+      "date": "Sun, 29 Nov 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/lich-thi-dau-1-1795846099808952165153-189-0-1529-2560-crop-17958466341341849614692.png",
+      "content": "Vòng bảng U.17 World Cup 2026 đã khép lại, xác định đầy đủ 32 đội tuyển góp mặt ở vòng knock-out. Tâm điểm vòng 1/16 là cuộc đại chiến giữa U.17 Nhật Bản và U.17 Hàn Quốc, bên cạnh những màn so tài đáng chú ý như Mexico - Argentina, Brazil - Mozambique hay Tây Ban Nha - Uzbekistan."
+    },
+    {
+      "id": 16,
+      "title": "HAGL thắng ngược dù bị dẫn hai bàn ở V-League",
+      "link": "https://vnexpress.net/hagl-thang-nguoc-du-bi-dan-hai-ban-o-v-league-5150086.html",
+      "date": "Sat, 28 Nov 2026 21:01:55 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/28/wm1-wm1-17958700540431115540748962-5748-8015-1795873984.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Cgp3cm7CjiJwm1I7JJsTTQ",
+      "content": "TP HCM- HAGL thắng CA TP HCM 4-2 ở vòng 9 để thoát nhóm cuối bảng V-League 2026-2027."
+    },
+    {
+      "id": 17,
+      "title": "CLB Đà Nẵng hòa kịch tính Bắc Ninh: HLV Lee Young-jin vẫn chưa thắng ở V-League",
+      "link": "https://thanhnien.vn/clb-da-nang-hoa-kich-tinh-bac-ninh-hlv-lee-young-jin-van-chua-thang-o-v-league-185261128194042664.htm",
+      "date": "Sat, 28 Nov 26 20:12:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/17958695843466505702847060546316g631402362146814613956adc012ce6968de3f3682125a79b111-1795870958803918437930-296-0-1636-2560-crop-1795870991018893681825.jpg",
+      "content": "CLB Bắc Ninh chia điểm với CLB Đà Nẵng, ở trận đấu thuộc vòng 9 V-League 2026-2027 diễn ra vào tối 28.11 trên sân Việt Yên."
+    },
+    {
+      "id": 18,
+      "title": "Con trai của Ronaldo lập cú đúp, cổ vũ bố chinh phục cột mốc 1.000 bàn",
+      "link": "https://laodong.vn/the-thao/con-trai-cua-ronaldo-lap-cu-dup-co-vu-bo-chinh-phuc-cot-moc-1000-ban-1808083.ldo",
+      "date": "Saturday, 28 November 2026 15:32:30 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": ""
+    },
+    {
+      "id": 19,
+      "title": "Con trai Ronaldo ghi cú đúp, cổ vũ bố hướng tới cột mốc 1.000 bàn",
+      "link": "https://vnexpress.net/con-trai-ronaldo-ghi-cu-dup-co-vu-bo-huong-toi-cot-moc-1-000-ban-5149980.html",
+      "date": "Sat, 28 Nov 2026 13:44:07 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/28/large-1795848078-1416-1795848103.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6512V-Kj9_a5cnmxeLFY9A",
+      "content": "Arab Saudi- Cristiano Ronaldo Junior ghi hai bàn, trong đó có một từ sút phạt, giúp Al Nassr hòa Al Ittihad 2-2 ở giải U17 Arab Saudi ngày 27/11."
+    },
+    {
+      "id": 20,
       "title": "U.17 Việt Nam khép lại hành trình lịch sử tại U.17 World Cup 2026",
       "link": "https://thanhnien.vn/u17-viet-nam-khep-lai-hanh-trinh-lich-su-tai-u17-world-cup-2026-185261128082358787.htm",
       "date": "Sat, 28 Nov 26 08:56:00 +0700",
@@ -102,7 +183,7 @@
       "content": "U.17 Việt Nam khép lại hành trình tại Qatar với nhiều trải nghiệm và dấu ấn đáng nhớ trong lần đầu tham dự U.17 World Cup. Dù chưa thể vượt qua vòng bảng, những gì thầy trò HLV Cristiano Roland thể hiện là cơ sở quan trọng cho quá trình phát triển của lứa cầu thủ trẻ được kỳ vọng sẽ đóng góp cho tương lai bóng đá Việt Nam."
     },
     {
-      "id": 12,
+      "id": 21,
       "title": "U17 Việt Nam và những điều chờ đợi sau World Cup 2026",
       "link": "https://laodong.vn/bong-da/u17-viet-nam-va-nhung-dieu-cho-doi-sau-world-cup-2026-1807747.ldo",
       "date": "Saturday, 28 November 2026 07:08:09 +07:00",
@@ -111,16 +192,16 @@
       "content": ""
     },
     {
-      "id": 13,
-      "title": "Inter Miami mất ngôi vương MLS, Messi đối mặt mùa giải nhiều thất vọng",
-      "link": "https://laodong.vn/the-thao/inter-miami-mat-ngoi-vuong-mls-messi-doi-mat-mua-giai-nhieu-that-vong-1808091.ldo",
-      "date": "Saturday, 28 November 2026 15:37:01 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": ""
+      "id": 22,
+      "title": "M.U thua thảm Brentford 0-4 ngày HLV Pochettino chào sân Old Trafford, kỷ lục buồn tái hiện",
+      "link": "https://thanhnien.vn/mu-thua-tham-brentford-0-4-ngay-hlv-pochettino-chao-san-old-trafford-ky-luc-buon-tai-hien-185261129001412495.htm",
+      "date": "Sun, 29 Nov 26 00:15:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/2026-11-28t170126z1231379484up1embs1bac71rtrmadp3soccer-england-mun-bre-1795885433547972087116-166-0-1506-2560-crop-17958858689461822072464.jpg",
+      "content": "Dù có lợi thế sân nhà nhưng M.U tiếp tục thi đấu bạc nhược, để thua 0-4 trước Brentford ở trận đấu thuộc vòng 12 Ngoại hạng Anh 2026 - 2027, diễn ra đêm 28.11."
     },
     {
-      "id": 14,
+      "id": 23,
       "title": "Lịch thi đấu mới nhất, kênh phát vòng knock-out U.17 World Cup 2026: Lộ diện chính thức 32 đối thủ",
       "link": "https://thanhnien.vn/lich-thi-dau-moi-nhat-kenh-phat-vong-knock-out-u17-world-cup-2026-lo-dien-chinh-thuc-32-doi-thu-185261128093835761.htm",
       "date": "Sat, 28 Nov 26 10:01:00 +0700",
@@ -129,102 +210,12 @@
       "content": "Vòng bảng U.17 World Cup 2026 đã khép lại, qua đó xác định đầy đủ 32 đội tuyển góp mặt ở vòng 1/16 cùng 16 cặp đấu loại trực tiếp. Châu Âu và châu Phi áp đảo về số lượng đại diện, trong khi bóng đá châu Á cũng ghi dấu ấn với 7 đội giành quyền đi tiếp."
     },
     {
-      "id": 15,
-      "title": "Bảng xếp hạng mới nhất V-League: SLNA vẫn ở vị trí rất khó tin, Nam Định không lung lay tốp 1",
-      "link": "https://thanhnien.vn/bang-xep-hang-moi-nhat-v-league-slna-van-o-vi-tri-rat-kho-tin-nam-dinh-khong-lung-lay-top-1-185261127195751643.htm",
-      "date": "Fri, 27 Nov 26 20:16:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/27/slna-1-0-ninh-binh-minh-tu-1795783396948696439306-211-0-1090-1679-crop-17957841995401994382332.jpg",
-      "content": "Bảng xếp hạng mới nhất V-League 2026 - 2027 chứng kiến SLNA tiếp tục bay cao ở hạng nhì sau chiến thắng ngoạn mục trước CLB Ninh Bình, CLB Nam Định vẫn giữ ngôi đầu sau trận hòa với CLB CAHN."
-    },
-    {
-      "id": 16,
-      "title": "Bảng xếp hạng mới nhất U.17 World Cup: U.17 Việt Nam xếp trên New Zealand, Mali và Bỉ đi tiếp",
-      "link": "https://thanhnien.vn/bang-xep-hang-moi-nhat-u17-world-cup-u17-viet-nam-xep-tren-new-zealand-mali-va-bi-di-tiep-185261126220146295.htm",
-      "date": "Thu, 26 Nov 26 22:04:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/26/dai-nhan-u17-vn-0-3-u17-mali-vff-17957048553321167276114-260-0-1492-2353-crop-1795705051623261975963.jpg",
-      "content": "Bảng xếp hạng mới nhất ở U.17 World Cup 2026 đã chứng kiến đội tuyển U.17 Việt Nam thua U.17 Mali 0-2 nhưng vẫn xếp trên U.17 New Zealand để khép lại hành trình lịch sử."
-    },
-    {
-      "id": 17,
-      "title": "Ranking the Premier League's ultimate free-kick specialists",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 28 Nov 2026 08:14:24 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1d9c/live/aafa5b20-e8fd-11f1-99a1-253766e7ad8b.png",
-      "content": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10."
-    },
-    {
-      "id": 18,
-      "title": "Dự đoán kết quả Real Madrid vs Alaves La Liga 2026/2027",
-      "link": "https://laodong.vn/infographic/du-doan-ket-qua-real-madrid-vs-alaves-la-liga-20262027-1807994.ldo",
-      "date": "Saturday, 28 November 2026 14:31:16 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 19,
-      "title": "Con trai của Ronaldo ghi cú đúp, sắp thi đấu đội 1 Al Nassr cùng bố",
-      "link": "https://thanhnien.vn/con-trai-cua-ronaldo-ghi-cu-dup-sap-thi-dau-doi-1-al-nassr-cung-bo-185261128090039962.htm",
-      "date": "Sat, 28 Nov 26 09:04:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/cristiano-ronaldo-jr-17958306441431142397094-79-283-883-1819-crop-1795831193919949592341.jpg",
-      "content": "Con trai danh thủ Ronaldo, Cristiano Ronaldo Jr, vừa ghi cú đúp cho đội trẻ Al Nassr trong trận hòa đối thủ Al Ittihad với tỷ số 2-2 ngày 28.11. Theo MARCA, cầu thủ trẻ này sắp lên đội 1 thi đấu cùng bố của mình."
-    },
-    {
-      "id": 20,
-      "title": "Đội hình xuất phát: U17 Việt Nam có 2 thay đổi bất ngờ đấu với U17 Mali",
-      "link": "https://tuoitre.vn/doi-hinh-xuat-phat-u17-viet-nam-co-2-thay-doi-bat-ngo-dau-voi-u17-mali-100261126180720917.htm",
-      "date": "11/26/2026 6:48:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/26/dai-nhan-go-hoa-u17-viet-nam-17954751924072106936324-155-206-1149-2105-crop-1795691462757765455585.jpeg",
-      "content": "HLV Cristiano Roland đã có 2 sự bất ngờ ở đội hình xuất phát đội tuyển U17 Việt Nam cho trận gặp U17 Mali ở lượt cuối bảng G U17 World Cup 2026."
-    },
-    {
-      "id": 21,
-      "title": "Neville tin chắc Haaland sẽ đến Real Madrid trong 18 tháng",
-      "link": "https://vnexpress.net/neville-tin-chac-haaland-se-den-real-madrid-trong-18-thang-5149944.html",
-      "date": "Sat, 28 Nov 2026 12:37:03 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/28/a-nh-ma-n-hi-nh-lu-c-179583928-6412-2839-1795840308.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=rwLkEds2841mfRCAvU20DA",
-      "content": "Anh- Cựu hậu vệ Gary Neville tin Erling Haaland sẽ rời Man City để gia nhập Real Madrid trong vòng 18 tháng, còn Jamie Carragher cảnh báo tiền đạo Na Uy khó ở lại nếu đội bóng chịu án phạt nặng vì vi phạm tài chính."
-    },
-    {
-      "id": 22,
-      "title": "Messi trượt té khi đá phạt góc, bị chấm điểm thấp nhất ở trận đấu cuối mùa giải",
-      "link": "https://tuoitre.vn/messi-truot-te-khi-da-phat-goc-bi-cham-diem-thap-nhat-o-tran-dau-cuoi-mua-giai-100261128104408388.htm",
-      "date": "11/28/2026 11:42:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/28/hyloqsuxsaabgiz-1795837997614625992313-264-0-978-1364-crop-1795838005053565983633.jpg",
-      "content": "Đá trọn 90 phút nhưng vô cùng mờ nhạt, Lionel Messi bị chấm điểm thấp nhất ở trận Inter Miami thua Columbus 0-1 ở vòng playoffs MLS."
-    },
-    {
-      "id": 23,
-      "title": "Columbus dumps Miami, Messi from MLS playoffs with extra-time winner",
-      "link": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs",
-      "date": "Fri, 27 Nov 2026 22:53:07 EST",
-      "source": "ESPN Soccer",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": ""
-    },
-    {
       "id": 24,
-      "title": "Brazil icon Ronaldo on Kane's 'deserved' Ballon d'Or: 'The No. 9 is back'",
-      "link": "https://www.espn.com/soccer/story/_/id/50610076/ronaldo-harry-kane-ballon-dor-stick-football-disney+",
-      "date": "Fri, 27 Nov 2026 22:53:07 EST",
-      "source": "ESPN Soccer",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": ""
-    },
-    {
-      "id": 25,
-      "title": "Lionel Messi to play in Carlos Tevez farewell match in Argentina",
-      "link": "https://www.espn.com/soccer/story/_/id/50610683/lionel-messi-play-carlos-tevez-farewell-match-argentina",
-      "date": "Fri, 27 Nov 2026 22:53:07 EST",
-      "source": "ESPN Soccer",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed - London Evening Standard",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
+      "date": "Sat, 28 Nov 2026 16:22:37 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     }
   ]
