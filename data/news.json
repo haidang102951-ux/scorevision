@@ -1,9 +1,117 @@
 {
-  "updated_at": "2026-11-30 07:35:11 +0700",
-  "total": 25,
+  "updated_at": "2026-11-30 16:17:39 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
+      "title": "Trận đối đầu kịch tính giữa Arsenal - Man City gây tranh cãi",
+      "link": "https://vtv.vn/tran-doi-dau-kich-tinh-giua-arsenal-man-city-gay-tranh-cai-100261130102432585.htm",
+      "date": "Mon, 30 Nov 2026 11:00:00 +07",
+      "source": "VTV TheThao",
+      "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/11/30/ap26333670664848-24297125665773568389777-89391083107864971580632.jpg",
+      "content": "VTV.vn - Manchester City buộc phải chấp nhận kết quả hòa 2-2 trên sân của Arsenal, sau khi Viktor Gyökeres thoát khỏi một tình huống gây tranh cãi."
+    },
+    {
+      "id": 2,
+      "title": "Dự đoán tỷ số Kashiwa Reysol 1-2 CLB CAHN: Quang Hải ghi bàn, tạo 'sốc' trên đất Nhật",
+      "link": "https://thanhnien.vn/du-doan-ty-so-kashiwa-reysol-1-2-clb-cahn-quang-hai-ghi-ban-soc-tren-dat-nhat-185261130102229969.htm",
+      "date": "Mon, 30 Nov 26 10:50:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/30/cahn-vissel-kobe-2-17955249070612003792383-108-139-1248-2317-crop-1796010294697555371249.jpg",
+      "content": "Đang đà hưng phấn sau chiến thắng 3-1 trước cựu vương J-League Vissel Kobe, CLB CAHN có thể tạo nên kỳ tích trước Kashiwa Reysol ở lượt trận thứ sáu vòng bảng AFC Champions League Elite, diễn ra lúc 17 giờ ngày mai (1.12)."
+    },
+    {
+      "id": 3,
+      "title": "Man City có lý do để bất bình sau trận hòa Arsenal",
+      "link": "https://laodong.vn/bong-da-quoc-te/man-city-co-ly-do-de-bat-binh-sau-tran-hoa-arsenal-1808766.ldo",
+      "date": "Monday, 30 November 2026 08:29:06 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 4,
+      "title": "Cựu MC VTV chính thức trở thành Phó Tổng thư ký Liên đoàn bóng đá Việt Nam",
+      "link": "https://laodong.vn/bong-da/cuu-mc-vtv-chinh-thuc-tro-thanh-pho-tong-thu-ky-lien-doan-bong-da-viet-nam-1808427.ldo",
+      "date": "Monday, 30 November 2026 08:11:10 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 5,
+      "title": "Chuyển nhượng MU 30/11: Bất ngờ săn 'hàng thải' Tottenham; Ngã ngửa vụ Nico Paz - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlB1aldjLWU3Nkl4Z3NOZm13RVhIaEp3SmoyUDZFYWk3QnZtc2Y1MU5uVTlBOGFwakJRSDdDLXJvdWRMVlphR0lwTUxDQUg3MXhKbUhyajdidUNUbHEwOVdBQjd5cWhpR3hVOThIY1NNWTRPSGZmWWlibFc5Zm5iUXJ5Mmt0bWptalhOMUdpQWdWaEpMNzRwZ25oWkpYSWRKaGV3N3pkNTl0cHpUbWRDak5meFVoYzNVV2c?oc=5",
+      "date": "Mon, 30 Nov 2026 02:00:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 6,
+      "title": "Man City đòi trọng tài giải thích ba tình huống gây tranh cãi trước Arsenal",
+      "link": "https://vnexpress.net/man-city-doi-trong-tai-giai-thich-ba-tinh-huong-gay-tranh-cai-truoc-arsenal-5150328.html",
+      "date": "Mon, 30 Nov 2026 06:22:14 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/30/var-jpeg-1796004363-1694-1796004367.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=NmW8IEkjvMaNVNzpFnznGA",
+      "content": "Anh- Man City gửi công văn, yêu cầu cơ quan quản lý trọng tài giải thích ba quyết định gây tranh cãi trong trận hòa Arsenal 2-2 ở vòng 12 Ngoại hạng Anh, đặc biệt là việc không được hưởng phạt đền ở phút bù giờ."
+    },
+    {
+      "id": 7,
+      "title": "Arsenal hòa Man City trong trận cầu gây tranh cãi",
+      "link": "https://tuoitre.vn/arsenal-hoa-man-city-trong-tran-cau-gay-tranh-cai-100261130021713494.htm",
+      "date": "11/30/2026 3:47:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/30/arsenal-vs-man-city-edit-17960005000681107641469-207-95-1440-2451-crop-17960005969541499671533.jpg",
+      "content": "Rạng sáng 30-11, Man City và chủ nhà Arsenal đã hòa nhau 2-2 ở trận cầu tâm điểm vòng 12 Giải ngoại hạng Anh (Premier League)."
+    },
+    {
+      "id": 8,
+      "title": "Trung Quốc loại hàng loạt siêu sao bóng bàn khỏi World Cup",
+      "link": "https://tuoitre.vn/trung-quoc-loai-hang-loat-sieu-sao-bong-ban-khoi-world-cup-100261129203511881.htm",
+      "date": "11/30/2026 6:41:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/30/luong-tinh-con-1795958889117162226908-17-0-645-1200-crop-17959589033741819966952-30-0-628-1143-crop-1795999899128203873297.jpg",
+      "content": "Hàng loạt tên tuổi lớn của bóng bàn Trung Quốc vắng mặt tại World Cup đồng đội hỗn hợp 2026, giải đấu vừa khai mạc ngày 29-11 tại Thành Đô (Trung Quốc)."
+    },
+    {
+      "id": 9,
+      "title": "Cựu MC VTV Phạm Quang Việt làm Phó Tổng thư ký VFF",
+      "link": "https://tuoitre.vn/cuu-mc-vtv-pham-quang-viet-lam-pho-tong-thu-ky-vff-100261130103102625.htm",
+      "date": "11/30/2026 10:48:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/30/quang-viet-17960094046052075043912-0-0-871-1664-crop-1796009433055736299245.jpeg",
+      "content": "Ông Phạm Quang Việt, cựu MC, biên tập viên Đài truyền hình Việt Nam (VTV) được bổ nhiệm giữ chức Phó Tổng thư ký Liên đoàn Bóng đá Việt Nam khóa 9."
+    },
+    {
+      "id": 10,
+      "title": "Tân Phó tổng thư ký VFF Phạm Quang Việt: 'Nỗ lực góp sức cho bóng đá Việt Nam'",
+      "link": "https://thanhnien.vn/tan-pho-tong-thu-ky-vff-pham-quang-viet-no-luc-gop-suc-cho-bong-da-viet-nam-18526113009340829.htm",
+      "date": "Mon, 30 Nov 26 10:01:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/30/1k8l5dkph3esm0v-179600767710689648387-125-0-1172-2000-crop-1796007890823113418474.jpeg",
+      "content": "Phó tổng thư ký VFF Phạm Quang Việt khẳng định sẽ cố gắng góp sức vào thành công chung của bóng đá Việt Nam, hoàn thành tốt nhiệm vụ mới."
+    },
+    {
+      "id": 11,
+      "title": "Học trò HLV Roland ở U17 Việt Nam tỏa sáng ở V-League",
+      "link": "https://tuoitre.vn/hoc-tro-hlv-roland-o-u17-viet-nam-toa-sang-o-v-league-100261130092348366.htm",
+      "date": "11/30/2026 9:51:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/30/duy-khang-1796005090168590897370-27-0-792-1461-crop-17960051375681449953784.jpeg",
+      "content": "Sau Trần Gia Bảo, Hoàng Trọng Duy Khang là cầu thủ tiếp theo của lứa U17 Việt Nam năm 2025 có chỗ đứng và ghi dấu ấn ở V-League 2026 - 2027."
+    },
+    {
+      "id": 12,
+      "title": "HLV Postecoglou quyết định nóng, Ronaldo và con trai sắp được thi đấu cùng nhau",
+      "link": "https://thanhnien.vn/hlv-ange-postecoglou-dua-ra-quyet-dinh-ronaldo-va-con-trai-sap-duoc-thi-dau-cung-nhau-185261130090700621.htm",
+      "date": "Mon, 30 Nov 26 09:34:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/30/ronaldo-ghi-ban-17959144852412055347435-83-312-887-1848-crop-1796004368960359147391.jpg",
+      "content": "Theo báo Ả Rập Xê Út Al-Riyadiyah, HLV Ange Postecoglou của Al Nassr đã quyết định gọi cầu thủ trẻ Cristiano Ronaldo Jr, con trai của danh thủ Ronaldo lên tập ở đội 1. Một bước để cha con danh thủ này thi đấu cùng nhau."
+    },
+    {
+      "id": 13,
       "title": "U.17 Việt Nam và bài học từ World Cup",
       "link": "https://thanhnien.vn/u17-viet-nam-va-bai-hoc-tu-world-cup-185261129215604518.htm",
       "date": "Mon, 30 Nov 26 02:15:00 +0700",
@@ -12,7 +120,7 @@
       "content": "Lần thứ 2 bóng đá trẻ VN có cơ hội tham gia World Cup, các cầu thủ sinh năm 2009 của HLV Roland đã có những trải nghiệm và bài học thực tiễn tuyệt vời."
     },
     {
-      "id": 2,
+      "id": 14,
       "title": "Lịch thi đấu, kênh phát trực tiếp vòng 32 đội World Cup U.17 hôm nay: Dễ có bất ngờ",
       "link": "https://thanhnien.vn/lich-thi-dau-kenh-phat-truc-tiep-vong-32-doi-world-cup-u17-hom-nay-de-co-bat-ngo-185261129195816121.htm",
       "date": "Mon, 30 Nov 26 00:00:00 +0700",
@@ -21,16 +129,25 @@
       "content": "Vòng 32 đội U.17 World Cup 2026 khởi tranh ngày 30.11 với 8 trận đấu hấp dẫn. Dù được đánh giá cao hơn, các đội như U.17 Argentina, U.17 Ý hay U.17 Tây Ban Nha được dự báo sẽ có ngày thi đấu không hề dễ dàng."
     },
     {
-      "id": 3,
-      "title": "Chuyển nhượng MU 29/11: Dứt điểm vụ Messi mới, Pochettino đại tu 300 triệu Bảng - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQemZBWW5Na2Z1ZUFvWXhScXJtUkdXSHg5ZHlLUl80alhob3UtOENvS083Y2JnNGhuYjhQSjM2dzJjc3h5X0VmVmFvWGgyZDRfdXFpR3B5aVVIdWo4QkJPUVQ1RjJ0SkNhbmxfeGRVeTRnVm5XZk1tYXlIT0J0TnY0YV9wdjVPbENfQ2RXRFlmam1fb3hpempZUFNvb200UEdMV280SWMtWkxhc2dPQXNnU0o5SkV0dS1VNFdzNQ?oc=5",
-      "date": "Sun, 29 Nov 2026 18:44:43 GMT",
+      "id": 15,
+      "title": "Lý do Messi vẫn có thể giành danh hiệu cầu thủ xuất sắc nhất MLS 2026",
+      "link": "https://thanhnien.vn/ly-do-messi-van-co-the-gianh-danh-hieu-cau-thu-xuat-sac-nhat-mls-2026-185261130104659262.htm",
+      "date": "Mon, 30 Nov 26 10:52:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/30/messi-1794618956405260850981-60-182-522-1065-crop-17960103610601941268345.jpg",
+      "content": "Messi không thể bảo vệ ngôi vô địch MLS Cup cùng Inter Miami, nhưng màn trình diễn chói sáng trong mùa giải của danh thủ này vẫn giúp anh sẽ đoạt danh hiệu cầu thủ xuất sắc nhất, lập kỷ lục lịch sử ở giải nhà nghề Mỹ."
+    },
+    {
+      "id": 16,
+      "title": "Tin chuyển nhượng 30/11: MU khó có Messi mới, Arsenal vẫn kết Alvarez - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1pzamJ5TGxMaGVnRGV1TVNRSWhGbnhMaGZ1Q0VpQ3RhcC11bTVkb0E2ell0dk5WYUQtLVIwT1UxcllsU21EcXhYdVV3Ujl4S09ocVVCVlY4T0ExMTl6RTRLY1RCSnJSQWctcjhnakZiQWVDSmw1RDJQaHNXbjh4TkFiM0NBSjZHZ0ZQdE1VY3B6ZUZqcGx5aTlRTHcxclNGNjM3TmhTVVFhWWNrRmZkcmh6aw?oc=5",
+      "date": "Mon, 30 Nov 2026 01:09:08 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 4,
+      "id": 17,
       "title": "Bảng xếp hạng V-League mới nhất: CLB TP.Đồng Nai vẫn chưa thoát đáy, Thể Công Viettel chìm cực sâu",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-tpdong-nai-van-chua-thoat-day-the-cong-viettel-chim-cuc-sau-185261129191417207.htm",
       "date": "Sun, 29 Nov 26 20:29:00 +0700",
@@ -39,193 +156,49 @@
       "content": "Kết quả của 2 cặp đấu cuối tại vòng 9 V-League diễn ra hôm nay (29.11) giữa CLB Thanh Hóa với TP.Đồng Nai, CLB Hải Phòng với Thể Công Viettel tạo nên cục diện mới trên bảng xếp hạng."
     },
     {
-      "id": 5,
-      "title": "Tin nóng bóng đá 28.11: Quang Hải chưa chính thức chia tay đội tuyển Việt Nam",
-      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2811-quang-hai-chua-chinh-thuc-chia-tay-doi-tuyen-viet-nam-1808203.ldo",
-      "date": "Saturday, 28 November 2026 18:30:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 6,
-      "title": "Sử dụng trung vệ đang gây tranh cãi, Chelsea thua trận thứ 3 liên tiếp ở Premier League",
-      "link": "https://tuoitre.vn/su-dung-trung-ve-dang-gay-tranh-cai-chelsea-thua-tran-thu-3-lien-tiep-o-premier-league-100261128061559108.htm",
-      "date": "11/28/2026 6:29:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/27/anh-chup-man-hinh-2026-11-28-luc-061233-17958211783811650199771-61-0-557-948-crop-1795821256254443678863.png",
-      "content": "Rạng sáng 28-11, Chelsea đã để thua Nottingham 2-3 trên sân khách, ở trận đấu sớm vòng 12 Giải ngoại hạng Anh (Premier League)."
-    },
-    {
-      "id": 7,
-      "title": "Arsenal hoà Man City trong trận cầu tranh cãi ở Ngoại hạng Anh",
-      "link": "https://vnexpress.net/arsenal-hoa-man-city-trong-tran-cau-tranh-cai-o-ngoai-hang-anh-5150321.html",
-      "date": "Mon, 30 Nov 2026 01:33:20 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/30/a-nh-ma-n-hi-nh-lu-c-179597719-3695-7082-1795977200.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=yXVizp3xdqbQ3nK9gVVgyw",
-      "content": "Anh- Arsenal hai lần bị dẫn trước nhưng vẫn hòa Man City 2-2 ở vòng 12 Ngoại hạng Anh, trong trận đấu có hàng loạt tình huống VAR gây tranh cãi, đặc biệt là pha chạm tay của Viktor Gyokeres cuối trận."
-    },
-    {
-      "id": 8,
-      "title": "Man United avoid humiliating drop to bottom of Premier League table",
-      "link": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league",
-      "date": "Sun, 29 Nov 2026 15:08:57 EST",
-      "source": "ESPN Soccer",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": ""
-    },
-    {
-      "id": 9,
-      "title": "Impressive Bournemouth emerging as Champions League contenders",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 20:00:30 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/aead/live/10bcbac0-ec32-11f1-99b6-a35a62fa4264.jpg",
-      "content": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?"
-    },
-    {
-      "id": 10,
-      "title": "A thriller between the Premier League's top two teams is overshadowed by controversy",
-      "link": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
-      "date": "Sun, 29 Nov 2026 14:32:11 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 11,
-      "title": "Liverpool's draw at Everton is a reality check for Premier League title ambitions",
-      "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-      "date": "Sun, 29 Nov 2026 13:35:59 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 12,
-      "title": "Premier League live updates: Arsenal host Man City in top-of-the-table clash",
-      "link": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-      "date": "Sun, 29 Nov 2026 13:35:59 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 13,
-      "title": "MU đưa ra quyết định về việc sa thải HLV Pochettino - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckNBRVgtZldzUk1lbGpBakN6SE9FdUVXS3Bwc1dnekloZk1wcDRMekR1LU1GY1Fkbjk5MDNmM3RrN1NfUTQzNFhqWUNuMHdlai1Xb0JxNTk0aHZickRjSElfLXBpX1NwUU5jWVd4NmRuSmd2LXhKZkxzRHdSX0VuRDROZHJraHdyS3A0WW9ndF83ZXhJaWlfRHFtdkZrUQ?oc=5",
-      "date": "Sun, 29 Nov 2026 11:04:27 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 14,
-      "title": "Bố Chu Ngọc Nguyễn Lực: Vỡ òa khi con trai ghi bàn cho U.17 Việt Nam tại World Cup",
-      "link": "https://thanhnien.vn/bo-chu-ngoc-nguyen-luc-vo-oa-khi-con-trai-ghi-ban-cho-u17-viet-nam-tai-world-cup-185261128113845303.htm",
-      "date": "Sat, 28 Nov 26 12:05:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/179584042195333431066285126968653343106628512696865a124b14cc20890a30e296aa96a5d7d61-1795840445716592207482-40-0-611-1090-crop-1795840873711385873139.jpg",
-      "content": "Sau hành trình tại U.17 World Cup 2026, các cầu thủ U.17 Việt Nam đã hạ cánh xuống sân bay Nội Bài trong vòng tay chờ đón của gia đình."
-    },
-    {
-      "id": 15,
-      "title": "The USWNT is going to the World Cup. Now the real work begins",
-      "link": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
-      "date": "Sun, 29 Nov 2026 12:10:41 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 16,
-      "title": "Bảng xếp hạng V-League vòng 9: Nam Định dẫn đầu",
-      "link": "https://tuoitre.vn/bang-xep-hang-v-league-vong-9-nam-dinh-dan-dau-100261129220601485.htm",
-      "date": "11/29/2026 10:24:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/29/ban-thu-hai-1793451837549905004237-366-0-1706-2560-crop-1795964616729397003777.jpg",
-      "content": "Thép Xanh Nam Định giữ ngôi đầu V-League 2026-2027 với 20 điểm sau trận hòa 0-0 trước Công An Hà Nội. Sông Lam Nghệ An thắng Ninh Bình 1-0 để chiếm vị trí thứ hai, rút ngắn khoảng cách với Nam Định từ 5 điểm xuống còn 3 điểm."
-    },
-    {
-      "id": 17,
-      "title": "Cầu thủ trẻ nhất ghi bàn tại V-League 2026-2027",
-      "link": "https://vnexpress.net/cau-thu-tre-nhat-ghi-ban-tai-v-league-2026-2027-5150297.html",
-      "date": "Sun, 29 Nov 2026 22:07:10 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/29/1795954125579-g428685043937662-6628-2608-1795964764.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=dDTAZsB6o4Y2E1YlRGQlvw",
-      "content": "Hải Phòng- Cầu thủ 18 tuổi Hoàng Trọng Duy Khang của Hải Phòng góp một bàn trong trận thắng Thể Công 3-2 ở vòng 9 V-League 2026-2027 tối 29/11."
-    },
-    {
       "id": 18,
-      "title": "V-League: Rượt đuổi như phim, CLB Hải Phòng thắng nghẹt thở Thể Công Viettel 3-2",
-      "link": "https://thanhnien.vn/v-league-ruot-duoi-nhu-phim-clb-hai-phong-thang-nghet-tho-the-cong-viettel-3-2-185261129193105771.htm",
-      "date": "Sun, 29 Nov 26 19:57:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/29/17959534966754565676173657170456g6314023621468146139484f7c00bc94ebc915e78676d5752916-1795955636051520117388-118-318-405-865-crop-17959565039731100975354.jpeg",
-      "content": "Dưới bầu không khí sôi động tại 'chảo lửa' Lạch Tray, CLB Hải Phòng đã tạo ra màn ngược dòng ngay trong hiệp 1 và giành chiến thắng kịch tính 3-2 trước Thể Công Viettel."
+      "title": "Nhận định trận Cagliari vs AC Milan tại Serie A",
+      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-cagliari-vs-ac-milan-tai-serie-a-1808835.ldo",
+      "date": "Monday, 30 November 2026 10:32:59 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 19,
-      "title": "100% sure there was contact' - Bellingham denies diving",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 15:11:52 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bfcc/live/59c5c8e0-ec02-11f1-869f-09f725991889.jpg",
-      "content": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday."
+      "title": "Nhận định bóng đá Espanyol vs Getafe tại La Liga",
+      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-espanyol-vs-getafe-tai-la-liga-1808841.ldo",
+      "date": "Monday, 30 November 2026 09:58:21 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 20,
-      "title": "Ronaldo nhận tin cực vui trong cuộc đua đến 1.000 bàn thắng",
-      "link": "https://tuoitre.vn/ronaldo-nhan-tin-cuc-vui-trong-cuoc-dua-den-1000-ban-thang-100261129201050176.htm",
-      "date": "11/29/2026 8:14:00 PM",
+      "title": "Tin vui cho Việt Nam: Lấy lại các môn thế mạnh ở SEA Games 2027?",
+      "link": "https://tuoitre.vn/tin-vui-cho-viet-nam-lay-lai-cac-mon-the-manh-o-sea-games-2027-100261129215409375.htm",
+      "date": "11/30/2026 9:11:00 AM",
       "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/29/edit-ronaldo-982-17928043251061462501470-73-173-644-1264-crop-1795957519333913681362.png",
-      "content": "Việc Lionel Messi sớm khép lại mùa giải 2026 tại Mỹ tạo cơ hội tuyệt vời cho Cristiano Ronaldo bứt phá trong cuộc đua chinh phục cột mốc 1.000 bàn thắng."
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/29/thu-tuong-malaysia-17959635177491494536556-0-0-569-1086-crop-1795963549367949281353.jpg",
+      "content": "Thủ tướng Malaysia Anwar Ibrahim vừa tuyên bố ủng hộ việc bổ sung các môn và nội dung thi đấu tại SEA Games 2027, mở ra cơ hội để thể thao Việt Nam lấy lại hàng loạt thế mạnh đã bị gạt khỏi chương trình tranh tài."
     },
     {
       "id": 21,
-      "title": "CLB TP.Đồng Nai thua sít sao Thanh Hóa: HLV Việt Thắng nhớ Công Phượng!",
-      "link": "https://thanhnien.vn/clb-tpdong-nai-thua-sit-sao-thanh-hoa-hlv-viet-thang-nho-cong-phuong-185261129185322576.htm",
-      "date": "Sun, 29 Nov 26 18:57:00 +0700",
+      "title": "Cựu BTV Quang Việt rời ghế Giám đốc điều hành CLB Ninh Bình, hôm nay nhận chức Phó tổng thư ký VFF",
+      "link": "https://thanhnien.vn/cuu-btv-vtv-quang-viet-roi-ghe-giam-doc-dieu-hanh-clb-ninh-binh-sap-nhan-chuc-pho-tong-thu-ky-vff-185261130081545936.htm",
+      "date": "Mon, 30 Nov 26 08:23:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/29/thfc-vs-dnfc-minh-tu1-17959517128541078139817-0-0-629-1202-crop-1795953146178809081209.jpg",
-      "content": "Ngày 29.11, CLB TP.Đồng Nai đã thua sít sao 0-1 trên sân Thanh Hóa, càng cảm thấy nhớ Công Phượng hơn trong cảnh tiếp tục bị đè chặt tại đáy bảng xếp hạng V-League 2026 - 2027."
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/30/bai-dang-chia-tay-ong-pham-quang-viet-cua-clb-ninh-binh-1796001242197951157695-24-0-560-1024-crop-17960012736341576703187.jpg",
+      "content": "Sáng 30.11, CLB Ninh Bình chính thức thông báo ông Phạm Quang Việt thôi giữ chức Giám đốc điều hành đội bóng để đảm nhận nhiệm vụ mới. Động thái này diễn ra chỉ 5 ngày sau khi Liên đoàn Bóng đá Việt Nam (VFF) có văn bản đề nghị CLB Ninh Bình tạo điều kiện để ông Quang Việt đảm nhiệm chức vụ Phó tổng thư ký VFF."
     },
     {
       "id": 22,
-      "title": "Tin đồn chuyển nhượng tối 29/11: Bruno Fernandes tìm kiếm bến đỗ mới; Vinicius từ chối PSG - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTdaazNuYXFXTzFsNTMzeW9wSElKc09KaHlQZnpOUUcwMTJUaExmT1NiaHk0YnBCd2FmZFFrVUkzQW1SM1JMeTcySFdDc2pSN1dYakFITUNwNTJFZi0zYjNHeTRzeUNwd05tWGNTQmJQeWR6UWMwXzNvMDhSTTFiaF9hM193Q3UzYzRvdUpFZjU1ZWoxVWVsb0JYQlpJMTJQY0Q0YjJmRWJ6RzRKb0t0QkU5TVBEeGY4R2s1YkpFaEE1akdu?oc=5",
-      "date": "Sun, 29 Nov 2026 09:27:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 23,
-      "title": "Bảng xếp hạng mới nhất V-League: HAGL thoát đáy ngoạn mục, Hà Nội bứt phá thần tốc",
-      "link": "https://thanhnien.vn/bang-xep-hang-moi-nhat-v-league-hagl-thoat-day-ngoan-muc-ha-noi-but-pha-than-toc-185261128202150178.htm",
-      "date": "Sat, 28 Nov 26 21:22:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/28/ho-thanh-minh-minh-tu-17958753883671210653737-0-0-1600-2560-crop-17958754424391920554365-0-0-1047-2000-crop-179587546101559130116.jpg",
-      "content": "Bảng xếp hạng mới nhất V-League 2026 - 2027 ở vòng 9 chứng kiến HAGL và CLB Hà Nội cùng bứt lên sau những cuộc lội ngược dòng ngoạn mục trước CLB CA TP.HCM và CLB Hà Tĩnh."
-    },
-    {
-      "id": 24,
-      "title": "Michigan Bryce Underwood Transfer Update Surfaced Before Ohio State - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2tFLU53SHV3bHJQdUJGcjNRbWJ6M1hPYS12WXNIWGRKYVZ0aEpxM3Rad2diaC1USmxyUWYzWWt5YTNMaWdLc0tESFh5dTlpU0JXZ0x5UUViVkdfbXpTd0xGSzcwV2FKNXh0TWZ3OWNlQzg4Mks2cUJZMTY2NHg2WFZCWkExOGdMcmtrOU5WZFpXYjNxazdsU2xwMlFfR0NET3FQbzBEUjJKSUVs?oc=5",
-      "date": "Sun, 29 Nov 2026 18:03:25 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 25,
-      "title": "Arkansas State football transfer portal tracker (2027) - K8 News | Jonesboro, Arkansas",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0QwWDRtZ0tROVFodEpObHVTYVVwZ2NLdXREVmFlRlhQdFNnNnRGQmJVVnd3bF85RnZBRzI4UmlWbXV4NEpIbmd3dmluelhEVEpWSHhGN0QwMV9FdWJyX0hmYjlEUE82bkJ0akw3WWR6UzR0RGlISmMwcWpFSVdLWWFXSm1TVU5oVHVqa1ptONIBowFBVV95cUxNOVdVUGtqR2tXak9LZGJBWG12RVNGLTRLUUxvOXpTWHI4alFyQ1ItQ01aU0lmYmNtN3g4Vk0yRWIzZ1lYY05HWkx0WXpwTmFpMjNNMUVYNEhYZkE1dVgzTXRzNm9ldGU5RHMyNUs0N3BlVDF6RVF6YW9wMXk3RnNtdjJuOFVxSzg0SHprOURtUHIwcWxTaUN1ZDlYWHNUc3V0SWw0?oc=5",
-      "date": "Sun, 29 Nov 2026 16:29:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Những VĐV chơi 4 môn vợt trong một trận",
+      "link": "https://vnexpress.net/nhung-vdv-choi-4-mon-vot-trong-mot-tran-5150361.html",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/11/30/racketlon-1796000452-8496-1796001042.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=4mnozu293_Z5QnbRvBGuNg",
+      "content": "Ở Racketlon, một người có thể thắng bóng bàn, cầu lông và squash, nhưng vẫn thua chung cuộc nếu không đủ sức chống đỡ ở tennis."
     }
   ]
 }
