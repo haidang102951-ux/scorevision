@@ -1,36 +1,198 @@
 {
-  "updated_at": "2026-12-02 16:15:55 +0700",
-  "total": 25,
+  "updated_at": "2026-12-03 18:52:05 +0700",
+  "total": 24,
   "items": [
     {
       "id": 1,
-      "title": "Lý do thực sự khiến sếp bự MU ‘bay ghế’ - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fZ2NZcDRWOGxzOGlkb2ZTSk1Fb3k2b2QxRWxMV2d6QVhPckdzUnFqOHdvNGtYdWswaUxCSDY3cVVGc1NFZjQ5cV9lT05HemowYUc3TXlyNHltdTJVbFVBNkk5QnI1V2FtM3FldHZvalNzT2UtU1FSTGU2TW0?oc=5",
-      "date": "Wed, 02 Dec 2026 04:13:00 GMT",
+      "title": "Lịch thi đấu U.17 World Cup mới nhất: Đối thủ cũ của U.17 Việt Nam đương đầu Ý, cực 'nóng'",
+      "link": "https://thanhnien.vn/lich-thi-dau-u17-world-cup-moi-nhat-doi-thu-cu-cua-u17-viet-nam-gap-y-cuc-nong-185261202141600769.htm",
+      "date": "Thu, 03 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/2/u17-vietnam-u17-bi-6-1795186706939320601046-30-418-1084-2432-crop-1796195853438916791914.jpg",
+      "content": "U.17 World Cup 2026 đã bước vào giai đoạn cao trào, khi 16 đội mạnh nhất giải lộ diện để tạo nên các trận đấu đỉnh cao tại Qatar."
+    },
+    {
+      "id": 2,
+      "title": "HLV Park Hang-seo bất ngờ gửi thư riêng cho Madam Pang, Thai League 2 lập tức thay đổi",
+      "link": "https://thanhnien.vn/hlv-park-hang-seo-bat-ngo-gui-thu-rieng-cho-madam-pang-thai-league-2-lap-tuc-thay-doi-185261203151524566.htm",
+      "date": "Thu, 03 Dec 26 15:25:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/3/hlv-park-hang-seo-1675307308271190280305-549-403-1177-1603-crop-17962856499281266764041.jpeg",
+      "content": "Theo tiết lộ của Chủ tịch CLB Kanchanaburi ông Panuwat Thasnanipan, HLV Park Hang-seo đã gửi một bức thư riêng cho Madam Pang, Chủ tịch FAT. Ông Park khen ngợi bà Pang đã rất quyết đoán và sáng suốt khi cho áp dụng VAR trở lại tại Thai League 2."
+    },
+    {
+      "id": 3,
+      "title": "Ronaldo hồi hộp khi con trai tập cùng đội một Al Nassr",
+      "link": "https://vnexpress.net/ronaldo-hoi-hop-khi-con-trai-tap-cung-doi-mot-al-nassr-5151910.html",
+      "date": "Thu, 03 Dec 2026 14:04:08 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/03/ronaldo-va-con-trai-1796281106-3296-1796281170.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=nVp5NNo6qLSrlMcf1sYxLQ",
+      "content": "Thủ quân Cristiano Ronaldo hồi hộp khi chứng kiến con trai 16 tuổi tập cùng đội một Al Nassr, theo HLV Ange Postecoglou."
+    },
+    {
+      "id": 4,
+      "title": "Có thêm nguồn lực này, U.17 Việt Nam sẽ tiến xa hơn ở World Cup",
+      "link": "https://thanhnien.vn/co-them-nguon-luc-nay-u17-viet-nam-se-tien-xa-hon-o-world-cup-185261203111939169.htm",
+      "date": "Thu, 03 Dec 26 11:28:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/3/u17-3-1795456377768942328302-45-130-998-1950-crop-17962718991361355243359.jpeg",
+      "content": "U.17 Việt Nam có thể mạnh hơn nữa nếu tận dụng được nguồn lực Việt kiều và nhập tịch, vốn đang khan hiếm ở lớp trẻ."
+    },
+    {
+      "id": 5,
+      "title": "U17 Việt Nam dẫn đầu 2 thống kê đặc biệt tại U17 World Cup 2026",
+      "link": "https://laodong.vn/the-thao/u17-viet-nam-dan-dau-2-thong-ke-dac-biet-tai-u17-world-cup-2026-1810696.ldo",
+      "date": "Thursday, 03 December 2026 11:09:44 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 6,
+      "title": "January transfer window preview: What do Europe's big clubs need?",
+      "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+      "date": "Thu, 3 Dec 2026 03:52:34 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 7,
+      "title": "2 đội đầu bảng V-League 2026 - 2027 được vinh danh trong tháng 11",
+      "link": "https://tuoitre.vn/2-doi-dau-bang-v-league-2026-2027-duoc-vinh-danh-trong-thang-11-100261203150908681.htm",
+      "date": "12/3/2026 3:33:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/3/ngoc-son-2-17934598780731642696840-0-0-662-1265-crop-1796285206302384618245.jpeg",
+      "content": "Thép Xanh Nam Định và Sông Lam Nghệ An, 2 đội dẫn đầu bảng xếp hạng V-League 2026 - 2027, tiếp tục thể hiện phong độ ấn tượng trong tháng 11."
+    },
+    {
+      "id": 8,
+      "title": "Tuyển futsal Việt Nam hội quân, chuẩn bị sang Croatia thi đấu giao hữu",
+      "link": "https://laodong.vn/the-thao/tuyen-futsal-viet-nam-hoi-quan-chuan-bi-sang-croatia-thi-dau-giao-huu-1810828.ldo",
+      "date": "Thursday, 03 December 2026 14:56:23 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 9,
+      "title": "Hàn Quốc có HLV mới, hướng tới cuộc so tài với Việt Nam tại Asian Cup",
+      "link": "https://tuoitre.vn/han-quoc-co-hlv-moi-huong-toi-cuoc-so-tai-voi-viet-nam-tai-asian-cup-100261203094647342.htm",
+      "date": "12/3/2026 10:33:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/3/hlv-hq-17962703314731691301832-187-84-587-848-crop-1796270376636911438071.jpg",
+      "content": "Liên đoàn Bóng đá Hàn Quốc (KFA) vừa bổ nhiệm Robert Moreno làm HLV trưởng theo bản hợp đồng kéo dài đến hết Asian Cup 2027 - giải đấu mà đội bóng xứ kim chi sẽ chạm trán tuyển Việt Nam."
+    },
+    {
+      "id": 10,
+      "title": "Chia tay giải đã nhiều ngày, Việt Nam vẫn được vinh danh đứng đầu 2 hạng mục World Cup U17",
+      "link": "https://tuoitre.vn/chia-tay-giai-da-nhieu-ngay-viet-nam-van-duoc-vinh-danh-dung-dau-2-hang-muc-world-cup-u17-100261203043936456.htm",
+      "date": "12/3/2026 7:47:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/2/dai-nhan-u17-viet-nam-17954392024301039720928-17956501276311314280785-0-0-502-959-crop-17962470649631836869133.png",
+      "content": "Dù đã dừng bước từ vòng bảng, U17 Việt Nam vẫn được giới chuyên môn vinh danh đứng đầu 2 hạng mục thống kê đặc biệt ở World Cup U17 2026 đang diễn ra ở Qatar."
+    },
+    {
+      "id": 11,
+      "title": "Lý do khiến chuyền hai Võ Thị Kim Thoa chưa ra sân thường xuyên",
+      "link": "https://laodong.vn/bong-chuyen/ly-do-khien-chuyen-hai-vo-thi-kim-thoa-chua-ra-san-thuong-xuyen-1810485.ldo",
+      "date": "Wednesday, 02 December 2026 21:12:12 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 12,
+      "title": "Tin nóng bóng đá 2.12: Mourinho bênh vực Real Madrid trước tranh cãi bất công",
+      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-212-mourinho-benh-vuc-real-madrid-truoc-tranh-cai-bat-cong-1810317.ldo",
+      "date": "Wednesday, 02 December 2026 18:30:00 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
+      "content": ""
+    },
+    {
+      "id": 13,
+      "title": "Mourinho calls Madrid win 'fantastic' with Bellingham 'in prison'",
+      "link": "https://www.espn.com/soccer/story/_/id/50666437/mourinho-real-madrid-win-bellingham",
+      "date": "Thu, 3 Dec 2026 03:54:44 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
+      "content": ""
+    },
+    {
+      "id": 14,
+      "title": "⚽ Ian Darke's Premier League breakouts, from Gross to Ngumoha",
+      "link": "https://www.espn.com/soccer/story/_/id/50644408/premier-league-breakout-players-ian-darke",
+      "date": "Thu, 3 Dec 2026 03:54:44 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 15,
+      "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
+      "link": "https://www.espn.com/soccer/story/_/id/50660121/uswnt-shock-loss-jamaica-womens-world-cup-radically-shifted-hopes",
+      "date": "Thu, 3 Dec 2026 03:53:30 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 16,
+      "title": "Liverpool win late, Man United lose again: Premier League reaction",
+      "link": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose",
+      "date": "Thu, 3 Dec 2026 03:40:20 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": ""
+    },
+    {
+      "id": 17,
+      "title": "Ronaldo cân nhắc sát cánh cùng Messi, hồi hộp khi con trai lên đội một Al Nassr",
+      "link": "https://thanhnien.vn/ronaldo-can-nhac-sat-canh-cung-messi-hoi-hop-khi-con-trai-len-doi-mot-al-nassr-18526120309490523.htm",
+      "date": "Thu, 03 Dec 26 10:02:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/3/ronaldo-1796265440038500940757-67-374-697-1578-crop-17962660983901900450462.jpg",
+      "content": "Trang Ballon d'Or ngày 3.12 xác nhận, Cristiano Ronaldo đã phản hồi về việc sẽ sát cánh cùng Messi trong trận đấu chia tay Carlos Tevez vào ngày 20.12. Siêu sao người Bồ Đào Nha cũng rất hồi hộp khi con trai lên đội một Al Nassr tập luyện."
+    },
+    {
+      "id": 18,
+      "title": "Haaland lập kỷ lục khủng giúp Man City đánh bại Leeds United",
+      "link": "https://laodong.vn/bong-da-quoc-te/haaland-lap-ky-luc-khung-giup-man-city-danh-bai-leeds-united-1810531.ldo",
+      "date": "Thursday, 03 December 2026 06:45:35 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 19,
+      "title": "Vì sao Man Utd chia tay Giám đốc bóng đá Jason Wilcox?",
+      "link": "https://vnexpress.net/vi-sao-man-utd-chia-tay-giam-doc-bong-da-jason-wilcox-5151768.html",
+      "date": "Thu, 03 Dec 2026 13:12:04 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/03/a-nh-ma-n-hi-nh-lu-c-179626804-1801-3756-1796268067.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=y1jiLnqXiPNmVhzJfs5BLA",
+      "content": "Anh- Jason Wilcox mất ghế Giám đốc bóng đá chỉ hơn hai tuần sau khi Man Utd bổ nhiệm Mauricio Pochettino, giữa lúc đội đứng áp chót Ngoại hạng Anh, kỳ chuyển nhượng hè gây thất vọng và niềm tin của giới chủ suy giảm."
+    },
+    {
+      "id": 20,
+      "title": "Vì sao Man Utd chia tay Giám đốc bóng đá Jason Wilcox? - VnExpress",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdksxT21oZW5YMnBFSTdRVjl1M3VWVThuM1AtM3l1aDBKWDB3WEhTSkl5eldqQmdYYkpBS2piOHZiNFd4RDlIYklOanh3dG10amdRLURSNjlwVmIwczZKY0xTbzFjUDkwNUdNVUNtVElBU2dLbGw2ZEdYZUFnUE0xLXcycWVNOFdVN2JDZXlTQ1AtUQ?oc=5",
+      "date": "Thu, 03 Dec 2026 06:12:04 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 2,
-      "title": "Kế hoạch chuyển nhượng mùa đông của Manchester United đã được hé lộ! Họ có thể sử dụng cầu thủ yêu thích của Ralf trong một thương vụ trao đổi để lấy một hậu vệ ở Premier League; không có ý định theo đuổi Richarlison - Ngôi Sao VN – Chuyển động cùng Sao",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOTU54d25SYXNpaXpQSVF6SVd1czg5S0hTMnQ5SnpSLWhRa3k4OWx1UHRHdldaNWJmWXY3MEgtMGtKdXVYcmw0TkVtMlo2b0ZhX2h4dWQ5NEZjTDFLWEd0bFFxR3R0OW5MUmdoTXBlaXl5LU8yQlNQUk9FNUY2OFNXTjh4V3FvUXRPSG9sNlROdFhXV0FnZUZ4UlJSR0R1THAzT25fb1R0VWxERFRXTWpYaUtZQXN1Y1I5a0RPYk9wa3UyaktkRUl5cDktYVplc3FvRzZNZmotVUlnTnJqTExyQVQ1ek90WjJTd2JwOFFSdFNUb1BJQU5aQzVzb3h0bVlMSjVHTHg1LThXZ3JqWnNWRzF4eGZ0dG4za2MzbFMxTnVhQWNpZEpwZlFpdElQR2NmekNMMThCWUVJbDZrbmlXck8tN1pha2tZWmNvTUVpVDFhTzRueTRMdFZZS3g4LW5tX044RWxPbWljTm9oM0dCYnY2WXp4RTk1SlR2RmR2YmhoX2VEbVE?oc=5",
-      "date": "Wed, 02 Dec 2026 04:42:44 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "id": 21,
+      "title": "Real Madrid có chiến thắng \"tuyệt vời\" nhưng HLV Mourinho vẫn \"ghim\" việc Jude Bellingham bị treo giò",
+      "link": "https://vtv.vn/real-madrid-co-chien-thang-tuyet-voi-nhung-hlv-mourinho-van-ghim-viec-jude-bellingham-bi-treo-gio-10026120310071295.htm",
+      "date": "Thu, 03 Dec 2026 11:40:00 +07",
+      "source": "VTV TheThao",
+      "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/03/package-media-70143232691016783407574-49598567634423584976141.png",
+      "content": "VTV.vn - José Mourinho đã dành lời khen ngợi cho chiến thắng \"tuyệt vời\" 4-0 của Real Madrid trước Real Sociedad trong trận đấu đêm qua."
     },
     {
-      "id": 3,
-      "title": "Vì sao võ Việt Nam được ưa chuộng tại châu Phi, phủ sóng hàng chục quốc gia?",
-      "link": "https://tuoitre.vn/vi-sao-vo-viet-nam-duoc-ua-chuong-tai-chau-phi-phu-song-hang-chuc-quoc-gia-100261202100107897.htm",
-      "date": "12/2/2026 11:23:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/2/vo-viet-chau-phi-6-17961790779081747784987-0-0-1147-2190-crop-17961791452891546624940-37-0-1047-1928-crop-1796185537849533873507.jpg",
-      "content": "Những đòn thế đẹp mắt, hệ thống kỹ thuật đa dạng cùng khả năng ứng dụng trong tự vệ đang giúp võ Việt Nam ngày càng được ưa chuộng tại châu Phi, đặc biệt trong giới trẻ và phụ nữ."
-    },
-    {
-      "id": 4,
+      "id": 22,
       "title": "Messi bất ngờ sớm trở lại thi đấu, Inter Miami góp mặt vòng 1 CONCACAF Champions Cup",
       "link": "https://thanhnien.vn/messi-bat-ngo-som-tro-lai-thi-dau-inter-miami-gop-mat-vong-1-concacaf-champions-cup-185261202090459192.htm",
       "date": "Wed, 02 Dec 26 09:09:00 +0700",
@@ -39,191 +201,20 @@
       "content": "Ngày 2.12, Liên đoàn Bóng đá Bắc, Trung Mỹ và Caribe thông báo xác nhận lịch trình giải CONCACAF Champions Cup 2027 (tương tự như Champions League tại châu Âu), diễn ra từ ngày 2.2. Messi vì vậy sẽ sớm trở lại thi đấu cùng Inter Miami."
     },
     {
-      "id": 5,
-      "title": "FIFA điều chỉnh đặc biệt mọi vấn đề liên quan đến Asian Cup 2027, đội tuyển Việt Nam phải thích ứng",
-      "link": "https://thanhnien.vn/fifa-dieu-chinh-dac-biet-moi-van-de-lien-quan-den-asian-cup-2027-doi-tuyen-viet-nam-phai-thich-ung-185261202104404102.htm",
-      "date": "Wed, 02 Dec 26 12:20:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/2/vff-fifa-1-1796182943180958040231-258-164-786-1172-crop-1796183079678278086489.jpeg",
-      "content": "Chủ tịch VFF Trần Quốc Tuấn tham dự cuộc họp FIFA với Ủy viên Ủy ban nhiệm kỳ 2025 - 2029, nhằm thảo luận nhiều vấn đề, trong đó có tổ chức World Cup 2030."
-    },
-    {
-      "id": 6,
-      "title": "Lãnh đạo bóng đá Việt Nam họp với FIFA kế hoạch tổ chức World Cup - Bongda24h",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1FPZ1RJN2p6SGc3cnlXNTl0WXd6ZGZPaUp6RWFhd3ZFNUdTcjhTYkhxUU91YjlGdlVDT3E3aW94aGt1Q1RhSkx4LXlaMGVnZE16OS12X0lBZDlreFhRSUhrdkhNOGJOX3BLVEdtSFB1VlVTZnVzTWw1a1JVc2FtTXBTRzBwc1YyQy1vNGt5dlQwaFZpNWFfRmdObXZRSFEwTlcxNFZ5VzhLQUZEckpsUUYxN3E0anRCb3Jv0gHAAUFVX3lxTE1KbnRRNUdWdC1iRnQ2WTlVdm5ldTdRekw4YnFQM20xYVBwTXF4MjZMRDNlTlZsYnFoUlJIMEJBZVJLa05uOEZXUmNSck9rSUpTLXBYcGt0ODU0UVU4VFpMNEtvTVZjZktIS0tseWNGeWpPVS16eTBKNWNsTUdNVEtDVXFNRzN0QlhNZXRCZ2F2M080ZGtzVzJjcVcyYzVydTVmY2lqdnFyNV9tNGpETk9PV3BMcHk0WV9FTUpoUi1Wdw?oc=5",
-      "date": "Wed, 02 Dec 2026 04:02:13 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 7,
-      "title": "Chủ tịch VFF họp với FIFA, triển khai công việc liên quan đến World Cup 2030",
-      "link": "https://tuoitre.vn/chu-tich-vff-hop-voi-fifa-trien-khai-cong-viec-lien-quan-den-world-cup-2030-100261202102327062.htm",
-      "date": "12/2/2026 10:29:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/2/quoc-tuan-edit-3-17961829799312125921580-96-206-612-1193-crop-17961830804201451022849.png",
-      "content": "Chủ tịch Liên đoàn Bóng đá Việt Nam (VFF) Trần Quốc Tuấn đã tham dự cuộc họp của Ủy ban thi đấu đội tuyển quốc gia nam của FIFA, nhằm triển khai các công việc liên quan đến VCK FIFA World Cup 2030 vào hôm 1-12 tại Thụy Sĩ."
-    },
-    {
-      "id": 8,
-      "title": "Sao 100 triệu Euro gật đầu gia nhập Arsenal - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzQ1c3dBNnhFWkttRGRjdmwxZHFiWmVHd3B5MF9zZlNVejZyRWkxVERzUTlfYXMtWHphdDNqcE5xQ18tTjlQRmg3Q1RucGU2YzI5NWpIWGdQa2lrS1FqSlVmdUlBQ3VQUzhyNWVva19fRmh2bWRlZDU1dmtVRVlkMk5aTjRMS0tmeWluVi1KMA?oc=5",
-      "date": "Wed, 02 Dec 2026 04:20:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 9,
-      "title": "Nguyễn Thái Quốc Cường bất ngờ được CLB Hàn Quốc quan tâm - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWhqZ1lhYzY4THUwRHE5b3lNYnY1QVd1Q3dZVjlOM29GM3pHdG1qVTYzOXo2Q2dHRW1tVzlhSlFzTjdkZW1CekU3NEtyRkpndFNPbXYzc1hLX056c09yQU1ndE84S0dLX1pfT3dQbkVJYkxaaGNLNDdDSmJzdGxiNkwwWFFMUlQ5a250VGI0OVVHTERIdkJBRi0waGtBdkFiaXR5S0ttenNEdEwxeEtVb3VSbUV0d2Njd3VCdzNwQQ?oc=5",
-      "date": "Wed, 02 Dec 2026 05:29:10 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "Man United sa thải người “đốt” hơn 600 triệu bảng - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iQ3ZCNWRWWF9rS0ZUWUU1TTAyU25fOEZLeWx5aVVuUHdOVW9sNG5aS0V3dTRPcWJseFY2TG1zSkJHTWp2QmtLakVxWGZCZWhpWHZRQkpHbXY5SjQxMUJCS1Jvc09DbU1pRkdXQ2tMTnJ5RF96Z3I1MHhn?oc=5",
-      "date": "Wed, 02 Dec 2026 04:49:16 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 11,
-      "title": "MU tan hoang dưới thời Sir Jim Ratcliffe: Sa thải hết tướng giỏi, càng làm càng nát - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLXl0YUVyOXBvaDlJRnNTWllPX1o3VUlYN1hSdV9CYndSTS1CZjlGZDhhR0ZoVUdUOGkza1RNWEFzTVdKd1R6c3cyTjFxT3lnaXFzMlI4WThXNEVZZHo0VmJtWU1lQW5fTm1Ia3pUS2RHclVIZDIxaURHM3BSeEllTkRRQkJURHZwVUhTU1U3SnIxSUh3LVk1cnd5eklsWnZHWTlGOHNjR0YwNzZ6UWk1MFZwM05RZkcxTDRwU0hGai1mcTg?oc=5",
-      "date": "Wed, 02 Dec 2026 04:06:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 12,
-      "title": "Sa thải Jason Wilcox chưa thể giúp Man United tốt lên",
-      "link": "https://laodong.vn/bong-da-quoc-te/sa-thai-jason-wilcox-chua-the-giup-man-united-tot-len-1810042.ldo",
-      "date": "Wednesday, 02 December 2026 10:48:56 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": ""
-    },
-    {
-      "id": 13,
-      "title": "Tin nóng bóng đá 1.12: Ronaldo sắp chạm giấc mơ thi đấu cùng con trai",
-      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-112-ronaldo-sap-cham-giac-mo-thi-dau-cung-con-trai-1809795.ldo",
-      "date": "Tuesday, 01 December 2026 18:32:17 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": ""
-    },
-    {
-      "id": 14,
-      "title": "Chủ tịch FIFA đánh giá tiềm năng bóng đá Việt Nam - Bongda24h",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0lMMFZhQ2tfcHRnNGhhSGFZbHEyTmpKOW5iMVFFMmdMbV9LRy1ySTBJZWZVWjJuZ0pYY0NmcFZtUEw2NjNlQUhCeWhpbkstY2FNS0FKejFzTW1vS3J1WEV3c1lmQjMyTTlRRVBZWk83TUdtMVBxbnI4Tko3a1ozOEt6cXlrVTZaTml2Y1c4LWJHZm5tRG5yMW1GZ2o5SmlrV284WnlR0gGrAUFVX3lxTFB3VU9uYTQ5aGhxdzQ2ZndHZTl5NkFvV3NrLXZhLUZwd0RhTkFGelBlR3VuRnpYRF9YdF90SWZHWUJiSlNITzhlQjJCSFo5aEpWeGY5bmdpUC1VblhhQk1qamlfd1FQYms2aDgycGVPNlBGZXdYY1k0OWVybUpvUUV4MFV4V3ZneHRPUWRoS2xlZjFvUi1mcEh6a25pQ2Zhd2ptRF9JaVIwNGRSTQ?oc=5",
-      "date": "Wed, 02 Dec 2026 03:43:02 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 15,
-      "title": "Đẩy mạnh ứng dụng công nghệ trong y học thể thao Việt Nam",
-      "link": "https://laodong.vn/the-thao/day-manh-ung-dung-cong-nghe-trong-y-hoc-the-thao-viet-nam-1809738.ldo",
-      "date": "Wednesday, 02 December 2026 10:00:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 16,
-      "title": "Tiếp quản MU, Pep Guardiola chốt chuyển nhượng đầy bất ngờ - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWE4YTcwcXhTcEpLSUlIeFI1Tm5MM0tFY21hVGpuWVpqdjd5d1BrNTlhMzJ3YTlBMlpZVTVHQjA5RFp2N1hhWS1sU3Q2aFFMRXcxanVncTdqTkszWGZtTHo5eHJiWmVaUWtpU0s1X2xyRzVyT01TSnEtbm5ram9RSDk1d050MU43eDN3elpoTVpiM0tQdVZqdkt4RmhRN3pESWc?oc=5",
-      "date": "Tue, 01 Dec 2026 22:29:47 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 17,
-      "title": "Nóng: M.U sa thải giám đốc bóng đá, HLV Pochettino được toàn quyền mua sắm - Báo Thanh Niên",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUDI0el9GLXBrYzFiSW5PU3RMbGNDQ09zN0ZOWThOUktiZ3d1RDIwWGhBVmVrYUlDWmdNSTFQR2d1TTV1TjBlb1ZINkN6MWpzeXZOcFJXcHhabVdJQ2hrcXNqajBjd1NSMjJSY2M2QWZITHdaWTBvRnVCTmo3SnhldHA4aWF3U1c1ZkZvRkdwRTNWdFhXVm9VQlVUM1lwbFVvb1VPand5c2FCTDV5OUFPQ19mSXptZw?oc=5",
-      "date": "Tue, 01 Dec 2026 13:40:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 18,
-      "title": "HLV Mourinho: Real Madrid sẽ đòi \"công lý\" cho Jude Bellingham",
-      "link": "https://vtv.vn/hlv-mourinho-real-madrid-se-doi-cong-ly-cho-jude-bellingham-100261202114003101.htm",
-      "date": "Wed, 02 Dec 2026 11:53:00 +07",
-      "source": "VTV TheThao",
-      "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/02/ap26332785790393-54155874487314079628012-06415730226135008172550.jpg",
-      "content": "VTV.vn - José Mourinho đã lên tiếng đòi hỏi sự \"công bằng\" cho trường hợp của Jude Bellingham với hy vọng rằng tấm thẻ vàng thứ hai sẽ được hủy bỏ."
-    },
-    {
-      "id": 19,
-      "title": "Neymar: 'Do Barca không trả tiền cho tôi nên.....' - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdEJYNzZsZG0weUdGMHlSdThySmpOcTJWRlhGN050QnF4LWpvM1NCZ2lGamJyeEtXRVdDQ0g2dkFhRVRaNEVSbk11OW5ZLXZPRl94T2VuRWxGV2ZlOWFnaDFyS0NvY1I5bVE0YmpZTnZXTjR0TnhoTFhzOUVJa1F1ZzRTVnUzMWxnMy1iVw?oc=5",
-      "date": "Wed, 02 Dec 2026 03:47:06 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 20,
-      "title": "Messi tái ngộ Griezmann trong đội hình tiêu biểu MLS 2026",
-      "link": "https://tuoitre.vn/messi-tai-ngo-griezmann-trong-doi-hinh-tieu-bieu-mls-2026-100261202093808053.htm",
-      "date": "12/2/2026 9:51:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/2/hi-res-dc0386a7e0a0f42ec02719945d1a3742cropnorth-1796178835426957498364-63-445-926-2093-crop-1796178937954656748534-0-0-845-1613-crop-17961801062121438205123.jpg",
-      "content": "Lionel Messi và Antoine Griezmann, hai đồng đội cũ ở Barca, cùng có tên trên hàng công đội hình tiêu biểu MLS 2026. Griezmann giành được vị trí này dù mới chơi 18 trận cho Orlando City."
-    },
-    {
-      "id": 21,
-      "title": "Sa thải Jason Wilcox, MU chọn bổ nhiệm nhà vô địch Ngoại hạng Anh thay thế - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZU1XOU01dkdsc0xRZlV5S3R2clFoUi1VNVBYby1xZnFrUXBqWDdwVHhZMmo5WmVTeFY4WTJfaVhiOE1PdVg3MEdZNDduMkVFN0s4Y3BjalF2RFJqZTZzTGt3S3lhenI4LS1sOXBmTkh4TjNrSmo1eVgxNjY3TDRkb2ctYUZiT05acG01R01NcWg3Rl83d3c4RVBob0ZQRWlPbE9NZ19tem4zY0pIenlkc0JuRUEzWXlKWnBV?oc=5",
-      "date": "Wed, 02 Dec 2026 01:35:09 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 22,
-      "title": "Lịch thi đấu vòng 16 đội U.17 World Cup mới nhất: Giờ đẹp, xem kênh nào?",
-      "link": "https://thanhnien.vn/lich-thi-dau-vong-16-doi-u17-world-cup-moi-nhat-gio-dep-xem-kenh-nao-185261202015920597.htm",
-      "date": "Wed, 02 Dec 26 06:10:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/1/lich-thi-dau-vong-16-doi-u17-world-cup-1796152027342425191134-0-181-615-1356-crop-17961521545851867656206.png",
-      "content": "Các đội bóng sẽ tranh tài ở vòng 16 đội U.17 World Cup 2026 đã được xác định đầy đủ. Vòng đấu này sẽ diễn ra trong ngày 3 và 4.12."
-    },
-    {
       "id": 23,
-      "title": "Tuyển Cabo Verde rơi vào khủng hoảng vì tranh chấp tiền thưởng sau World Cup 2026",
-      "link": "https://laodong.vn/bong-da-quoc-te/tuyen-cabo-verde-roi-vao-khung-hoang-vi-tranh-chap-tien-thuong-sau-world-cup-2026-1810077.ldo",
-      "date": "Wednesday, 02 December 2026 11:27:22 +07:00",
-      "source": "Lao Dong",
+      "title": "Oxford United: League One promotion chasers have transfer embargo lifted - BBC",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbTRtOGNGTjZYbkhQcmUwdElESEhqbFBocmtzTGlGNVhFRk1tSENpZ0pCWGNEMGJwNFpieEVCdlJfOFF1aE5oaVJiT2NvSHM2OUZORTBNQThUd040cmlJMjc1dFZOZl9vZWFFU21BS0RkaW1FZ2dGZWVYM0Z3ZkhMR2JQUjVBUzRaTVJYNHRDS0N4VUs4aThMT3VMVU1pNEkyUE1CWTZVaFJ6YzMxRzJ4UFZVRHlaUFk4VDI0V2pMa2pJd1FWZlNaNU1pNnV6MURtcm5abVVYUXFISkZReEMwV3lsQXk5MWc3Yy1fOTZkbmZ3UQ?oc=5",
+      "date": "Thu, 03 Dec 2026 09:01:50 GMT",
+      "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 24,
-      "title": "Dự đoán tỉ số Barcelona vs Atletico Madrid tại La Liga",
-      "link": "https://laodong.vn/bong-da-quoc-te/du-doan-ti-so-barcelona-vs-atletico-madrid-tai-la-liga-1810054.ldo",
-      "date": "Wednesday, 02 December 2026 10:47:33 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 25,
-      "title": "Dự đoán tỉ số Newcastle vs Man United tại Premier League",
-      "link": "https://laodong.vn/bong-da-quoc-te/du-doan-ti-so-newcastle-vs-man-united-tai-premier-league-1809967.ldo",
-      "date": "Wednesday, 02 December 2026 09:57:52 +07:00",
-      "source": "Lao Dong",
+      "title": "Pochettino targets signings after making worst Man United start in 105 years",
+      "link": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+      "date": "Thu, 3 Dec 2026 03:54:44 EST",
+      "source": "ESPN Soccer",
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": ""
     }
