@@ -1,9 +1,18 @@
 {
-  "updated_at": "2026-12-05 06:25:10 +0700",
-  "total": 24,
+  "updated_at": "2026-12-05 11:35:48 +0700",
+  "total": 23,
   "items": [
     {
       "id": 1,
+      "title": "Tranh cãi Ronaldo - Messi ai giỏi hơn, nhóm thanh niên Thụy Điển hẹn nhau ‘quyết chiến’ khiến 1 người tử vong",
+      "link": "https://tuoitre.vn/tranh-cai-ronaldo-messi-ai-gioi-hon-nhom-thanh-nien-hen-nhau-ra-bai-bien-quyet-chien-khien-1-nguoi-tu-vong-100261205060027805.htm",
+      "date": "12/5/2026 6:22:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/5/ronaldo-messi-edit-1796430901746645536181-58-0-1398-2560-crop-1796430961860704753359.jpg",
+      "content": "Năm bị cáo, sinh trong giai đoạn từ năm 2005-2009, dự kiến sẽ hầu tòa tại Tòa án quận Uddevalla (Thụy Điển) vào ngày 9-12 vì cáo buộc giết người."
+    },
+    {
+      "id": 2,
       "title": "Báo Hàn Quốc tiết lộ gì về tương lai ông Kim Sang Sik ở Việt Nam?",
       "link": "https://tuoitre.vn/bao-han-quoc-tiet-lo-gi-ve-tuong-lai-ong-kim-sang-sik-o-viet-nam-100261204164347227.htm",
       "date": "12/4/2026 5:12:00 PM",
@@ -12,25 +21,97 @@
       "content": "Truyền thông Hàn Quốc đặc biệt quan tâm đến thời hạn hợp đồng mới, cũng như những kỳ vọng ngày càng lớn dành cho HLV Kim Sang Sik tại Việt Nam."
     },
     {
-      "id": 2,
-      "title": "CHÍNH THỨC: Real Madrid ký hợp đồng với siêu sao 96 triệu Euro - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLURqZ0R3Y3BQRXp1d3JVNllYVTI1SlYyY2RtMGNlVC0yRWxsTUZVNHVPbmx5cW8zRjRCak9aZTFIdEJqcU5nakhfLU5nemJVQ1gwaUhuM2NmNVV6Yk83aG5IYUNMekxGZ1J2emMteWtweGNucEhKZVZ1b2F3OXZXOENwU1kwOGR2VzljbWZpZDc3bzVlTmhaWHVoOGR6ZnVUQzdscDNqZ3VxaFk?oc=5",
-      "date": "Fri, 04 Dec 2026 12:31:29 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 3,
-      "title": "Ronaldo và con trai đánh đầu ghi bàn trong cùng ngày",
-      "link": "https://vnexpress.net/ronaldo-va-con-trai-danh-dau-ghi-ban-trong-cung-ngay-5152578.html",
-      "date": "Sat, 05 Dec 2026 02:27:06 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/05/ronaldo-jpeg-1796411750-6268-1796412261.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KX7eKbAy_tnm9KHaXNR8tA",
-      "content": "Arab Saudi- Ít giờ trước khi Cristiano Ronaldo ghi bàn duy nhất giúp Al Nassr hạ Al Qadsiah 1-0 ở Saudi Pro League, Cristiano Jr lập cú đúp cho đội U17 của CLB."
+      "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+      "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+      "date": "Fri, 4 Dec 2026 18:33:59 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 4,
+      "title": "Ronaldo và con trai cùng ghi bàn bằng đầu trong một ngày",
+      "link": "https://laodong.vn/the-thao/ronaldo-va-con-trai-cung-ghi-ban-bang-dau-trong-mot-ngay-1811640.ldo",
+      "date": "Saturday, 05 December 2026 07:38:56 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": ""
+    },
+    {
+      "id": 5,
+      "title": "Ronaldo ghi bàn cho Al Nassr, khoe sắp được thi đấu cùng con trai",
+      "link": "https://thanhnien.vn/ronaldo-ghi-ban-cho-al-nassr-khoe-sap-duoc-thi-dau-cung-con-trai-185261205065912885.htm",
+      "date": "Sat, 05 Dec 26 07:02:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/4/ronaldo-179642853875650573388-152-375-860-1728-crop-1796428716818235569872.jpg",
+      "content": "Ronaldo và con trai Cristiano Jr cùng ghi bàn cho CLB Al Nassr (hai cấp độ khác nhau) trong ngày 5.12. Danh thủ 41 tuổi chỉ còn 12 bàn thắng nữa là đạt cột mốc 1.000 bàn như mong muốn."
+    },
+    {
+      "id": 6,
+      "title": "Tuyển thủ U17 Việt Nam Chu Ngọc Nguyễn Lực trụ lại ở đội một Hà Nội FC",
+      "link": "https://laodong.vn/bong-da/tuyen-thu-u17-viet-nam-chu-ngoc-nguyen-luc-tru-lai-o-doi-mot-ha-noi-fc-1811630.ldo",
+      "date": "Saturday, 05 December 2026 07:33:31 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 7,
+      "title": "Neymar: 'Khi Messi đến PSG, tôi và Mbappe bắt đầu mâu thuẫn'",
+      "link": "https://vnexpress.net/neymar-khi-messi-den-psg-toi-va-mbappe-bat-dau-mau-thuan-5152388.html",
+      "date": "Fri, 04 Dec 2026 14:26:52 +0700",
+      "source": "VnExpress",
+      "image": "https://i1-thethao.vnecdn.net/2026/12/04/3c701fbde178481a872bfb70f6d8bc-2753-1496-1796368447.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=bsGXpMa8tp3VBAqxCLShXQ",
+      "content": "Trò chuyện trên chương trình \"Os Donos da Bola\", Neymar đưa ra sự thật từ góc độ của anh về chuyện rời Barca sang PSG và tình bạn đổ vỡ với Kylian Mbappe."
+    },
+    {
+      "id": 8,
+      "title": "Arsenal trở thành đối thủ đáng ngại của Bayern trong thương vụ kỷ lục - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWGlHOXNWdlRCQTFTYUZYODh2eHlSZTAwYWJNU3ZfeEt1dUZYazVBeEx1UmV6Njlmb0IxR2lIOUItTEt6T3k2NVZIVHM3dm1kQUZINVBVQW81SllFMHJlV2x1eTkxZ1ZvLUVqR2ZqaF84TUxIUE9rWjNYMnIyRzBLdUZFbi1OQjdMNUJ5TTdBSk55YjZXMlNOalpudnpVd0ExMlV4bEhYVnR5M0JwUG0tbnJuRGRrdVNJbk4teFZYemU1SWtoX2JXRVlVb1U?oc=5",
+      "date": "Sat, 05 Dec 2026 01:18:11 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 9,
+      "title": "Neymar: 'Những gì Jorge Jesus làm với Ronaldo thật vô lý'",
+      "link": "https://vnexpress.net/neymar-nhung-gi-jorge-jesus-lam-voi-ronaldo-that-vo-ly-5152590.html",
+      "date": "Sat, 05 Dec 2026 07:30:25 +0700",
+      "source": "VnExpress",
+      "image": "https://i1-thethao.vnecdn.net/2026/12/05/Screenshot20261204133327172847-9376-2478-1796430563.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=mq7KdoWQ0NfH-nhKT-rSNA",
+      "content": "Trò chuyện trên chương trình \"Os Donos da Bola\", Neymar lý giải về những lần chấn thương trùng với sinh nhật em gái, cảm giác bị bỏ rơi ở đội tuyển Brazil và việc ủng hộ Cristiano Ronaldo trong mâu thuẫn với HLV Jorge Jesus."
+    },
+    {
+      "id": 10,
+      "title": "Guler thách thức vị thế của Mbappe và Bellingham ở Real",
+      "link": "https://vnexpress.net/guler-thach-thuc-vi-the-cua-mbappe-va-bellingham-o-real-5152375.html",
+      "date": "Sat, 05 Dec 2026 07:00:00 +0700",
+      "source": "VnExpress",
+      "image": "https://i1-thethao.vnecdn.net/2026/12/04/guler-1796366248-9834-1796366877.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=oqGWiqa3Lah2TSr_P5V5aw",
+      "content": "Tây Ban Nha- Với bốn bàn thắng và tám đường kiến tạo trong 10 trận gần nhất, Arda Guler củng cố vị thế và đặt HLV Jose Mourinho trước bài toán phân chia vai trò giữa anh, Kylian Mbappe và Jude Bellingham."
+    },
+    {
+      "id": 11,
+      "title": "Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark",
+      "link": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals",
+      "date": "Fri, 4 Dec 2026 18:33:59 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": ""
+    },
+    {
+      "id": 12,
+      "title": "Cha con Ronaldo cùng ghi bàn trong một ngày, cha hóa người hùng giúp Al Nassr áp sát ngôi đầu bảng",
+      "link": "https://tuoitre.vn/ronaldo-va-con-trai-cung-ra-san-va-ghi-ban-trong-mot-ngay-100261205053601083.htm",
+      "date": "12/5/2026 5:56:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/4/ronaldo-21112026-17952214854191231442276-0-0-1340-2560-crop-1796423689901566779568.jpeg",
+      "content": "Cristiano Ronaldo và Cristiano Jr lần lượt lập công cho đội 1 và đội U17 Al Nassr, chỉ cách nhau vài giờ đồng hồ."
+    },
+    {
+      "id": 13,
       "title": "Bảng xếp hạng V-League mới nhất: Nam Định không thắng vẫn sừng sững tốp 1, ai đứng dưới đáy?",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-khong-thang-van-sung-sung-top-1-ai-dung-duoi-day-185261204195814107.htm",
       "date": "Fri, 04 Dec 26 20:09:00 +0700",
@@ -39,16 +120,43 @@
       "content": "CLB Nam Định lỡ cơ hội bứt phá trên bảng xếp hạng V-League khi để CLB Công an TP.HCM chia điểm ở vòng 10 diễn ra hôm nay."
     },
     {
-      "id": 5,
-      "title": "Bảng xếp hạng V-League 2026/27 - Vòng 10 mới nhất - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNanRpVVRnZlM5TXh0RmRhelljN2Q4WnRSOWt5VC04dlZhM2h1VTl6QjgtV2ZxaVloanVUNDlxVGF3bnR2Wm9TYk1qWmpXSFh1dE9QSF9Ia2RMX2xzZUpvb29yLXdocUtOOVByYWVFdnlkaFVFbkNCbndDa3Z3SHZ4WVFscjNoS0JZS2c?oc=5",
-      "date": "Fri, 04 Dec 2026 12:15:00 GMT",
-      "source": "Google News VN",
+      "id": 14,
+      "title": "U17 Nhật Bản cùng 7 đội tuyển giành vé vào tứ kết U17 World Cup 2026",
+      "link": "https://laodong.vn/the-thao/u17-nhat-ban-cung-7-doi-tuyen-gianh-ve-vao-tu-ket-u17-world-cup-2026-1811634.ldo",
+      "date": "Saturday, 05 December 2026 07:36:42 +07:00",
+      "source": "Lao Dong",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "content": ""
     },
     {
-      "id": 6,
+      "id": 15,
+      "title": "Third-choice keeper Ulreich's heroics send depleted Bayern top of Bundesliga",
+      "link": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
+      "date": "Fri, 4 Dec 2026 18:33:59 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 16,
+      "title": "Lộ trình nào cho bóng đá Việt Nam?",
+      "link": "https://thanhnien.vn/lo-trinh-nao-cho-bong-da-viet-nam-185261204224551172.htm",
+      "date": "Sat, 05 Dec 26 04:56:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/4/chan-trang-17963979335891725308752-20-0-660-1024-crop-1796398996052252750023.jpg",
+      "content": "Tạo dựng được bản sắc cổ vũ đủ sức đem lại giá trị thương mại tương xứng chưa bao giờ dễ dàng. Để làm được điều đó, bóng đá VN trước tiên cần hiểu rõ bản sắc được tạo nên từ đâu, rồi mới tính đến việc kết nối, tổ chức bài bản, thay vì chỉ trông chờ vào sự tự phát."
+    },
+    {
+      "id": 17,
+      "title": "Ronaldo và con trai đánh đầu ghi bàn trong cùng ngày",
+      "link": "https://vnexpress.net/ronaldo-va-con-trai-danh-dau-ghi-ban-trong-cung-ngay-5152578.html",
+      "date": "Sat, 05 Dec 2026 02:27:06 +0700",
+      "source": "VnExpress",
+      "image": "https://i1-thethao.vnecdn.net/2026/12/05/ronaldo-jpeg-1796411750-6268-1796412261.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KX7eKbAy_tnm9KHaXNR8tA",
+      "content": "Arab Saudi- Ít giờ trước khi Cristiano Ronaldo ghi bàn duy nhất giúp Al Nassr hạ Al Qadsiah 1-0 ở Saudi Pro League, Cristiano Jr lập cú đúp cho đội U17 của CLB."
+    },
+    {
+      "id": 18,
       "title": "Đài Truyền hình Việt Nam trực tiếp Giải vô địch quốc gia Pháp (Ligue 1)",
       "link": "https://vtv.vn/dai-truyen-hinh-viet-nam-truc-tiep-giai-vo-dich-quoc-gia-phap-ligue-1-10026120417531119.htm",
       "date": "Fri, 04 Dec 2026 18:45:00 +07",
@@ -57,43 +165,7 @@
       "content": "VTV.vn - Người hâm mộ bóng đá Việt Nam sẽ được thưởng thức những trận cầu hấp dẫn của Giải vô địch quốc gia Pháp (Ligue 1 McDonald's) trên kênh VTV6 và ứng dụng VTVgo."
     },
     {
-      "id": 7,
-      "title": "Neymar: 'Khi Messi đến PSG, tôi và Mbappe bắt đầu mâu thuẫn'",
-      "link": "https://vnexpress.net/neymar-khi-messi-den-psg-toi-va-mbappe-bat-dau-mau-thuan-5152388.html",
-      "date": "Fri, 04 Dec 2026 14:26:52 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/04/3c701fbde178481a872bfb70f6d8bc-2753-1496-1796368447.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=bsGXpMa8tp3VBAqxCLShXQ",
-      "content": "Trò chuyện trên chương trình \"Os Donos da Bola\", Neymar đưa ra sự thật từ góc độ của anh về chuyện rời Barca sang PSG, tình bạn đổ vỡ với Kylian Mbappe, những lần chấn thương trùng với sinh nhật em gái hay việc ủng hộ Cristiano Ronaldo trong sự việc với HLV Jorge Jesus."
-    },
-    {
-      "id": 8,
-      "title": "Ronaldo 'nervous' when son trained at Al Nassr - Postecoglou",
-      "link": "https://www.espn.com/soccer/story/_/id/50683033/cristiano-ronaldo-jr-al-nassr-training",
-      "date": "Fri, 4 Dec 2026 16:24:10 EST",
-      "source": "ESPN Soccer",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": ""
-    },
-    {
-      "id": 9,
-      "title": "Transfer rumors: Premier League trio line up for Paz",
-      "link": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "date": "Fri, 4 Dec 2026 11:42:23 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 10,
-      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
-      "date": "Fri, 4 Dec 2026 11:41:39 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 11,
+      "id": 19,
       "title": "U.17 Việt Nam sau World Cup: Từ đồng đội thành đối thủ, Nguyễn Lực chạm trán Duy Khang",
       "link": "https://thanhnien.vn/doi-tuyen-u17-viet-nam-sau-world-cup-2026-tu-dong-doi-thanh-doi-thu-185261204100637289.htm",
       "date": "Fri, 04 Dec 26 10:17:00 +0700",
@@ -102,16 +174,16 @@
       "content": "Đội tuyển U.17 Việt Nam đã khép lại U.17 World Cup với nhiều bài học quý giá, phía trước các cầu thủ trẻ sẽ là những thử thách mới cho các bước quan trọng tiếp theo."
     },
     {
-      "id": 12,
-      "title": "FIFA tung số liệu cho thấy 2 cầu thủ Việt Nam vào nhóm tốc độ cao nhất World Cup U17",
-      "link": "https://tuoitre.vn/fifa-tung-so-lieu-cho-thay-2-cau-thu-viet-nam-vao-nhom-toc-do-cao-nhat-world-cup-u17-10026120321483454.htm",
-      "date": "12/4/2026 6:14:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/3/chu-ngoc-nguyen-luc-u17-179630865884561557817-14-167-421-945-crop-17963086834791638215418.jpg",
-      "content": "Dù gặp nhiều bất lợi về thể hình, các cầu thủ U17 Việt Nam lại sở hữu tốc độ đáng nể khi so sánh với những tài năng trẻ hàng đầu thế giới tại World Cup U17 2026."
+      "id": 20,
+      "title": "Chiến thắng khó đến thế sao, 'Quỷ đỏ'?",
+      "link": "https://thanhnien.vn/chien-thang-kho-den-the-sao-quy-do-185261204223853742.htm",
+      "date": "Sat, 05 Dec 26 05:01:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/4/21b-17963979335571448525999-52-0-692-1024-crop-17963986152921661051052.jpg",
+      "content": "Trận thắng duy nhất của M.U ở giải Ngoại hạng Anh kể từ đầu mùa đến nay là trận thắng Ipswich - một đối thủ vừa thăng hạng. Hôm nay 5.12, M.U có cơ hội cuối cùng trong suốt lượt đi để gặp một đối thủ khác cũng vừa thăng hạng: Coventry."
     },
     {
-      "id": 13,
+      "id": 21,
       "title": "Barca bất ngờ hưởng lợi từ việc Trung Quốc tẩy chay Mbappe",
       "link": "https://tuoitre.vn/barca-bat-ngo-huong-loi-tu-viec-trung-quoc-tay-chay-mbappe-100261203171731247.htm",
       "date": "12/3/2026 7:07:00 PM",
@@ -120,102 +192,21 @@
       "content": "Hơn một tháng kể từ khi làn sóng tẩy chay Kylian Mbappe bùng nổ tại Trung Quốc, Barca bất ngờ hưởng lợi lớn trong cuộc cạnh tranh tại thị trường đông dân này."
     },
     {
-      "id": 14,
-      "title": "Florida football offensive lineman enters transfer portal - Bradenton Herald",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NNnY1aGJHeEtBTHdyVmtITGJ1dEJiMjd0aWU2YXNnWXNDaWpKWUZXeHJPeDV2VkNWR3c4Mm91NUozLTRuREFxNGFhbmlKYVhWTVVJMjhrV0ZMRzlEcTh3Tm1OaVU?oc=5",
-      "date": "Fri, 04 Dec 2026 20:57:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 15,
-      "title": "ASU football 2026-27 transfer portal tracker - 247Sports",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVU5oMWMxdmlIM3NOYmZEMW00eEs1NWdPOWNVSUVCVkRGYVNOSnJPREMwdllROHpnX0o5R3U1SzdqNy1PaXhzRFBLY1ZqS2p4Rmx2ZlY4TDdoWlI0c1BMSVoyUVFvT3RWWVVweWZaNUJUZTZndU1CN0JObzRIckg1R0xmaEhQalI4RlpRUFRBOVJBTHlwOGVObGRSVUgwaWRuVDlsMFVYRE96bUVyQzVZOHdmUk50Q25DMUZZcVg2TE9uZ09oSGFqV2VGN0ozZUNmRkVlQWlPSVZGR3pidmVsV0k2NEx2T1N0SklrYnNHaHdJQQ?oc=5",
-      "date": "Fri, 04 Dec 2026 20:22:54 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 16,
-      "title": "Khalid Bueno Transfer Portal: Where Could FCS Sack Leader Land? - FloFootball",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmVpOWVlanZKTnpSd3ZjUWVUcHpHZlZpbHFiMXpVS3ZEZTNwb0lqMmRTSGhaSUE5VVFxQnRNb2dRcUwxTlBzWUtldEN2d3BHUjRhY2dLR0xwSVpYMWpUZVlKM1BYNmpHbFdSVjBFekZSZjJpWTFubFZkcFh5cW9GMHBrMU5YUXlWV21LRWtyX2RHdHlfUWswcTVqRFJSRnVNWDl6WThZR0NIMzg?oc=5",
-      "date": "Fri, 04 Dec 2026 20:11:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 17,
-      "title": "2027 Wyoming Football Transfer Portal Tracker - 7220 Sports",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ERVlaTTczbGVaUnRabWJrM243RHFWUFBfMGp3ZUlpNlc1WHZRRWxmalVTVEFyN2MwRkNKYjJjWmFvd2J0WWN0MEdEenBuZ29Rdmw2RUNpRzRjTVExOUhGSkNYbExFVFVQamtyekxnZV9BcGNBbGdZ?oc=5",
-      "date": "Fri, 04 Dec 2026 20:07:08 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 18,
-      "title": "Xác định đầy đủ 8 đội vào tứ kết U.17 World Cup: Nhật Bản tạo địa chấn",
-      "link": "https://thanhnien.vn/xac-dinh-day-du-8-doi-vao-tu-ket-u17-world-cup-nhat-ban-tao-dia-chan-185261205004528753.htm",
-      "date": "Sat, 05 Dec 26 00:58:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/4/93226687420434992263385522867736654715146449n-17964069182441003211141-35-0-600-1080-crop-17964070062171927975401.jpeg",
-      "content": "Vòng tứ kết giải U.17 World Cup 2026 đã xác định đủ 8 đội bóng sẽ góp mặt tranh tài. Trong đó, U.17 Nhật Bản tiếp tục là niềm kiêu hãnh của bóng đá châu Á."
-    },
-    {
-      "id": 19,
-      "title": "No Italian scorer in Serie A - a quirk or a warning?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 16:26:00 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg",
-      "content": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?"
-    },
-    {
-      "id": 20,
-      "title": "Wales ready to deliver in World Cup play-off",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 16:19:28 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a91f/live/bb01ded0-efbf-11f1-a716-1bf9cf1a0445.jpg",
-      "content": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history."
-    },
-    {
-      "id": 21,
-      "title": "HLV Nam Định: Đình Bắc nhiều khả năng giành Quả bóng vàng hơn Xuân Son",
-      "link": "https://tuoitre.vn/hlv-nam-dinh-dinh-bac-nhieu-kha-nang-gianh-qua-bong-vang-hon-xuan-son-100261204210749.htm",
-      "date": "12/4/2026 9:31:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/4/xuan-son-va-dinh-bac-1790440228276440309764-76-0-1001-1766-crop-17963932357251299390283.jpg",
-      "content": "Phát biểu sau trận hòa Công An TP.HCM ở vòng 10 V-League 2026-2027, HLV Vũ Hồng Việt (Nam Định) cho rằng Đình Bắc nhiều khả năng giành \"Quả bóng vàng Việt Nam 2026\" hơn Xuân Son."
-    },
-    {
       "id": 22,
-      "title": "HLV của Xuân Son dự đoán Đình Bắc thắng Quả bóng vàng - Bongda24h",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUV9RLWs3SERrcjFjS0RwMWdZZGItaUJSQkl5VU52dVlNU2tuejNiRS1COW51TzlESmpTaTBpemlSc0UzWi1mY1MwWjd4TERsU1l5Q2xFLVpkRVRfbjVsd1gyRk85MldaaVRZY19HdHgteGJsd2NwU0c3QmEyRDFBdWNsZTlPUW5MdXVqSFJIVHZQX0dndHkwX1JwVEYwaTE1VjVZajZHQjdZV1XSAbABQVVfeXFMTlpkREdtS194V1FJblQycE5zYjRUZ0ZZQ1Q1UTNlWXVrZXZJVDVsNEEyU3ZJeFplWDNBQ25XMDJTdV9XYUlrTU9mREZOM3RTdG14dVVlYy1iS202UGhDV19zRkItXzdyX2xXallwMzNHdll4SWJTTmJHR2ljNmMwdjQ5SjNkNUoxZkllSWlIWDV5YWxWLUpxbHFvYW0xekNVd0tmaTZNN1NyVHI1ZXhQM2g?oc=5",
-      "date": "Fri, 04 Dec 2026 14:04:28 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Nico Paz transfer: Real Madrid left amused by Man Utd boss Mauricio Pochettino's interest in Como star - Paper Talk - Sky Sports",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQWpHVmdxaXpMS0JaRk0zMWhBazVvSGtJY2diUzBUYmNtODVwTWlrZm9GLTF5Y2phLWE4ZnMwcGZqSTItQlVqTkFjVW9DOVkwMmVqdWlXSGIxOWMxeHEyV1ZUbm5qZXZaWTNYZy1hVXlMRFJaMWQzRnF3YWFRS1pfUDM4RUdSVUF2RU9sdEQ5UUdRYVd0SnQ0al8zUkNiVXZvLWY1S1VQN3R4VGhVd2pLdlo2WHNmY2ZDLXNpZzc4VDl2LXdhRE42ZjhzVlktNExRdVZLOEV5VUw1TU1XRFNGUXRZZUQ1Y3gxaEQ4VTFvSGNoLUpJREYtUnJ1OWJVeUE3WmU2Uy1B?oc=5",
+      "date": "Sat, 05 Dec 2026 01:20:35 GMT",
+      "source": "Google News EN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": ""
     },
     {
       "id": 23,
-      "title": "Việt Nam có thể vắng mặt ở đấu trường cấp CLB cao nhất châu Á 2 mùa liên tiếp",
-      "link": "https://tuoitre.vn/viet-nam-co-the-vang-mat-o-dau-truong-cap-clb-cao-nhat-chau-a-2-mua-lien-tiep-100261204163014719.htm",
-      "date": "12/4/2026 8:15:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/4/quang-ving-edit-17963926323761104702639-59-0-1106-2000-crop-17963926774291859317593.jpg",
-      "content": "CLB Công An Hà Nội phải giành trọn 6 điểm ở hai trận cuối AFC Champions League Elite để giúp bóng đá Việt Nam có suất dự giải đấu này năm 2028-2029."
-    },
-    {
-      "id": 24,
-      "title": "Đội tuyển taekwondo Việt Nam không gia hạn hợp đồng với chuyên gia Kim Kil Tae",
-      "link": "https://laodong.vn/the-thao/doi-tuyen-taekwondo-viet-nam-khong-gia-han-hop-dong-voi-chuyen-gia-kim-kil-tae-1811525.ldo",
-      "date": "Friday, 04 December 2026 20:13:36 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "title": "USC Trojans Named Team to Watch in 'Weird' Transfer Portal Quarterback Market - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU183YnR3WklKU1ZPVW84Q1M2Ukt5U0JGd2Y1aTJNSm4zTEhnVHZLWmhLMkZxTVZFaE1iWmNGUWhBRzNudi1SV1BJdkMweUpqWm4xRGZTalNfazRWbmJMSFZSbHZNSFVQcEhkRlR1Z2oxaUpCblBweWxVU1pJUzNBdHJjamE4TjFYRno2T1FZTkpKb2htRXlEZ01oTElsRHhJcVctc2FvOHNXZw?oc=5",
+      "date": "Sat, 05 Dec 2026 01:00:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     }
   ]
