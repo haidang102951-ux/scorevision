@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 18:14:19 +0700",
-  "total": 23,
+  "updated_at": "2026-12-07 02:26:58 +0700",
+  "total": 24,
   "items": [
     {
       "id": 1,
@@ -13,15 +13,51 @@
     },
     {
       "id": 2,
+      "title": "Sao mai' tuyển Việt Nam Nguyễn Văn Trường tái xuất sau hơn 1 năm vắng bóng",
+      "link": "https://tuoitre.vn/sao-mai-tuyen-viet-nam-nguyen-van-truong-tai-xuat-sau-hon-1-nam-vang-bong-100261206225445289.htm",
+      "date": "12/6/2026 11:05:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/van-truong-2-179657209964596362443-90-0-1162-2048-crop-1796572381116875753985.jpg",
+      "content": "Sau hơn 1 năm nghỉ vì chấn thương, tiền vệ Nguyễn Văn Trường đã trở lại và được thi đấu trận CLB Hà Nội gặp Hải Phòng, diễn ra tối 6-12."
+    },
+    {
+      "id": 3,
       "title": "Svitolina gây tranh cãi khi tiết lộ chuyện ly hôn Monfils",
       "link": "https://vnexpress.net/svitolina-gay-tranh-cai-khi-tiet-lo-chuyen-ly-hon-monfils-5152899.html",
       "date": "Sun, 06 Dec 2026 09:52:47 +0700",
       "source": "VnExpress",
-      "image": "https://i1-thethao.vnecdn.net/2026/12/06/d6yo3f2jmzm3lpr2vxrrzizlxq-179-3305-3626-1796525470.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JCWE5-IaolHLdBTkEO6hTQ",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/06/d6yo3f2jmzm3lpr2vxrrzizlxq-179-3305-3626-1796525470.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JCWE5-IaolHLdBTkEO6hTQ",
       "content": "Tay vợt nữ số sáu thế giới Elina Svitolina hứng chỉ trích sau khi tiết lộ Gael Monfils bật khóc lúc cô đề nghị ly hôn."
     },
     {
-      "id": 3,
+      "id": 4,
+      "title": "Bảng xếp hạng V-League mới nhất: CLB CAHN trở lại cuộc đua vô địch, HAGL thoát đáy nhưng vẫn nguy to",
+      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-cahn-tro-lai-cuoc-dua-vo-dich-hagl-thoat-day-nhung-van-nguy-to-185261206202119164.htm",
+      "date": "Sun, 06 Dec 26 21:25:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/hanoi-17965641621131112369967-78-327-1138-2351-crop-1796564327066591037773.jpg",
+      "content": "Bảng xếp hạng V-League ngày 6.12 đã được định hình, sau khi loạt trận tối nay hạ màn."
+    },
+    {
+      "id": 5,
+      "title": "Điều gì khiến LĐBĐ Úc muốn mời Việt Nam cùng đăng cai World Cup?",
+      "link": "https://tuoitre.vn/dieu-gi-khien-ldbd-uc-muon-moi-viet-nam-cung-dang-cai-world-cup-100261206173303406.htm",
+      "date": "12/6/2026 8:13:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/dinh-bac-2-1785801885254192177843-64-0-1404-2560-crop-17965525373891364084948.jpg",
+      "content": "Không phải ngẫu nhiên Việt Nam xuất hiện trong phương án liên kết đồng đăng cai World Cup của Liên đoàn Bóng đá Úc (FA), theo tiết lộ từ truyền thông quốc gia này mới đây."
+    },
+    {
+      "id": 6,
+      "title": "VAR gây tranh cãi hai lần trong trận Chelsea thắng Liverpool",
+      "link": "https://vnexpress.net/var-gay-tranh-cai-hai-lan-trong-tran-chelsea-thang-liverpool-5153022.html",
+      "date": "Sun, 06 Dec 2026 18:01:02 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/06/4096x4096-1796554720-2369-1796554806.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IwDOZIGH8u2nOkNsJGD_gQ",
+      "content": "Chelsea hai lần bị từ chối phạt đền trong 23 phút đầu trận thắng Liverpool 3-0 ở vòng 14 Ngoại hạng Anh, giữa lúc những tranh cãi về cách xử lý lỗi chạm tay chưa lắng xuống."
+    },
+    {
+      "id": 7,
       "title": "Sao MU bí mật đàm phán, muốn rời Old Trafford ngay tháng 1 - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEhmVVJsTzdoTjhCVzRwbkR4U1RZZlNvN2xlV0MyLU1WLTdiaVUtVzVydVpRaXZPS0ExTEcxYzUyUjRwR003OWplMENDaVI5Q09JdFJZUGFCSkNiRVdxclU1ekN4U0ZGUE9JU203dHBjNFN1aHd1RVMwLXY4a2p6VS1tOFdPdDNqQXdXeUN2X1djR05NeXV5SzI0RFc1WXdubHc?oc=5",
       "date": "Sun, 06 Dec 2026 09:25:00 GMT",
@@ -30,7 +66,43 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 4,
+      "id": 8,
+      "title": "Messi vs Embolo: so sánh thống kê, giá trị chuyển nhượng và đối đầu | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96dHZCVnltN0F1NjZrNkJ0VE5WelJKcExZQXpWUDF0VFR4X0RoSjE2Zklha004NlE4SEFGQnBxQWd2eFpoNWtmVEVseDJrV0FsdU5TUS14VlNUWEJfcUJiaE1B?oc=5",
+      "date": "Sun, 06 Dec 2026 17:16:44 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 9,
+      "title": "Quang Hải phải đi chụp phim vì nghi chấn thương, HLV Chu Đình Nghiêm và Polking kẻ khóc người cười",
+      "link": "https://thanhnien.vn/quang-hai-phai-di-chup-phim-vi-nghi-chan-thuong-hlv-chu-dinh-nghiem-va-polking-ke-khoc-nguoi-cuoi-185261207000613439.htm",
+      "date": "Mon, 07 Dec 26 00:10:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/17965604423056100184572596783509g435366665535193967030e72089a7eb224cefb7377bb161e641-17965764061011686093158-287-0-1627-2560-crop-17965766024332054605591.jpg",
+      "content": "Thất bại 0-1 trước CLB Công an Hà Nội (CAHN) ngay trên sân nhà tối 6.12 khiến HLV Chu Đình Nghiêm không giấu được sự tiếc nuối. Trong khi đó, HLV Polking hài lòng với màn thể hiện của các học trò, khẳng định CLB CAHN xứng đáng có 3 điểm."
+    },
+    {
+      "id": 10,
+      "title": "'Chung kết ngược' gay cấn hôm nay: Cuộc đấu trí khốc liệt, thầy Lee tiễn á quân V-League... xuống hạng?",
+      "link": "https://thanhnien.vn/chung-ket-nguoc-gay-can-hom-nay-cuoc-dau-tri-khoc-liet-thay-lee-tien-a-quan-v-league-xuong-hang-185261206153837663.htm",
+      "date": "Mon, 07 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/17962061215204565676173657170456g631402362146814613936617023cc1743fc7b20d2638494912c-179654588673316884258-58-0-1398-2560-crop-17965459456881874862525.jpg",
+      "content": "Chiến thắng của tân binh CLB TP.Đồng Nai trước HAGL hôm 5.12 đã đẩy Thể Công Viettel xuống đứng cuối ở bảng xếp hạng V-League. Từ vị thế ứng viên vô địch, đội bóng ngành quân đội lúc này đang phải chật vật đua trụ hạng."
+    },
+    {
+      "id": 11,
+      "title": "Việt kiều Pháp giúp Hà Nội FC trở lại đường đua V-League",
+      "link": "https://vnexpress.net/viet-kieu-phap-giup-ha-noi-fc-tro-lai-duong-dua-v-league-5153053.html",
+      "date": "Sun, 06 Dec 2026 22:47:32 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/06/1796566127543c317c4c54cdd39905-2866-6837-1796570079.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kZfISDzUjU-hH-zi8_MNTA",
+      "content": "Hà Nội- Aymeric Faurand-Tournaire ghi bàn và kiến tạo giúp Hà Nội FC thắng Hải Phòng 2-0 ở vòng 10, để vươn lên thứ tư V-League 2026-2027."
+    },
+    {
+      "id": 12,
       "title": "Việt Nam từng được Australia tính đến trong kế hoạch đăng cai World Cup",
       "link": "https://laodong.vn/the-thao/viet-nam-tung-duoc-australia-tinh-den-trong-ke-hoach-dang-cai-world-cup-1812411.ldo",
       "date": "Sunday, 06 December 2026 14:33:56 +07:00",
@@ -39,7 +111,7 @@
       "content": ""
     },
     {
-      "id": 5,
+      "id": 13,
       "title": "Từ nỗi thất vọng World Cup đến màn hồi sinh của Neymar tại Santos",
       "link": "https://laodong.vn/bong-da-quoc-te/tu-noi-that-vong-world-cup-den-man-hoi-sinh-cua-neymar-tai-santos-1812422.ldo",
       "date": "Sunday, 06 December 2026 15:36:27 +07:00",
@@ -48,25 +120,88 @@
       "content": ""
     },
     {
-      "id": 6,
-      "title": "Vụ 7 cầu thủ Malaysia nhập tịch lậu khiến FIFA xử thua Việt Nam có diễn tiến cực mới",
-      "link": "https://thanhnien.vn/vu-7-cau-thu-malaysia-nhap-tich-lau-van-chua-ket-thuc-18526120615093991.htm",
-      "date": "Sun, 06 Dec 26 15:21:00 +0700",
+      "id": 14,
+      "title": "Lịch thi đấu, nhận định tứ kết U.17 World Cup: Ý đại chiến Brazil, Tây Ban Nha đối đầu Argentina",
+      "link": "https://thanhnien.vn/lich-thi-dau-nhan-dinh-tu-ket-u17-world-cup-y-dai-chien-brazil-tay-ban-nha-doi-dau-argentina-185261206233904596.htm",
+      "date": "Mon, 07 Dec 26 00:12:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/cau-thu-nhap-tich-malaysia-175902627647888701573-88-431-892-1967-crop-179654453501240833721.jpg",
-      "content": "Theo báo New Straits Times, FIFA sẽ sớm công bố kết quả cuộc điều tra vụ bê bối liên quan đến 7 cầu thủ Malaysia nhập tịch lậu, đồng thời áp đặt các biện pháp kỷ luật đối với những cá nhân đứng sau việc làm giả giấy tờ."
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/179657027558450129703891946131645012970389194613164f1f96d23702639ef152a837b06b31994-1796574519246966975492-20-0-1025-1920-crop-17965749309441069532936.jpg",
+      "content": "Vòng tứ kết FIFA U.17 World Cup 2026 diễn ra ngày 7.12 với tâm điểm là hai cuộc đối đầu giữa Ý - Brazil và Tây Ban Nha - Argentina. Đây đều là những đội bóng sở hữu nhiều tài năng trẻ triển vọng, đang hướng đến mục tiêu chinh phục chức vô địch thế giới."
     },
     {
-      "id": 7,
-      "title": "U17 Việt Nam rộng cửa dự giải châu Á, tiến gần hơn giấc mơ World Cup",
-      "link": "https://laodong.vn/bong-da/u17-viet-nam-rong-cua-du-giai-chau-a-tien-gan-hon-giac-mo-world-cup-1812187.ldo",
-      "date": "Sunday, 06 December 2026 08:52:25 +07:00",
+      "id": 15,
+      "title": "Tiền đạo đội tuyển Việt Nam lập công, Hà Nội thắng thuyết phục Hải Phòng: HLV Kewell không lo mất ghế",
+      "link": "https://thanhnien.vn/tien-dao-doi-tuyen-viet-nam-lap-cong-ha-noi-thang-thuyet-phuc-hai-phong-hlv-kewell-khong-lo-mat-ghe-185261206204047357.htm",
+      "date": "Sun, 06 Dec 26 21:18:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/img9114-1796570865022538017070-84-0-1334-2000-crop-1796571602312523477606.jpeg",
+      "content": "Tiền đạo đội tuyển Việt Nam Nguyễn Văn Tùng đã ghi bàn khai thông bế tắc, góp công lớn giúp CLB Hà Nội thắng thuyết phục 2-0 trước CLB Hải Phòng, ở trận đấu thuộc vòng 10 V-League diễn ra tối 6.12 trên sân Hàng Đẫy."
+    },
+    {
+      "id": 16,
+      "title": "Đường chuyền 'điểm 10' của Quang Hải giúp Công An Hà Nội đánh bại Ninh Bình",
+      "link": "https://tuoitre.vn/duong-chuyen-diem-10-cua-quang-hai-giup-cong-an-ha-noi-danh-bai-ninh-binh-100261206203603669.htm",
+      "date": "12/6/2026 8:58:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/anh-chup-man-hinh-2026-12-06-202330-17965635152971010898109-0-0-714-1364-crop-17965641769151892981106-218-111-714-1058-crop-1796565909814966657696.png",
+      "content": "Đội trưởng Nguyễn Quang Hải tung đường chuyền xuyên tuyến đẹp mắt để kiến tạo cho Leo Artur ghi bàn thắng duy nhất, giúp Công An Hà Nội rời sân Ninh Bình Arena với 3 điểm trong tay."
+    },
+    {
+      "id": 17,
+      "title": "Cầu thủ CAHN bị đá vào đầu ở V-League",
+      "link": "https://vnexpress.net/cau-thu-cahn-bi-da-vao-dau-o-v-league-5153023.html",
+      "date": "Sun, 06 Dec 2026 20:50:33 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/06/2-1796564303-1322-1796564607.gif?w=1200&h=675&q=100&dpr=1&fit=crop&s=IFSxT-M8-H6vz_0q72faqg&t=image",
+      "content": "Ninh Bình- Hậu vệ Hoàng Thái Bình nhận thẻ đỏ vì lỗi pha đá vào đầu Phan Ngọc Tín trong trận Ninh Bình thua Công an Hà Nội 0-1 ở vòng 10 V-League 2026-2027 tối 6/12."
+    },
+    {
+      "id": 18,
+      "title": "Sông Lam Nghệ An vẫn chưa bị đánh bại ở V-League 2026 - 2027",
+      "link": "https://tuoitre.vn/song-lam-nghe-an-van-chua-bi-danh-bai-o-v-league-2026-2027-100261206203208373.htm",
+      "date": "12/6/2026 8:46:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/slna-1796563728653423710880-1796566202211564593856-0-0-778-1486-crop-17965662234151918799160.png",
+      "content": "Tối 6-12, Sông Lam Nghệ An hòa Thanh Hóa 0-0 ở vòng 10 V-League 2026 - 2027, qua đó có mạch 10 trận liên tiếp bất bại."
+    },
+    {
+      "id": 19,
+      "title": "Ninh Bình tạo áp lực khủng, CLB CAHN vẫn thắng nhờ khoảnh khắc tuyệt hay của Quang Hải",
+      "link": "https://thanhnien.vn/ninh-binh-tao-ap-luc-khung-clb-cahn-van-thang-nho-khoanh-khac-tuyet-hay-cua-quang-hai-185261206201221559.htm",
+      "date": "Sun, 06 Dec 26 20:16:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/17965579701976064834878214080769g4389319127729021634547c73dcb7dbda8976b7937b2a25e4f9-1796562374923833856177-36-0-1636-2560-crop-17965624837681453248636.jpg",
+      "content": "Tối 6.12, ở vòng 10 V-League 2026-2027, CLB Công an Hà Nội (CAHN) giành chiến thắng 1-0 trước đội Ninh Bình sau đường kiến tạo rất hay của Quang Hải."
+    },
+    {
+      "id": 20,
+      "title": "Kết quả bóng đá Ninh Bình vs CAHN: Chiến thắng kém vui vì Quang Hải - Báo VietNamNet",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjF6bVgtQXo2OFg1eThUWGUwSVM1QjQ4YmVsd3NMY1B0Mk9uWm50a2FFTGRJVE03T2tLSDY5UkVHcnFLeDRpX2pTNTMzelRrUXZPRllQc3l4aDYzR19EWHBXREJYZ01wdm41NTU5ajFpZGc2OXFKMzIxSTdpeG1HOHhXNWpGRFNmWHpIOUUtczVNRTNNNWdFS0MzNmNyTnNKOEFv?oc=5",
+      "date": "Sun, 06 Dec 2026 13:06:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 21,
+      "title": "Giỗ tổ môn phái Võ Lâm Tân Khánh Bà Trà: Sức sống võ cổ truyền Việt Nam",
+      "link": "https://thanhnien.vn/gio-to-mon-phai-vo-lam-tan-khanh-ba-tra-suc-song-vo-co-truyen-viet-nam-185261206200951834.htm",
+      "date": "Sun, 06 Dec 26 20:04:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/tnw-img1718-17965590584351175520450-0-60-497-855-crop-17965630862671369290985.png",
+      "content": "Ngày 6.12, tại Đình thần Bưng Cù (phường Tân Khánh, TP.HCM), môn phái Võ Lâm Tân Khánh Bà Trà tổ chức lễ giỗ Tổ với sự tham dự của đông đảo võ sư, HLV và môn sinh từ nhiều địa phương."
+    },
+    {
+      "id": 22,
+      "title": "Tin nóng bóng đá 6.12: Bruno Fernandes lập kỷ lục ấn tượng tại Ngoại hạng Anh",
+      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-612-bruno-fernandes-lap-ky-luc-an-tuong-tai-ngoai-hang-anh-1812514.ldo",
+      "date": "Sunday, 06 December 2026 18:30:00 +07:00",
       "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
-      "id": 8,
+      "id": 23,
       "title": "AFC có thay đổi lớn, Việt Nam thêm thuận lợi trong việc giành vé World Cup U17",
       "link": "https://tuoitre.vn/afc-co-thay-doi-lon-viet-nam-them-thuan-loi-trong-viec-gianh-ve-world-cup-u17-100261205220141367.htm",
       "date": "12/6/2026 7:03:00 AM",
@@ -75,139 +210,13 @@
       "content": "Cuộc cải cách thể thức thi đấu các giải bóng đá trẻ của Liên đoàn Bóng đá châu Á (AFC) mở ra cơ hội lớn để U17 Việt Nam thường xuyên góp mặt tại World Cup trong tương lai."
     },
     {
-      "id": 9,
-      "title": "Huấn luyện viên Xabi Alonso tiết lộ chìa khóa giúp Chelsea đánh bại Liverpool",
-      "link": "https://laodong.vn/the-thao/huan-luyen-vien-xabi-alonso-tiet-lo-chia-khoa-giup-chelsea-danh-bai-liverpool-1812134.ldo",
-      "date": "Saturday, 05 December 2026 22:36:03 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
-      "content": ""
-    },
-    {
-      "id": 10,
-      "title": "Đội mạnh nhất Malaysia gây tranh cãi vì 'xem nhẹ' giải Đông Nam Á?",
-      "link": "https://tuoitre.vn/doi-manh-nhat-malaysia-gay-tranh-cai-vi-xem-nhe-giai-dong-nam-a-100261205175857547.htm",
-      "date": "12/5/2026 8:24:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/5/gt7mexpbdtwzktvehwtkvilc1qa7tmdij45r3nv6z0lccimu4enjx0f1e1keg2hillbdrr0fr7ygaqzbznf7dldljcq5whq9tdwvm7s17ze7dt4brwyq-179646-43-0-579-1024-crop-17964680611151824014634.jpg",
-      "content": "Quyết định sử dụng đội hình dự bị trong phần còn lại của Giải vô địch các CLB Đông Nam Á (Shopee Cup) 2026-2027 của Johor Darul Ta'zim (JDT) đang vấp phải những phản ứng trái chiều, đặc biệt từ dư luận Indonesia."
-    },
-    {
-      "id": 11,
-      "title": "Bảng xếp hạng V-League mới nhất: Thể Công Viettel bị đẩy xuống đáy, CLB TP.Đồng Nai vẫn chìm sâu",
-      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-the-cong-viettel-bi-hagl-day-xuong-day-clb-tpdong-nai-van-chim-sau-185261205193938588.htm",
-      "date": "Sat, 05 Dec 26 20:09:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/5/93725939221039189036622416756935456902522082n-17964753874452115182228-137-0-1209-2048-crop-1796475791759943424388.jpeg",
-      "content": "Những bất ngờ liên tiếp đã xảy ra trong ngày thi đấu 5.12 của vòng 10 V-League 2026-2027. Vị trí đáy bảng có sự thay đổi, sau khi CLB TP.Đồng Nai xuất sắc giành 3 điểm trên sân Pleiku của HAGL."
-    },
-    {
-      "id": 12,
-      "title": "Một cầu thủ Việt Nam được xếp vào nhóm 19 ngôi sao trẻ nổi bật châu Á",
-      "link": "https://tuoitre.vn/mot-cau-thu-viet-nam-duoc-xep-vao-nhom-19-ngoi-sao-tre-noi-bat-chau-a-10026120517431416.htm",
-      "date": "12/5/2026 6:06:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/5/le-phat-178973860130245605903-0-0-579-1105-crop-1796466767538956809382.jpeg",
-      "content": "Một ngôi sao trẻ Việt Nam được chuyên trang bóng đá nổi tiếng Rising Ballers (Anh) chọn vào danh sách 19 tài năng trẻ nổi bật của bóng đá châu Á và châu Đại Dương."
-    },
-    {
-      "id": 13,
-      "title": "Báo Indonesia tuyên bố sở hữu thêm siêu sao gốc Hà Lan khiến 'tuyển Việt Nam lo lắng'",
-      "link": "https://tuoitre.vn/bao-indonesia-tuyen-bo-so-huu-them-sieu-sao-goc-ha-lan-khien-tuyen-viet-nam-lo-lang-100261205155403931.htm",
-      "date": "12/5/2026 4:45:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/5/lennox-heitinga-17964604604701097838654-0-0-1005-1920-crop-17964604975531693308599.jpg",
-      "content": "Hàng loạt tờ báo Indonesia đồng loạt nhắc tên tuyển Việt Nam khi đề cập đến khả năng đội tuyển nước này sở hữu Lennox Heitinga, tài năng trẻ đang được đào tạo tại Ajax Amsterdam (Hà Lan)."
-    },
-    {
-      "id": 14,
-      "title": "Arsenal vô địch Premier League, cảnh sát London mất gần 600.000 bảng",
-      "link": "https://laodong.vn/bong-da-quoc-te/arsenal-vo-dich-premier-league-canh-sat-london-mat-gan-600000-bang-1812453.ldo",
-      "date": "Sunday, 06 December 2026 16:17:06 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 15,
-      "title": "Nhận định trận Juventus vs Udinese tại Serie A",
-      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-juventus-vs-udinese-tai-serie-a-1812436.ldo",
-      "date": "Sunday, 06 December 2026 15:46:22 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 16,
-      "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 08:16:02 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
-      "content": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off."
-    },
-    {
-      "id": 17,
-      "title": "Giải Marathon quốc tế TPHCM lập kỷ lục với hơn 25.000 vận động viên",
-      "link": "https://laodong.vn/the-thao/giai-marathon-quoc-te-tphcm-lap-ky-luc-voi-hon-25000-van-dong-vien-1812395.ldo",
-      "date": "Sunday, 06 December 2026 13:46:07 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 18,
-      "title": "Transfer portal, retention, funding for roster now front and center for Arkansas football - Whole Hog Sports",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMklVZ2tyZ2IzWkRsSDZCbXc2V0lOZm9BSlRiTUVPMV9zWXg3Qk9EMjBqUEV0a0FIX3pnTzNLMkhIaHFWamxacDB1RFZtWEhHVzZUUjZqYzlIdzZVNVBPQVFoQjlmem1KMGl6X3gweFlXM0FTUi1ndkR0T0xTUWZaa3NHV3I4eFlZNHpyZ0hnY0tMNW1DSldjTFZIMmx6Qmpod0FLZ1RfUlVESkJYTHN1Q3kxZmI?oc=5",
-      "date": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "id": 24,
+      "title": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk | Football News - Sky Sports",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZmZIUmtyY3dUQzg4bnhkQUZpaTZsVTdPSktSVWhhNnZhLTQybXVQUnU5eVQ1MzFjc3dHMkRkbHV5bWZjSldxeFNkbzJtZ25KcGZWUmpubTI3aFBXbTZiQVlSempCZVNwQ3pZR0lvbFhBZw?oc=5",
+      "date": "Sun, 06 Dec 2026 17:32:36 GMT",
       "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 19,
-      "title": "Pundit thinks Bayern Munich has no reason to sweat Michael Olise transfer rumors - Bavarian Football Works",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTFoxcEE1T2lMVkpXTGtuYmR1TUtsb1c3Tk1DVzgwU21KT0FFeXJESFRWcU55MkUzUWJ6T0VjWWpCMTh5d1BlZzNSTjJodUFWUEtCcEwteVBFc3NnZ19oR2F1WXV0c19DNDk1aDgtM3FfMmgzSTllYWNoUnNNMXNCQTZzMm9Na05vOTd5VXNJRWpwVmNnMTlHRGdzVDRtZWNVeHExckRTV25mUDFXb0dkM0Q4UUFqNWxaRnhvNkFFQnVBZ1Fhd0VXaVJTU2ZWR2VmWVgxekdXUGtmSGotbnFHcjdmQlpxM0NDdTJsTzJtV0p1Zw?oc=5",
-      "date": "Sun, 06 Dec 2026 08:00:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 20,
-      "title": "Tin tức về chuyển nhượng 6/12: MU ký Zabarnyi, Barca lấy Lisandro - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3JKRG1IRzJxMmxwY3lSMTRvRkh5ZzNnS3QyRlNpc0NKTzE2Z1Q1R3FPUkR3NE1MTmFheGJ0eE9FOVpBMF9GTFVpS0cza21BNnpIVkJLNEtTOEJpai00dzZIS2Fad1JyR3NRMnRZUFhfY0gyUmdoRnN4VkRUUjYyUElfLXN5RUJMZjRMd21iYkd4dUpGNHNlSEtydmQ4Qjg?oc=5",
-      "date": "Sun, 06 Dec 2026 07:16:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 21,
-      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 06:23:39 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5dd9/live/4e5c8230-efc4-11f1-a716-1bf9cf1a0445.jpg",
-      "content": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been."
-    },
-    {
-      "id": 22,
-      "title": "U.17 World Cup: Nhật Bản tạo địa chấn nếu loại Pháp, thiết lập cột mốc lịch sử",
-      "link": "https://thanhnien.vn/u17-world-cup-nhat-ban-tao-dia-chan-neu-loai-phap-thiet-lap-cot-moc-lich-su-185261206125512714.htm",
-      "date": "Sun, 06 Dec 26 13:18:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/u17-japan-1-1796536716364174316798-29-0-833-1536-crop-17965367994771687876122.jpg",
-      "content": "U.17 Nhật Bản đứng trước cơ hội lần đầu góp mặt ở bán kết đấu trường U.17 World Cup. Dù vậy, đại diện châu Âu U.17 Pháp là rào cản không dễ vượt qua."
-    },
-    {
-      "id": 23,
-      "title": "Nhận định bóng đá Athletic Bilbao vs Real Madrid tại La Liga",
-      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-athletic-bilbao-vs-real-madrid-tai-la-liga-1812282.ldo",
-      "date": "Sunday, 06 December 2026 12:05:14 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
     }
   ]
 }
