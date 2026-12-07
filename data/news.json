@@ -1,9 +1,18 @@
 {
-  "updated_at": "2026-12-07 08:23:09 +0700",
+  "updated_at": "2026-12-07 17:07:29 +0700",
   "total": 25,
   "items": [
     {
       "id": 1,
+      "title": "Lý do Hansi Flick liên tục nổi giận tại Barcelona",
+      "link": "https://laodong.vn/bong-da-quoc-te/ly-do-hansi-flick-lien-tuc-noi-gian-tai-barcelona-1812953.ldo",
+      "date": "Monday, 07 December 2026 14:58:28 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 2,
       "title": "Báo Úc tiết lộ phương án đồng đăng cai World Cup có tên Việt Nam",
       "link": "https://tuoitre.vn/bao-uc-tiet-lo-phuong-an-dong-dang-cai-world-cup-co-ten-viet-nam-1002612060947541.htm",
       "date": "12/6/2026 10:20:00 AM",
@@ -12,16 +21,52 @@
       "content": "Phương án của cựu Tổng giám đốc Liên đoàn Bóng đá Úc (FA) James Johnson là cùng 5 quốc gia khác, trong đó có Việt Nam, đăng cai World Cup. Ông cũng kêu gọi bóng đá Úc theo đuổi tham vọng tổ chức giải đấu vào năm 2042 hoặc 2046."
     },
     {
-      "id": 2,
-      "title": "Sao MU bí mật đàm phán, muốn rời Old Trafford ngay tháng 1 - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEhmVVJsTzdoTjhCVzRwbkR4U1RZZlNvN2xlV0MyLU1WLTdiaVUtVzVydVpRaXZPS0ExTEcxYzUyUjRwR003OWplMENDaVI5Q09JdFJZUGFCSkNiRVdxclU1ekN4U0ZGUE9JU203dHBjNFN1aHd1RVMwLXY4a2p6VS1tOFdPdDNqQXdXeUN2X1djR05NeXV5SzI0RFc1WXdubHc?oc=5",
-      "date": "Sun, 06 Dec 2026 21:32:01 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "id": 3,
+      "title": "Lượt thích của Olise làm nóng tranh cãi Bayern - Musiala",
+      "link": "https://vnexpress.net/luot-thich-cua-olise-lam-nong-tranh-cai-bayern-musiala-5153255.html",
+      "date": "Mon, 07 Dec 2026 11:48:56 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/07/2fc6f44b8f0b7ea8226befa935a72a-9582-5766-1796618849.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=P7tqxdGkpkdgjuFTAwPj7Q",
+      "content": "Đức- Michael Olise bấm thích bài đăng bảo vệ Jamal Musiala, trong lúc lãnh đạo Bayern bị chỉ trích vì công khai đặt vấn đề về hợp đồng của tiền vệ đang gặp vấn đề sức khỏe."
     },
     {
-      "id": 3,
+      "id": 4,
+      "title": "Lịch đấu tứ kết U.17 World Cup mới nhất: Nhật Bản gây sốc trước người Pháp?",
+      "link": "https://thanhnien.vn/lich-dau-tu-ket-u17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap-185261207013515947.htm",
+      "date": "Mon, 07 Dec 26 06:20:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/japan-17965818087941545842621-81-338-552-1238-crop-1796581853205686225858.jpg",
+      "content": "Tối nay (7.12), vòng tứ kết U.17 World Cup 2026 diễn ra tại khu liên hợp thể thao Aspire Zone (Qatar), mở màn là trận đấu giữa niềm hy vọng cuối cùng của bóng đá châu Á U.17 Nhật Bản và ứng viên vô địch U.17 Pháp."
+    },
+    {
+      "id": 5,
+      "title": "Sau U17 World Cup 2026, chỉ 1 cầu thủ U17 Việt Nam được đá V-League",
+      "link": "https://tuoitre.vn/sau-u17-world-cup-2026-chi-1-cau-thu-u17-viet-nam-duoc-da-v-league-100261207112619104.htm",
+      "date": "12/7/2026 11:40:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/edit-nguyen-luc-3-17966174541931761924412-0-0-539-1029-crop-17966174821661469931330.jpeg",
+      "content": "Chu Ngọc Nguyễn Lực là cầu thủ duy nhất của U17 Việt Nam được đá V-League sau khi trở về từ VCK U17 World Cup 2026."
+    },
+    {
+      "id": 6,
+      "title": "Nhà báo Anh: ‘Việt Nam và các nước Đông Nam Á đủ sức đăng cai World Cup’",
+      "link": "https://thanhnien.vn/nha-bao-anh-viet-nam-va-cac-nuoc-dong-nam-a-du-suc-dang-cai-world-cup-185261207112236976.htm",
+      "date": "Mon, 07 Dec 26 11:28:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/malaysia-17923740923541593531021-117-750-921-2286-crop-17966173150511911996483.jpg",
+      "content": "Theo nhà báo Anh John Duerden, Việt Nam và các quốc gia Đông Nam Á hiện nay đủ sức đứng ra lập liên doanh riêng đăng cai World Cup. 'Họ hoàn toàn có thể tự mình thực hiện điều đó', ông nhấn mạnh."
+    },
+    {
+      "id": 7,
+      "title": "Truyền thông quốc tế quan tâm sát sao Đại hội Thể thao toàn quốc của Việt Nam",
+      "link": "https://tuoitre.vn/truyen-thong-quoc-te-quan-tam-sat-sao-dai-hoi-the-thao-toan-quoc-cua-viet-nam-100261206204726024.htm",
+      "date": "12/7/2026 10:23:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/mma-4-edit-17966155259662007626150-108-162-1298-2434-crop-17966156124311154246344.jpg",
+      "content": "Quy tụ nhiều ngôi sao thể thao ở đẳng cấp quốc tế cùng quy mô tổ chức lớn, Đại hội Thể thao toàn quốc lần thứ X - năm 2026 của Việt Nam đang thu hút sự quan tâm từ nhiều tổ chức truyền thông và chuyên trang thể thao nước ngoài."
+    },
+    {
+      "id": 8,
       "title": "Svitolina gây tranh cãi khi tiết lộ chuyện ly hôn Monfils",
       "link": "https://vnexpress.net/svitolina-gay-tranh-cai-khi-tiet-lo-chuyen-ly-hon-monfils-5152899.html",
       "date": "Sun, 06 Dec 2026 09:52:47 +0700",
@@ -30,16 +75,61 @@
       "content": "Tay vợt nữ số sáu thế giới Elina Svitolina hứng chỉ trích sau khi tiết lộ Gael Monfils bật khóc lúc cô đề nghị ly hôn."
     },
     {
-      "id": 4,
-      "title": "Sao mai' tuyển Việt Nam Nguyễn Văn Trường tái xuất sau hơn 1 năm vắng bóng",
-      "link": "https://tuoitre.vn/sao-mai-tuyen-viet-nam-nguyen-van-truong-tai-xuat-sau-hon-1-nam-vang-bong-100261206225445289.htm",
-      "date": "12/6/2026 11:05:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/van-truong-2-179657209964596362443-90-0-1162-2048-crop-1796572381116875753985.jpg",
-      "content": "Sau hơn 1 năm nghỉ vì chấn thương, tiền vệ Nguyễn Văn Trường đã trở lại và được thi đấu trận CLB Hà Nội gặp Hải Phòng, diễn ra tối 6-12."
+      "id": 9,
+      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
+      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
+      "date": "Mon, 7 Dec 2026 04:23:18 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
-      "id": 5,
+      "id": 10,
+      "title": "Tuyển futsal Việt Nam lỡ cơ hội thi đấu giao hữu tại Croatia",
+      "link": "https://laodong.vn/the-thao/tuyen-futsal-viet-nam-lo-co-hoi-thi-dau-giao-huu-tai-croatia-1813004.ldo",
+      "date": "Monday, 07 December 2026 15:13:45 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 11,
+      "title": "Các cầu thủ Việt kiều thi đấu thăng hoa, ngày khoác áo đội tuyển Việt Nam không còn xa",
+      "link": "https://thanhnien.vn/cac-cau-thu-viet-kieu-thi-dau-thang-hoa-ngay-khoac-ao-doi-tuyen-viet-nam-khong-con-xa-185261207100624786.htm",
+      "date": "Mon, 07 Dec 26 14:47:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/17965662269636104418889209612752g43561440497664087235a7e1e38df2d0a5370f879c2acfc40d9-17966120810041813947251-85-0-1685-2560-crop-17966124567121408284522.jpg",
+      "content": "Ở vòng 10 V-League cuối tuần rồi, nhiều cầu thủ Việt kiều đã tỏa sáng giúp đội nhà có những chiến thắng hoặc điểm số quan trọng. Cơ hội lên đội tuyển Việt Nam ngày càng rộng mở với các cầu thủ này."
+    },
+    {
+      "id": 12,
+      "title": "Quang Hải không dính chấn thương nặng",
+      "link": "https://tuoitre.vn/quang-hai-khong-dinh-chan-thuong-nang-100261207142147753.htm",
+      "date": "12/7/2026 2:27:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/quang-hai-175777217001555270986-82-0-1023-1798-crop-1796628013320487878617.jpeg",
+      "content": "Dù phải rời sân bằng cáng ở trận gặp Ninh Bình, tiền vệ Nguyễn Quang Hải may mắn không dính chấn thương nặng."
+    },
+    {
+      "id": 13,
+      "title": "Vòng loại World Cup 2030 có thể thay đổi, tuyển Việt Nam thêm thuận lợi",
+      "link": "https://laodong.vn/the-thao/vong-loai-world-cup-2030-co-the-thay-doi-tuyen-viet-nam-them-thuan-loi-1812816.ldo",
+      "date": "Monday, 07 December 2026 10:20:53 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 14,
+      "title": "FIFA sắp quyết định quan trọng về World Cup 2030, Việt Nam tăng cơ hội",
+      "link": "https://thanhnien.vn/fifa-sap-quyet-dinh-quan-trong-ve-world-cup-2030-viet-nam-tang-co-hoi-185261207090037062.htm",
+      "date": "Mon, 07 Dec 26 09:09:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/dinh-bac-vn-179119888513338267712-84-181-836-1618-crop-17966087833061753165365.jpg",
+      "content": "Chương trình nghị sự cho cuộc họp Hội đồng FIFA lần thứ 38 diễn ra ngày 16.12 tại Doha, Qatar, với sự chú ý đang đổ dồn đến World Cup 2030, bao gồm vấn đề phân bổ suất tham dự, thể thức vòng play-off…"
+    },
+    {
+      "id": 15,
       "title": "VAR gây tranh cãi hai lần trong trận Chelsea thắng Liverpool",
       "link": "https://vnexpress.net/var-gay-tranh-cai-hai-lan-trong-tran-chelsea-thang-liverpool-5153022.html",
       "date": "Sun, 06 Dec 2026 18:01:02 +0700",
@@ -48,7 +138,34 @@
       "content": "Chelsea hai lần bị từ chối phạt đền trong 23 phút đầu trận thắng Liverpool 3-0 ở vòng 14 Ngoại hạng Anh, giữa lúc những tranh cãi về cách xử lý lỗi chạm tay chưa lắng xuống."
     },
     {
-      "id": 6,
+      "id": 16,
+      "title": "Không ngại MU khủng hoảng, sao tuyển Tây Ban Nha muốn gia nhập lập tức - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmtNUVA0SEE2aFlaYjZDNkxSTmR2OVJoTW96ejdIb1BMWDlkaDlRdzdqa0VKckhLa2wzTEUwNEpMRkUyeDBWLXZaRG1ISk1ydVgzMllLbXZRcGtDSkVyamZTZlZodi1NcldqTWNKbUh2WFpWb29zSXhkTExpcHB4NTd6dmkwZnVCdzF1M3RFc2wwZUR5cGRlOEdYaUo3REdJY3RRZnBpcEFoSWZSRy1KRldn?oc=5",
+      "date": "Mon, 07 Dec 2026 08:43:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 17,
+      "title": "Vì sao người Anh thèm khát cuộc so găng giữa Fury và Joshua?",
+      "link": "https://vnexpress.net/vi-sao-nguoi-anh-them-khat-cuoc-so-gang-giua-fury-va-joshua-5150740.html",
+      "date": "Mon, 07 Dec 2026 15:20:57 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/03/a-nh-ma-n-hi-nh-lu-c-179604755-7795-9397-1796305328.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=jWnDCyhLdCs_-MDWdRQWfQ",
+      "content": "Tyson Fury và Anthony Joshua từng vô địch thế giới, lấp kín các sân vận động và thay đổi diện mạo quyền Anh xứ sương mù. Giờ đây, sau hơn một thập kỷ chờ đợi, họ cuối cùng cũng chuẩn bị bước lên cùng một võ đài."
+    },
+    {
+      "id": 18,
+      "title": "Sao mai' tuyển Việt Nam Nguyễn Văn Trường tái xuất sau hơn 1 năm vắng bóng",
+      "link": "https://tuoitre.vn/sao-mai-tuyen-viet-nam-nguyen-van-truong-tai-xuat-sau-hon-1-nam-vang-bong-100261206225445289.htm",
+      "date": "12/6/2026 11:05:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/van-truong-2-179657209964596362443-90-0-1162-2048-crop-1796572381116875753985.jpg",
+      "content": "Sau hơn 1 năm nghỉ vì chấn thương, tiền vệ Nguyễn Văn Trường đã trở lại và được thi đấu trận CLB Hà Nội gặp Hải Phòng, diễn ra tối 6-12."
+    },
+    {
+      "id": 19,
       "title": "Bảng xếp hạng V-League mới nhất: CLB CAHN trở lại cuộc đua vô địch, HAGL thoát đáy nhưng vẫn nguy to",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-cahn-tro-lai-cuoc-dua-vo-dich-hagl-thoat-day-nhung-van-nguy-to-185261206202119164.htm",
       "date": "Sun, 06 Dec 26 21:25:00 +0700",
@@ -57,7 +174,25 @@
       "content": "Bảng xếp hạng V-League ngày 6.12 đã được định hình, sau khi loạt trận tối nay hạ màn."
     },
     {
-      "id": 7,
+      "id": 20,
+      "title": "England to face Northern Ireland at Netball World Cup",
+      "link": "https://www.bbc.co.uk/sport/netball/articles/cmgj30ye3j09o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 07:17:09 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/045c/live/d3dc8550-f20c-11f1-aa37-a9310bdd8731.jpg",
+      "content": "Two-time runners-up England will face Northern Ireland in the group stage of the 2027 Netball World Cup in Australia."
+    },
+    {
+      "id": 21,
+      "title": "Xạ thủ Trịnh Thu Vinh vào chung kết World Cup Final",
+      "link": "https://vnexpress.net/xa-thu-trinh-thu-vinh-vao-chung-ket-world-cup-final-5153286.html",
+      "date": "Mon, 07 Dec 2026 13:41:24 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/07/09-1796623433-3179-1796623560.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=A6ZyfEW4EpC3pEOpXaWmsQ",
+      "content": "Italy- Trịnh Thu Vinh vào chung kết sau khi xếp thứ hai, với 587 điểm, ở vòng loại 25m súng ngắn thể thao nữ tại World Cup Final 2026 ở Italy."
+    },
+    {
+      "id": 22,
       "title": "Điều gì khiến LĐBĐ Úc muốn mời Việt Nam cùng đăng cai World Cup?",
       "link": "https://tuoitre.vn/dieu-gi-khien-ldbd-uc-muon-moi-viet-nam-cung-dang-cai-world-cup-100261206173303406.htm",
       "date": "12/6/2026 8:13:00 PM",
@@ -66,166 +201,31 @@
       "content": "Không phải ngẫu nhiên Việt Nam xuất hiện trong phương án liên kết đồng đăng cai World Cup của Liên đoàn Bóng đá Úc (FA), theo tiết lộ từ truyền thông quốc gia này mới đây."
     },
     {
-      "id": 8,
-      "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
-      "link": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-      "date": "Sun, 6 Dec 2026 15:28:42 EST",
-      "source": "ESPN Soccer",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
-      "content": ""
-    },
-    {
-      "id": 9,
-      "title": "Messi vs Embolo: so sánh thống kê, giá trị chuyển nhượng và đối đầu | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96dHZCVnltN0F1NjZrNkJ0VE5WelJKcExZQXpWUDF0VFR4X0RoSjE2Zklha004NlE4SEFGQnBxQWd2eFpoNWtmVEVseDJrV0FsdU5TUS14VlNUWEJfcUJiaE1B?oc=5",
-      "date": "Sun, 06 Dec 2026 17:16:44 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 21:05:30 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9108/live/3cdd7400-f1a5-11f1-b840-d5fc1d3f36fd.jpg",
-      "content": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying."
-    },
-    {
-      "id": 11,
-      "title": "Man City CEO sought to 'mislead' Premier League independent commission, full report reveals",
-      "link": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
-      "date": "Sun, 6 Dec 2026 15:28:42 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 12,
-      "title": "Barcelona's Pedri out of Man City Champions League clash with groin injury",
-      "link": "https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game",
-      "date": "Sun, 6 Dec 2026 15:28:42 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 13,
-      "title": "What the Premier League's 958-page report tells us, and what it doesn't",
-      "link": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report",
-      "date": "Sun, 6 Dec 2026 15:07:52 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 14,
-      "title": "O'Neill content with NI's Euro 2028 qualifying group",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 19:25:38 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e0a7/live/0f9461c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
-      "content": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal."
-    },
-    {
-      "id": 15,
-      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 18:56:29 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c379/live/57038dd0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
-      "content": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March."
-    },
-    {
-      "id": 16,
-      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
-      "date": "Sun, 6 Dec 2026 13:04:49 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 17,
-      "title": "Quang Hải phải đi chụp phim vì nghi chấn thương, HLV Chu Đình Nghiêm và Polking kẻ khóc người cười",
-      "link": "https://thanhnien.vn/quang-hai-phai-di-chup-phim-vi-nghi-chan-thuong-hlv-chu-dinh-nghiem-va-polking-ke-khoc-nguoi-cuoi-185261207000613439.htm",
-      "date": "Mon, 07 Dec 26 00:10:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/17965604423056100184572596783509g435366665535193967030e72089a7eb224cefb7377bb161e641-17965764061011686093158-287-0-1627-2560-crop-17965766024332054605591.jpg",
-      "content": "Thất bại 0-1 trước CLB Công an Hà Nội (CAHN) ngay trên sân nhà tối 6.12 khiến HLV Chu Đình Nghiêm không giấu được sự tiếc nuối. Trong khi đó, HLV Polking hài lòng với màn thể hiện của các học trò, khẳng định CLB CAHN xứng đáng có 3 điểm."
-    },
-    {
-      "id": 18,
-      "title": "'Chung kết ngược' gay cấn hôm nay: Cuộc đấu trí khốc liệt, thầy Lee tiễn á quân V-League... xuống hạng?",
-      "link": "https://thanhnien.vn/chung-ket-nguoc-gay-can-hom-nay-cuoc-dau-tri-khoc-liet-thay-lee-tien-a-quan-v-league-xuong-hang-185261206153837663.htm",
-      "date": "Mon, 07 Dec 26 00:00:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/17962061215204565676173657170456g631402362146814613936617023cc1743fc7b20d2638494912c-179654588673316884258-58-0-1398-2560-crop-17965459456881874862525.jpg",
-      "content": "Chiến thắng của tân binh CLB TP.Đồng Nai trước HAGL hôm 5.12 đã đẩy Thể Công Viettel xuống đứng cuối ở bảng xếp hạng V-League. Từ vị thế ứng viên vô địch, đội bóng ngành quân đội lúc này đang phải chật vật đua trụ hạng."
-    },
-    {
-      "id": 19,
-      "title": "Việt kiều Pháp giúp Hà Nội FC trở lại đường đua V-League",
-      "link": "https://vnexpress.net/viet-kieu-phap-giup-ha-noi-fc-tro-lai-duong-dua-v-league-5153053.html",
-      "date": "Sun, 06 Dec 2026 22:47:32 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/06/1796566127543c317c4c54cdd39905-2866-6837-1796570079.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kZfISDzUjU-hH-zi8_MNTA",
-      "content": "Hà Nội- Aymeric Faurand-Tournaire ghi bàn và kiến tạo giúp Hà Nội FC thắng Hải Phòng 2-0 ở vòng 10, để vươn lên thứ tư V-League 2026-2027."
-    },
-    {
-      "id": 20,
-      "title": "Tin nóng bóng đá 6.12: Bruno Fernandes lập kỷ lục ấn tượng tại Ngoại hạng Anh",
-      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-612-bruno-fernandes-lap-ky-luc-an-tuong-tai-ngoai-hang-anh-1812514.ldo",
-      "date": "Sunday, 06 December 2026 18:30:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 21,
-      "title": "Việt Nam từng được Australia tính đến trong kế hoạch đăng cai World Cup",
-      "link": "https://laodong.vn/the-thao/viet-nam-tung-duoc-australia-tinh-den-trong-ke-hoach-dang-cai-world-cup-1812411.ldo",
-      "date": "Sunday, 06 December 2026 14:33:56 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 22,
-      "title": "AFC có thay đổi lớn, Việt Nam thêm thuận lợi trong việc giành vé World Cup U17",
-      "link": "https://tuoitre.vn/afc-co-thay-doi-lon-viet-nam-them-thuan-loi-trong-viec-gianh-ve-world-cup-u17-100261205220141367.htm",
-      "date": "12/6/2026 7:03:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/92425771911537431303531061886411343375637989n11zon-17956078607472088225645-230-121-1172-1919-crop-1796515840055741081199.jpg",
-      "content": "Cuộc cải cách thể thức thi đấu các giải bóng đá trẻ của Liên đoàn Bóng đá châu Á (AFC) mở ra cơ hội lớn để U17 Việt Nam thường xuyên góp mặt tại World Cup trong tương lai."
-    },
-    {
       "id": 23,
-      "title": "Từ nỗi thất vọng World Cup đến màn hồi sinh của Neymar tại Santos",
-      "link": "https://laodong.vn/bong-da-quoc-te/tu-noi-that-vong-world-cup-den-man-hoi-sinh-cua-neymar-tai-santos-1812422.ldo",
-      "date": "Sunday, 06 December 2026 15:36:27 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "title": "Giải mã việc kỷ lục bơi bể ngắn bị phá 32 lần ở Bắc Kinh",
+      "link": "https://vnexpress.net/giai-ma-viec-ky-luc-boi-be-ngan-bi-pha-32-lan-o-bac-kinh-5153161.html",
+      "date": "Mon, 07 Dec 2026 14:00:00 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/07/a-nh-ma-n-hi-nh-lu-c-179661195-8923-6709-1796612333.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=ZbTDFLCnZ8MBeUDWGj-EVw",
+      "content": "Trung Quốc- 4 đội cùng bơi nhanh hơn kỷ lục thế giới ở cuộc đua cuối giải vô địch bể 25m tại Bắc Kinh, nơi Mỹ giành 22 HC vàng và Kate Douglass ba lần xô đổ cột mốc cũ ở cùng một cự ly."
     },
     {
       "id": 24,
-      "title": "Michigan Football WR Set to Enter Transfer Portal. - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0FJdGk0U0E4ZzRqLXBJTzRQaWg1empsN0J5WklnSHRNcTF3blJHS3ZLdGdNVWJzcnBzYjcycldWQzRnMXpPYmZzR0IyaF9lZms2OXNBZGxPTXZCRWxvRlUxc05CTWtCN3EzN3hreDRTWUpZV0ZYb09SLUhqR3JDeGVKdlNrTUo0TGYwM1U5UUVvVEJDd3FQRUpR?oc=5",
-      "date": "Sun, 06 Dec 2026 21:21:53 GMT",
-      "source": "Google News EN",
+      "title": "Ngôi sao mới của Tottenham",
+      "link": "https://laodong.vn/bong-da-quoc-te/ngoi-sao-moi-cua-tottenham-1812856.ldo",
+      "date": "Monday, 07 December 2026 11:50:30 +07:00",
+      "source": "Lao Dong",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "content": ""
     },
     {
       "id": 25,
-      "title": "Michigan football transfer portal tracker: Who's coming, going at U-M - Detroit Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3VadmhqTzF3UGthV3V4eUZqUG9TR2JMOUpCSFQxY016dWhlUXB1NHhIZU83UXlvY3J5cHp0eF94NW1QdjQ5T1JoN3M4N1RyUlhrdUdSX2R4WjRZSDVtRG5kMklybHFYZ0Y0SkJublhCRGlSVnlJVFowS0R5eHVhOWNCMVRzWFp0VGl6M2xoYTRWc1ZmbzQ4QkphYlNUUkd6WXZMVEdwTHI1STc1QnluTWdOYnFVSHkwVDZyNGFiUjMxeURna0swaUxiem51M1BMSWtybVE5YTRWRFFE?oc=5",
-      "date": "Sun, 06 Dec 2026 21:10:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Sao trẻ Chu Ngọc Nguyễn Lực và chiến lược đào tạo trẻ của bầu Hiển",
+      "link": "https://thanhnien.vn/sao-tre-chu-ngoc-nguyen-luc-va-chien-luoc-dao-tao-tre-cua-bau-hien-185261207111100697.htm",
+      "date": "Mon, 07 Dec 26 11:20:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/hanoi3tttn7-12-26-17966164771441615984438-25-0-1509-2375-crop-1796616620986592351363.jpg",
+      "content": "Phút 87 trận Hà Nội FC thắng Hải Phòng vòng 10 V-League 2026-2027 ngày 6.12, Nguyễn Lực vào sân thay Quả bóng vàng 2019 Hùng Dũng. Đó là bước tiếp theo trong chiến lược trẻ hóa cầu thủ của bầu Hiển, chuẩn bị cho chu kỳ thành công mới của CLB Hà Nội."
     }
   ]
 }
