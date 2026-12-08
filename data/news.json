@@ -1,18 +1,54 @@
 {
-  "updated_at": "2026-12-08 06:55:50 +0700",
-  "total": 23,
+  "updated_at": "2026-12-08 16:14:43 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
-      "title": "Báo Úc tiết lộ phương án đồng đăng cai World Cup có tên Việt Nam",
-      "link": "https://tuoitre.vn/bao-uc-tiet-lo-phuong-an-dong-dang-cai-world-cup-co-ten-viet-nam-1002612060947541.htm",
-      "date": "12/6/2026 10:20:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/ika6vu1d5ijwkvzvzi12bkjgllrgmmmkubfkj4u98xmxvh160nr3ws1c-kiswbpcfyl57lasrehsildoezffvcl4kgjmri-6k41ypuzw3drrzwvxggu-179652-0-244-856-1879-crop-17965273919661726896406.jpg",
-      "content": "Phương án của cựu Tổng giám đốc Liên đoàn Bóng đá Úc (FA) James Johnson là cùng 5 quốc gia khác, trong đó có Việt Nam, đăng cai World Cup. Ông cũng kêu gọi bóng đá Úc theo đuổi tham vọng tổ chức giải đấu vào năm 2042 hoặc 2046."
+      "title": "Messi lên tiếng về hợp đồng mới với Inter Miami, tiết lộ thời điểm khó khăn",
+      "link": "https://thanhnien.vn/messi-len-tieng-ve-hop-dong-moi-voi-inter-miami-tiet-lo-thoi-diem-kho-khan-185261208083708838.htm",
+      "date": "Tue, 08 Dec 26 08:50:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/8/messi-thi-dau-1789264216000252747987-18-656-822-2192-crop-179669379454997544679.jpg",
+      "content": "Messi vừa có cuộc phỏng vấn riêng với kênh ESPN kể từ sau thất bại tại MLS Cup. Danh thủ 39 tuổi thừa nhận, anh đã trải qua nửa sau năm 2026 đầy khó khăn, và đang cố gắng tìm lại niềm vui chơi bóng."
     },
     {
       "id": 2,
+      "title": "U17 Việt Nam và bóng đá châu Á hết cơ hội vô địch World Cup - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUJRUFFRQ1lIMFBqdzdjazQ0RlNJeG5TZXlNejZycnhmZ1FhaUZvWXhVQlVXdDFTWVMwc25reGVlZFpmcndFRUU0Mm92dnFnUVE4SFpEdTN1T1RXQ3dQVllWUTBoZ2JUVENPWUNfaS03bzlUdEs3cWxvdkRIS3EyNlk1dzVFeU9YWDNXME9UWGhQaEw0S0N2M1M3TjJkU05OanVWOV9KWFFVaUMzd1hLZm0yY9IBuAFBVV95cUxQT2dHNC1nbTRWSEpjOHdqN2ZXcUpzbU5rMFdKY2pjbnRzMDdKcUk5MlR5X1o5SHltNk43X2xaLUszdFpEWTdNOEpKRUd4RHhJc0hWa2xFRDk2V0tCSVlHQ0JhT0lCT3duODJZVWZxQTdkQnFMalhra0l2aFNRTDFaMmhnWTZsa3dYYjR2MFRrQlE1dl90SEM2M0RRb1Z0VlFsMG5kZGdqQUZUeU0yVzNwa0RWWTc3OHNz?oc=5",
+      "date": "Tue, 08 Dec 2026 03:37:57 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 3,
+      "title": "Tin vui cho các ngôi sao thể thao trẻ Việt Nam - có thêm sân chơi hấp dẫn",
+      "link": "https://tuoitre.vn/tin-vui-cho-cac-ngoi-sao-the-thao-tre-viet-nam-co-them-san-choi-hap-dan-100261207224338629.htm",
+      "date": "12/8/2026 8:27:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/edit-nguyen-thi-thu-huyen-cau-long-2-1785918553227662971354-17859217792451017528640-278-710-1247-2560-crop-17966577307511617270791.jpeg",
+      "content": "Các tài năng thể thao trẻ Việt Nam sẽ có thêm cơ hội cọ xát quốc tế khi Đại hội Thể thao trẻ Đông Nam Á mở rộng (SEA Plus Youth Games) xác nhận lần đầu tiên được tổ chức tại Philippines vào tháng 12-2027."
+    },
+    {
+      "id": 4,
+      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
+      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
+      "date": "Mon, 7 Dec 2026 23:44:19 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 5,
+      "title": "V-League: Mong lắm chuyển nhượng giữa mùa giải - thethaovanhoa.vn",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSm9fYy1rbjlic0w3QkhTVG00N1FEcXAwVWdpek1mMG02Y1pfMUNSeFQzWHdRVTdKZDl5LTNfSElNc0NQaWxyc2JtdVhUN1JhWnh3RWdaMEVqdVpPbTJ6Y2NlYWhpYk9SN0h5THNST196Smx0Y25pWjdhLWoycTA3UWROdldPS3plY2NQTl9FT0FJNXJ2WlE?oc=5",
+      "date": "Tue, 08 Dec 2026 00:49:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 6,
       "title": "CHÍNH THỨC: Vừa sa thải Wilcox, MU lập tức chiêu mộ người cũ Man City - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdG5NMWNvcVNpNng4U0hjS3piaVdHTjZMVUhqUm5vNWJCU3JLZ1NqZE1TdUtpSjFPcC1mY3k1RDAxN2U3RkdiWnQtS2FUY3V3a05vTjhGTjFWWWhHX2hmU05zb1hwcGlfSFVaNHhzbDVLQVhzSWFMcEQyM2FqRVpRYzFZRFA3ZllVb2ozWHZrei13YklRVE9BSnRsdEJHRGxaUjhHdVFnamdlcVFvVVczY0syZw?oc=5",
       "date": "Mon, 07 Dec 2026 12:57:33 GMT",
@@ -21,34 +57,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 3,
-      "title": "Lịch đấu tứ kết U.17 World Cup mới nhất: Nhật Bản gây sốc trước người Pháp?",
-      "link": "https://thanhnien.vn/lich-dau-tu-ket-u17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap-185261207013515947.htm",
-      "date": "Mon, 07 Dec 26 06:20:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/japan-17965818087941545842621-81-338-552-1238-crop-1796581853205686225858.jpg",
-      "content": "Tối nay (7.12), vòng tứ kết U.17 World Cup 2026 diễn ra tại khu liên hợp thể thao Aspire Zone (Qatar), mở màn là trận đấu giữa niềm hy vọng cuối cùng của bóng đá châu Á U.17 Nhật Bản và ứng viên vô địch U.17 Pháp."
-    },
-    {
-      "id": 4,
-      "title": "Svitolina gây tranh cãi khi tiết lộ chuyện ly hôn Monfils",
-      "link": "https://vnexpress.net/svitolina-gay-tranh-cai-khi-tiet-lo-chuyen-ly-hon-monfils-5152899.html",
-      "date": "Sun, 06 Dec 2026 09:52:47 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/06/d6yo3f2jmzm3lpr2vxrrzizlxq-179-3305-3626-1796525470.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JCWE5-IaolHLdBTkEO6hTQ",
-      "content": "Tay vợt nữ số sáu thế giới Elina Svitolina hứng chỉ trích sau khi tiết lộ Gael Monfils bật khóc lúc cô đề nghị ly hôn."
-    },
-    {
-      "id": 5,
-      "title": "Giải Ngoại hạng Anh sắp được đặt cược hợp pháp tại Việt Nam",
-      "link": "https://thanhnien.vn/giai-ngoai-hang-anh-sap-duoc-dat-cuoc-hop-phap-tai-viet-nam-185261207205515138.htm",
-      "date": "Tue, 08 Dec 26 04:35:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/1-17966515614171193659544-27-0-777-1200-crop-17966515797231993487724.jpg",
-      "content": "Nghị định thay thế Nghị định 06 năm 2017 về kinh doanh đặt cược đua ngựa, đua chó và bóng đá quốc tế dự kiến ban hành trong năm 2027."
-    },
-    {
-      "id": 6,
+      "id": 7,
       "title": "Lý do Hansi Flick liên tục nổi giận tại Barcelona",
       "link": "https://laodong.vn/bong-da-quoc-te/ly-do-hansi-flick-lien-tuc-noi-gian-tai-barcelona-1812953.ldo",
       "date": "Monday, 07 December 2026 14:58:28 +07:00",
@@ -57,156 +66,138 @@
       "content": ""
     },
     {
-      "id": 7,
-      "title": "Lượt thích của Olise làm nóng tranh cãi Bayern - Musiala",
-      "link": "https://vnexpress.net/luot-thich-cua-olise-lam-nong-tranh-cai-bayern-musiala-5153255.html",
-      "date": "Mon, 07 Dec 2026 11:48:56 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/07/2fc6f44b8f0b7ea8226befa935a72a-9582-5766-1796618849.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=P7tqxdGkpkdgjuFTAwPj7Q",
-      "content": "Đức- Michael Olise bấm thích bài đăng bảo vệ Jamal Musiala, trong lúc lãnh đạo Bayern bị chỉ trích vì công khai đặt vấn đề về hợp đồng của tiền vệ đang gặp vấn đề sức khỏe."
-    },
-    {
       "id": 8,
-      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 21:16:15 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png",
-      "content": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more."
+      "title": "Enzo Maresca nói thẳng về khả năng Haaland rời Man City",
+      "link": "https://laodong.vn/bong-da-quoc-te/enzo-maresca-noi-thang-ve-kha-nang-haaland-roi-man-city-1813354.ldo",
+      "date": "Tuesday, 08 December 2026 11:59:32 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 9,
-      "title": "Không ngại MU khủng hoảng, sao tuyển Tây Ban Nha muốn gia nhập lập tức - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmtNUVA0SEE2aFlaYjZDNkxSTmR2OVJoTW96ejdIb1BMWDlkaDlRdzdqa0VKckhLa2wzTEUwNEpMRkUyeDBWLXZaRG1ISk1ydVgzMllLbXZRcGtDSkVyamZTZlZodi1NcldqTWNKbUh2WFpWb29zSXhkTExpcHB4NTd6dmkwZnVCdzF1M3RFc2wwZUR5cGRlOEdYaUo3REdJY3RRZnBpcEFoSWZSRy1KRldn?oc=5",
-      "date": "Mon, 07 Dec 2026 20:45:59 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Messi trải lòng về năm 2026 khó khăn",
+      "link": "https://laodong.vn/bong-da-quoc-te/messi-trai-long-ve-nam-2026-kho-khan-1813326.ldo",
+      "date": "Tuesday, 08 December 2026 11:12:40 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
     },
     {
       "id": 10,
-      "title": "Truyền thông quốc tế quan tâm sát sao Đại hội Thể thao toàn quốc của Việt Nam",
-      "link": "https://tuoitre.vn/truyen-thong-quoc-te-quan-tam-sat-sao-dai-hoi-the-thao-toan-quoc-cua-viet-nam-100261206204726024.htm",
-      "date": "12/7/2026 10:23:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/mma-4-edit-17966155259662007626150-108-162-1298-2434-crop-17966156124311154246344.jpg",
-      "content": "Quy tụ nhiều ngôi sao thể thao ở đẳng cấp quốc tế cùng quy mô tổ chức lớn, Đại hội Thể thao toàn quốc lần thứ X - năm 2026 của Việt Nam đang thu hút sự quan tâm từ nhiều tổ chức truyền thông và chuyên trang thể thao nước ngoài."
+      "title": "Ronaldo và Messi chưa từng bầu cho nhau ở Quả Bóng Vàng FIFA",
+      "link": "https://vnexpress.net/ronaldo-va-messi-chua-tung-bau-cho-nhau-o-qua-bong-vang-fifa-5153608.html",
+      "date": "Tue, 08 Dec 2026 11:12:10 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/08/ronaldo-1796699109-8431-1796699379.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=64Q9_8OQFgqwW4D7tpWItQ",
+      "content": "Cristiano Ronaldo và Lionel Messi chia nhau cả sáu Quả Bóng Vàng FIFA giai đoạn 2010-2015, dù chưa một lần điền tên đối phương vào lá phiếu của mình."
     },
     {
       "id": 11,
-      "title": "📈Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
-      "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
-      "date": "Mon, 7 Dec 2026 14:12:58 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "title": "Vì sao Thái Lan không có tên trong liên minh đăng cai World Cup của LĐBĐ Úc?",
+      "link": "https://tuoitre.vn/vi-sao-thai-lan-khong-co-ten-trong-lien-minh-dang-cai-world-cup-cua-ldbd-uc-100261207215847033.htm",
+      "date": "12/8/2026 6:31:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/infantino-thai-lan-2-17876580830771226015291-167-620-1155-2508-crop-17966546675341319020111.jpg",
+      "content": "Từng giữ vai trò đầu tàu trong kế hoạch đưa World Cup đến Đông Nam Á, Thái Lan lại không có tên trong phương án liên minh do Liên đoàn Bóng đá Úc nghiên cứu, khiến dư luận xứ chùa vàng không khỏi thắc mắc."
     },
     {
       "id": 12,
-      "title": "1 Player Each Premier League Club Should Target in 2027 January Transfer Window - Bleacher Report",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkJEWC0xakhSVmVFMUxFTnFncjlFdkltTVA3Z1lfcDNId2N6OGt6WEdLWF91dGdhaGd4VlZYV3FXdms1c0NvbzZ2ZVR2aUZ5ZUJKR21XN2tVWEdPSzdFeU04STRreEk3ZkMzZU1OdTBac2pfZ1oyZEhSbjhabXl6SnZ0VXJYT0xuSkxRN0Z2S3dYR3E0a1FhaU5iS2RHcDhFYm1NOE45RTJackM2cV9pUFlmMnJlTUM0U0xQQ1Z3?oc=5",
-      "date": "Mon, 07 Dec 2026 16:21:15 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 13,
-      "title": "Bảng xếp hạng V-League sau vòng 10: CLB Hà Nội áp sát top 3",
-      "link": "https://tuoitre.vn/bang-xep-hang-v-league-sau-vong-10-clb-ha-noi-ap-sat-top-3-100261207222536982.htm",
-      "date": "12/7/2026 10:37:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/93810447016095194378837942083099064235603861n-17966567755641880192849-147-420-784-1636-crop-17966569642031084449732.jpg",
-      "content": "CLB Hà Nội đã có chiến thắng 2-0 trước Hải Phòng, áp sát top 3 V-League 2026. Theo dõi bảng xếp hạng mới nhất và thông tin chi tiết."
-    },
-    {
-      "id": 14,
-      "title": "Sau U17 World Cup 2026, chỉ 1 cầu thủ U17 Việt Nam được đá V-League",
-      "link": "https://tuoitre.vn/sau-u17-world-cup-2026-chi-1-cau-thu-u17-viet-nam-duoc-da-v-league-100261207112619104.htm",
-      "date": "12/7/2026 11:40:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/edit-nguyen-luc-3-17966174541931761924412-0-0-539-1029-crop-17966174821661469931330.jpeg",
-      "content": "Chu Ngọc Nguyễn Lực là cầu thủ duy nhất của U17 Việt Nam được đá V-League sau khi trở về từ VCK U17 World Cup 2026."
-    },
-    {
-      "id": 15,
-      "title": "Nhà báo Anh: ‘Việt Nam và các nước Đông Nam Á đủ sức đăng cai World Cup’",
-      "link": "https://thanhnien.vn/nha-bao-anh-viet-nam-va-cac-nuoc-dong-nam-a-du-suc-dang-cai-world-cup-185261207112236976.htm",
-      "date": "Mon, 07 Dec 26 11:28:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/malaysia-17923740923541593531021-117-750-921-2286-crop-17966173150511911996483.jpg",
-      "content": "Theo nhà báo Anh John Duerden, Việt Nam và các quốc gia Đông Nam Á hiện nay đủ sức đứng ra lập liên doanh riêng đăng cai World Cup. 'Họ hoàn toàn có thể tự mình thực hiện điều đó', ông nhấn mạnh."
-    },
-    {
-      "id": 16,
-      "title": "Vòng loại World Cup 2030 có thể thay đổi, tuyển Việt Nam thêm thuận lợi",
-      "link": "https://laodong.vn/the-thao/vong-loai-world-cup-2030-co-the-thay-doi-tuyen-viet-nam-them-thuan-loi-1812816.ldo",
-      "date": "Monday, 07 December 2026 10:20:53 +07:00",
+      "title": "Dự đoán kết quả Man United vs RB Leipzig Champions League 2026/2027",
+      "link": "https://laodong.vn/infographic/du-doan-ket-qua-man-united-vs-rb-leipzig-champions-league-20262027-1813384.ldo",
+      "date": "Tuesday, 08 December 2026 11:00:00 +07:00",
       "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": ""
     },
     {
-      "id": 17,
-      "title": "FIFA sắp quyết định quan trọng về World Cup 2030, Việt Nam tăng cơ hội",
-      "link": "https://thanhnien.vn/fifa-sap-quyet-dinh-quan-trong-ve-world-cup-2030-viet-nam-tang-co-hoi-185261207090037062.htm",
-      "date": "Mon, 07 Dec 26 09:09:00 +0700",
+      "id": 13,
+      "title": "Malaysia được đề cập trong kế hoạch đăng cai World Cup 2046",
+      "link": "https://laodong.vn/the-thao/malaysia-duoc-de-cap-trong-ke-hoach-dang-cai-world-cup-2046-1813443.ldo",
+      "date": "Tuesday, 08 December 2026 10:44:43 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 14,
+      "title": "Nhận định bóng đá Man United vs RB Leipzig tại Champions League",
+      "link": "https://laodong.vn/the-thao/nhan-dinh-bong-da-man-united-vs-rb-leipzig-tai-champions-league-1813430.ldo",
+      "date": "Tuesday, 08 December 2026 10:29:28 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": ""
+    },
+    {
+      "id": 15,
+      "title": "Man City mạo hiểm khi đối đầu Premier League",
+      "link": "https://laodong.vn/bong-da-quoc-te/man-city-mao-hiem-khi-doi-dau-premier-league-1812955.ldo",
+      "date": "Tuesday, 08 December 2026 10:27:37 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 16,
+      "title": "Lịch đấu tứ kết U.17 World Cup mới nhất: Nhật Bản gây sốc trước người Pháp?",
+      "link": "https://thanhnien.vn/lich-dau-tu-ket-u17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap-185261207013515947.htm",
+      "date": "Mon, 07 Dec 26 06:20:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/dinh-bac-vn-179119888513338267712-84-181-836-1618-crop-17966087833061753165365.jpg",
-      "content": "Chương trình nghị sự cho cuộc họp Hội đồng FIFA lần thứ 38 diễn ra ngày 16.12 tại Doha, Qatar, với sự chú ý đang đổ dồn đến World Cup 2030, bao gồm vấn đề phân bổ suất tham dự, thể thức vòng play-off…"
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/6/japan-17965818087941545842621-81-338-552-1238-crop-1796581853205686225858.jpg",
+      "content": "Tối nay (7.12), vòng tứ kết U.17 World Cup 2026 diễn ra tại khu liên hợp thể thao Aspire Zone (Qatar), mở màn là trận đấu giữa niềm hy vọng cuối cùng của bóng đá châu Á U.17 Nhật Bản và ứng viên vô địch U.17 Pháp."
+    },
+    {
+      "id": 17,
+      "title": "Messi struggled to find 'joy' on pitch in difficult end to Miami season",
+      "link": "https://www.espn.com/soccer/story/_/id/50716806/messi-joy-struggling-end-miami-season",
+      "date": "Mon, 7 Dec 2026 20:47:03 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
     },
     {
       "id": 18,
-      "title": "Transfer Tracker: Alabama Football Portal Headquarters - On3",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVRHMHoyVG5HZDNzYXowczdOcWtnYUZjbzdlUHAtbGhPQjNSbWdEeXJDN3JUR3RlRlhibnRENUdpaDltUThnWFNNdFhnalcyMVhQckw3cWxSX2xCN1JSV2JYVWRXeEdnNWs3b0RIZkwwWDdETWNCNWQ4WV9KZ0hwY0hzS2JLOUtMcDR1RXlITV9qSC1Vc191cW5VaXpWbUN4SkxaOEVXZjlRbmFi?oc=5",
-      "date": "Mon, 07 Dec 2026 21:33:33 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Messi commits to Inter Miami's MLS Sprint Season amid reports of possible move",
+      "link": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
+      "date": "Mon, 7 Dec 2026 20:39:25 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
     },
     {
       "id": 19,
-      "title": "College football transfer portal live updates, news: Alabama backup QB Austin Mack enters portal amid Crimson Tide turmoil - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVE1EeXVkUWVSSFBzUlJLOHkxck1NQW5yR0NMUU45ckFSWGRKeUxaNm81OHRreEdOMzU4S00xSkUwNU1aS3JYRWtNRWpqeV9JazRvbE0wS2NaSnNlSTZock52RHhSenFMeXNBU3lUeVcteHRlVy1VUHlFUXFKdGdfOTg3dG10QjFPU2k0WmJYa3JTR2N6VWFlb3FOemMwWHJ3cktrQ24zMGlEaUt1Zmtkam9RUVVySWlGVEdNNmU3ZTB5MUM4alZmRzhmcjhXMGlMTkJNcUk2S0hrMWlXX3gxRWVfNkhJX2xSNWloTm1KR09wa2FGakdoblNHYUdjT2xfSUg2WG4zTVVBRlhBVnM0?oc=5",
-      "date": "Mon, 07 Dec 2026 21:18:53 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Ronaldo và Messi chưa từng bầu cho nhau ở Quả bóng vàng",
+      "link": "https://laodong.vn/the-thao/ronaldo-va-messi-chua-tung-bau-cho-nhau-o-qua-bong-vang-1813305.ldo",
+      "date": "Tuesday, 08 December 2026 07:27:45 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": ""
     },
     {
       "id": 20,
-      "title": "FSU football transfer portal tracker: Latest on roster movement - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjlBTk04QmdsVjVfS0FIam9jT2JvRndTdThDQjhUWmtNT0xzSVZaYmF1dlV0SkNLSExhbGlxdjhFTEh0M0h6N3VkOWhDMEtOb2Y3RTYycHJ6alJ5UnoxSlZQMG9XU0prbm5xVHFQejhkYzZkSng2X3hqYUtLR2lSanJqNmV5Tk5IanI1b0J6bjNBX0EzVWxKVXZqVUt2UjVTRVViTw?oc=5",
-      "date": "Mon, 07 Dec 2026 21:09:10 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Ronaldo chưa từng bầu Quả bóng vàng cho Messi và Messi cũng... chưa từng bầu cho Ronaldo",
+      "link": "https://tuoitre.vn/ronaldo-chua-tung-bau-qua-bong-vang-cho-messi-va-messi-cung-chua-tung-bau-cho-ronaldo-100261208064400219.htm",
+      "date": "12/8/2026 6:58:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/messi-qbv-2012-1796686482185263524887-0-0-1072-2048-crop-1796686504859782518229.jpg",
+      "content": "Cristiano Ronaldo, Robert Lewandowski và cả huyền thoại bóng đá Hàn Quốc Park Ji Sung nằm trong danh sách những ngôi sao chưa từng bầu chọn cho Lionel Messi ở cuộc đua Quả bóng vàng giai đoạn 2010-2015."
     },
     {
       "id": 21,
-      "title": "FSU football transfer portal tracker: Latest on roster movement - Tallahassee Democrat",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLWFsVDdlcXVTbUpOM192a3FFSU5GbEtDc2g5VEJxQ3V5dW1pSEJPZ1p3YnlsbHZaNzFGcDBuNkp0XzZTbzdPSE9uS0xVU3VqSlhBRDZBWm9KVW9TZkplc1ZjWnFWSE1tOVRuVFVoTEpNUW1WRURLOXVJOXJHWHFvNFR0TG1jTnlSZkhtY195UG9TcDNSbUJ4SkVseWJabVhLME9wVUg0eEhKUXQ0U19iS0ZDSkdVUDNrUE5JV0QxTWl6YnF6ekpYbU1YT0hkd0hwZnNEN1NUVnZUV3VfdENzYXBKZGlfU085VWc?oc=5",
-      "date": "Mon, 07 Dec 2026 21:09:00 GMT",
-      "source": "Google News EN",
+      "title": "Tin đồn chuyển nhượng sáng 8/12: Haaland cân nhắc tới Barcelona; Real định giá bán Vinicius - yeuthethao.net.vn",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONmVvRjl0VzJHSG9TcnE2NEh2SE0yUWUzZ1ZRUmxhbGFLUFZTdlduc2dEaW1vMXBDbi1JMnVBa0NvemZGOGdsV0dySi1CejRod05uSlZqVVR0Y0VoR0dwWE93eDR6ZV93VXptalg1LUd3V05SZXg4Y1E0ZmNzMTgwdVBSVHhuMk5zOHd6enFRMWw5Z3BmajJyTVBDZng5S3lBLXJUSFQtSkowc2pqZ0g4UmgyVXJ5LUVmaEw3UnRPcWt0ZzVTYlE?oc=5",
+      "date": "Mon, 07 Dec 2026 22:50:00 GMT",
+      "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 22,
-      "title": "Transfer portal tracker: Which Illini players are leaving via the transfer portal - 247Sports",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjl1eDREekRCLXVsWXZsLXludzRXdkZmZi1qVHpJQU42Rm5UM2Y3X0lPNXloV1pKUjE3bTJ1b1l5am1rS0p1a2VkT0hTSUpsTklDckFWcVJWWjl2TWpyVjQ3WGtYb09BYVlxRlE0akVBemRMSG5pdUtabEF4MmFCU01CdHY5UXNlYTZQUnpzdmFJNDZsTlJGTkk5TjJqd0g0MGNsbzRJWlRraGpBbENtdmZVd1JyWUtkQXdIUjVSbGlIdlVJZkMyM2pZU2VodnhicFhmUHptVkFEdmp4SWtTT2hMNWJZazQ?oc=5",
-      "date": "Mon, 07 Dec 2026 21:08:35 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 23,
-      "title": "NC State football's 5 biggest transfer portal needs in Year 1 for Philip Rivers - 247Sports",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcGdXRkxhc2JHdUNETVN4dFUyYWllckVlbWFqSFowSEYyNGpoNGJ6eTlWazZHNC1YX01ISEJlUHZvaTNla1YyTVgzeXAwSVZqTGpOX2c1OHd5YTN4Y1c4cHB4a01oZWZxc0RTRjdmZ2JqaUpMaFYzSlBrX083VEtBZWVJenl2MGtjNlJoNFdSSm5ncEFEVUc0SjdGTjFUU19SOUxnWldCdUxUcU5WVkJIdVdHTW5IelJtcm9VVDZFOEwxQlZPTVhXZEQwbUdnbWRsMmJINDVPVWVobTd1WlRiOWN3?oc=5",
-      "date": "Mon, 07 Dec 2026 21:02:18 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "title": "Chuyển nhượng MU 8/12: Đế chế Saudi thâu tóm MU; Sát thủ gật đầu đến Old Trafford; - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckxzMG9uNjhwLWJQMEg2dll6TmN0X1E0WWRXMkYxQTI0b1dMYjBYTncweGduYnlGNXBUV2VLUmVoOUxfa19xeXRmc3F0X1pjQ2RXVDhVX1ZFTklEWXg4NU1JYUhZaVVjb3kzXzkzLUJoUWVIWUtPTTRSQkI1ZlFKeWJvLVVMYWxZZ2FzWUIycmRtcEtFQ3VLTllIblV4Q0tMWFZob2tNVkpUMnZaWU9zSk90VVV2S0V3OHQ1MTh0Zw?oc=5",
+      "date": "Tue, 08 Dec 2026 04:07:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     }
   ]
