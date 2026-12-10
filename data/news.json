@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 04:28:32 +0700",
-  "total": 21,
+  "updated_at": "2026-12-10 16:53:18 +0700",
+  "total": 24,
   "items": [
     {
       "id": 1,
@@ -13,6 +13,87 @@
     },
     {
       "id": 2,
+      "title": "King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 10 Dec 2026 07:01:05 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
+      "content": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League."
+    },
+    {
+      "id": 3,
+      "title": "Saudi Pro League gây bất ngờ với quy định mới về ngoại binh",
+      "link": "https://laodong.vn/bong-da-quoc-te/saudi-pro-league-gay-bat-ngo-voi-quy-dinh-moi-ve-ngoai-binh-1814845.ldo",
+      "date": "Thursday, 10 December 2026 15:05:25 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 4,
+      "title": "HLV Arteta chỉ ra lý do khiến Arsenal gục ngã trước Real Madrid",
+      "link": "https://tuoitre.vn/hlv-arteta-chi-ra-ly-do-khien-arsenal-guc-nga-truoc-real-madrid-100261210094801551.htm",
+      "date": "12/10/2026 10:29:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/hlv-arteta-17968738373321817804909-45-290-356-883-crop-17968738870581882852962.jpg",
+      "content": "Sau thất bại 2-4 trước Real Madrid ngay trên sân nhà Emirates, HLV Mikel Arteta không giấu được sự thất vọng. Ông thẳng thắn thừa nhận sự thiếu kỷ luật và những sai lầm tai hại từ các tình huống cố định đã khiến Arsenal tự bắn vào chân mình."
+    },
+    {
+      "id": 5,
+      "title": "Mourinho tiết lộ cách vùi dập Arsenal",
+      "link": "https://vnexpress.net/mourinho-tiet-lo-cach-vui-dap-arsenal-5153557.html",
+      "date": "Thu, 10 Dec 2026 07:17:10 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/skysports-mourinho-arsenal-179-2032-4045-1796861830.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=NvdtYuffyAMOKRVTX1J0FA",
+      "content": "Anh- HLV Jose Mourinho tiết lộ Real Madrid chủ động khai thác những khoảng trống từ lối pressing của Arsenal để thắng 4-2 ở lượt sáu Champions League."
+    },
+    {
+      "id": 6,
+      "title": "Mbappe phá kỷ lục Champions League của Messi, Real Madrid giữ mạch toàn thắng",
+      "link": "https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm",
+      "date": "12/10/2026 6:12:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/9/capture-1796853184906966524562-33-43-333-616-crop-17968603305881476235905.jpg",
+      "content": "Mbappe đã phá kỷ lục ghi bàn của Messi khi lập cú đúp giúp Real Madrid đè bẹp Arsenal 4-2 trên sân khách Emirates rạng sáng 10-12 ở loạt trận thứ 6 vòng bảng Champions League..."
+    },
+    {
+      "id": 7,
+      "title": "MU nhắm bom tấn 80 triệu euro thay thế Bruno Fernandes - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVm4wekVORjRva2o5X1NicDlkUndGUXVFTXBzOUtTVjJHVTM5b0EtaUc0c1FZT2huVHBJNEdfTnJJN1VwQ2xIcjdxRE14c09YNjA0ZXJFbFN5dUQ2OWozZTBJdEtUWW1wS3ZTZW9uck51TDlmZWYyb3JSVGRkRVp1czJldnlkQnNTb1hqT0t5dWF5ZzJlQnpUc3YwM0NmZw?oc=5",
+      "date": "Thu, 10 Dec 2026 06:45:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 8,
+      "title": "Mbappe phá kỷ lục của cả Messi lẫn Ronaldo",
+      "link": "https://vnexpress.net/mbappe-pha-ky-luc-cua-ca-messi-lan-ronaldo-5152713.html",
+      "date": "Thu, 10 Dec 2026 13:30:59 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/afp-aa-v1-midres-arsenalvrealm-1395-1197-1796883896.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=1XXkFluU_mjTsTFgODlopg",
+      "content": "Anh- Chỉ trong 19 phút đầu trận Real Madrid thắng Arsenal 4-2, Kylian Mbappe xô đổ hai kỷ lục của Lionel Messi và Cristiano Ronaldo tại Champions League."
+    },
+    {
+      "id": 9,
+      "title": "AFC thay đổi thể thức, đường trở lại World Cup nữ của Việt Nam rộng mở",
+      "link": "https://tuoitre.vn/afc-thay-doi-the-thuc-duong-tro-lai-world-cup-nu-cua-viet-nam-rong-mo-100261210100026867.htm",
+      "date": "12/10/2026 10:30:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/tuyen-nu-vn-17968744848081629963589-61-63-510-920-crop-1796874529994284463459.jpeg",
+      "content": "Những thay đổi trong thể thức thi đấu của Liên đoàn Bóng đá châu Á (AFC), kết hợp với việc FIFA mở rộng quy mô World Cup nữ, đang mang đến cơ hội lớn cho bóng đá Việt Nam trở lại sân chơi danh giá nhất hành tinh."
+    },
+    {
+      "id": 10,
+      "title": "Ngôi sao Real Madrid gây sốc khi chế giễu các CĐV Arsenal",
+      "link": "https://tuoitre.vn/ngoi-sao-real-madrid-gay-soc-khi-che-gieu-cac-cdv-arsenal-10026121009303708.htm",
+      "date": "12/10/2026 10:28:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/bernardo-silva-1796873477579661378919-118-0-809-1320-crop-17968735172791257330868.jpg",
+      "content": "Trong ngày Real Madrid đại thắng, Bernardo Silva có màn đáp trả đầy khiêu khích trên sân Emirates, khi nhắc lại thành tích 6 lần vô địch Premier League trước những CĐV Arsenal."
+    },
+    {
+      "id": 11,
       "title": "Lý do Raducanu hạng 107 vẫn vào vòng đấu chính Australian Open 2027",
       "link": "https://laodong.vn/tennis/ly-do-raducanu-hang-107-van-vao-vong-dau-chinh-australian-open-2027-1814502.ldo",
       "date": "Wednesday, 09 December 2026 20:36:31 +07:00",
@@ -21,7 +102,106 @@
       "content": ""
     },
     {
-      "id": 3,
+      "id": 12,
+      "title": "Căn bệnh phụ thuộc Haaland của Man City",
+      "link": "https://laodong.vn/bong-da-quoc-te/can-benh-phu-thuoc-haaland-cua-man-city-1814791.ldo",
+      "date": "Thursday, 10 December 2026 16:03:33 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 13,
+      "title": "Thay Sesko, MU được đề xuất siêu tiền đạo ghi bàn nhiều hơn Ronaldo - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2I5VjFYRmh2SkxmWFljRlBReGFQdFJuV3RzOGxGNVF3cVlEbjVnMDdqVHBrX0NYQzZONDhSVGlha2dzV1Y3WDNLLUpseUY4cjFzbTludTBJNDVsYUF1OWNaZU1WNW1Wb0FRT3JFVjFHcXVXQXBVM1BWbUtxa2JmdU91WnpLNFFqelNCOHVtVXk3d190SWFIdXByYzRrcGVDU0phQQ?oc=5",
+      "date": "Thu, 10 Dec 2026 07:12:25 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 14,
+      "title": "Đẳng cấp của Mbappe và Real Madrid ở Champions League",
+      "link": "https://laodong.vn/bong-da-quoc-te/dang-cap-cua-mbappe-va-real-madrid-o-champions-league-1814582.ldo",
+      "date": "Thursday, 10 December 2026 09:01:17 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
+      "content": ""
+    },
+    {
+      "id": 15,
+      "title": "Champions League: Real Madrid thắng đậm Arsenal, HLV Mourinho ca ngợi Mbappe là cầu thủ đặc biệt",
+      "link": "https://thanhnien.vn/champions-league-real-madrid-thang-dam-arsenal-hlv-mourinho-ca-ngoi-mbappe-la-cau-thu-dac-biet-185261210080931284.htm",
+      "date": "Thu, 10 Dec 26 08:14:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/10/mourinho-179686451963167513000-104-421-671-1505-crop-17968649392281056716146.jpg",
+      "content": "HLV Mourinho đã dành lời khen cho pha lập công 'đặc biệt' của Mbappe trong chiến thắng áp đảo của Real Madrid trước Arsenal với tỷ số 4-2 ngày 10.12. Ngôi sao người Pháp đã tạo nên một trong những bàn thắng đẹp nhất lịch sử Champions League."
+    },
+    {
+      "id": 16,
+      "title": "Mbappe lập cú đúp, Real Madrid thắng Arsenal 4-2 tại Champions League",
+      "link": "https://laodong.vn/the-thao/mbappe-lap-cu-dup-real-madrid-thang-arsenal-4-2-tai-champions-league-1814567.ldo",
+      "date": "Thursday, 10 December 2026 07:08:29 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
+      "content": ""
+    },
+    {
+      "id": 17,
+      "title": "Mbappe giúp Real Madrid nhấn chìm Arsenal ở Champions League",
+      "link": "https://vnexpress.net/mbappe-giup-real-madrid-nhan-chim-arsenal-o-champions-league-5154413.html",
+      "date": "Thu, 10 Dec 2026 05:17:41 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/a-nh-ma-n-hi-nh-lu-c-179685354-1400-6546-1796853580.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=twFYo5-0y3C4cqRjnHmiPg",
+      "content": "Anh- Tiền đạo Kylian Mbappe lập cú đúp, gồm bàn mở tỷ số ngay phút thứ hai, giúp Real Madrid thắng Arsenal 4-2 ở lượt sáu vòng phân hạng Champions League."
+    },
+    {
+      "id": 18,
+      "title": "Trận đấu La Liga kéo dài hai tháng",
+      "link": "https://vnexpress.net/tran-dau-la-liga-keo-dai-hai-thang-5154618.html",
+      "date": "Thu, 10 Dec 2026 13:53:49 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/afp-dppi-v1-midres-footballspa-5009-8077-1796885563.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=TU9PlVVRDGLjpM3C3iMorA",
+      "content": "Tây Ban Nha- Rayo Vallecano thua đội khách Athletic Bilbao 0-5 tối 9/12, trong trận đấu bắt đầu từ hai tháng trước nhưng bị gián đoạn vì CĐV phản đối chủ tịch CLB."
+    },
+    {
+      "id": 19,
+      "title": "Các kỳ thủ Việt Nam bùng nổ ngày cuối, ngược dòng thắng ngoạn mục đội cờ tướng của Trung Quốc",
+      "link": "https://tuoitre.vn/cac-ky-thu-viet-nam-bung-no-ngay-cuoi-nguoc-dong-thang-ngoan-muc-doi-co-tuong-cua-trung-quoc-100261210123344543.htm",
+      "date": "12/10/2026 12:52:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/nguyen-minh-nhat-quang-2-1779366342666637325071-19-0-438-800-crop-1796880397142329003199.jpg",
+      "content": "Với màn trình diễn xuất sắc ở vòng đấu cuối cùng sáng 10-12, các kỳ thủ Việt Nam đã ngược dòng đánh bại đội cờ tướng Quảng Tây (Trung Quốc) với tỉ số chung cuộc 65-63."
+    },
+    {
+      "id": 20,
+      "title": "Bóng đá Việt Nam cần đường dài cho cầu thủ trẻ",
+      "link": "https://laodong.vn/the-thao/bong-da-viet-nam-can-duong-dai-cho-cau-thu-tre-1814435.ldo",
+      "date": "Thursday, 10 December 2026 12:46:30 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 21,
+      "title": "Những cây trường sinh của thể thao Việt Nam",
+      "link": "https://vnexpress.net/nhung-cay-truong-sinh-cua-the-thao-viet-nam-5153811.html",
+      "date": "Thu, 10 Dec 2026 11:02:51 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/wm1-952373658-n-1796874830.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=PHP9TgXORQ5u6pNJvQqaQQ",
+      "content": "Thời gian có thể lấy đi tuổi tác nhưng không thể ngăn cản Phạm Văn Mách, Hoàng Xuân Vinh, Trần Quyết Chiến hay Lê Văn Công... ra sàn đấu và giành vinh quang cho thể thao Việt Nam."
+    },
+    {
+      "id": 22,
+      "title": "Malaysia nín thở chờ CAS ‘chốt’ vụ 7 cầu thủ nhập tịch lậu trong trận đấu với Việt Nam",
+      "link": "https://thanhnien.vn/malaysia-nin-tho-cho-cas-chot-vu-7-cau-thu-nhap-tich-lau-trong-tran-dau-voi-viet-nam-185261210085155795.htm",
+      "date": "Thu, 10 Dec 26 08:58:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/10/dt-malaysia-1759208460550641093822-197-493-872-1782-crop-17968674462431480676925.jpg",
+      "content": "Theo New Straits Times, Liên đoàn Bóng đá Malaysia (FAM) đang chờ đợi phán quyết đầy đủ từ Tòa án Trọng tài Thể thao (CAS), liên quan đến vụ 7 cầu thủ nhập tịch lậu khiến FIFA xử thua đội tuyển Việt Nam."
+    },
+    {
+      "id": 23,
       "title": "Pochettino bất ngờ công khai mục tiêu chuyển nhượng của Chelsea - VOH",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcERaeGszS2hPMFc2Z3dTY1ViVHV4VE9LRENJYXFJeWQzeng3VjlORF8tVVFfTXJRRi1ETE9nZ3VYSl85UTFrVjE3MHFHNVJMaktHNUR3TS0zYWtOUFlmeFJURWdfOXJjTXpLeTc2WjFBQVl5QVFJQS1RZkRPbWNLZWRXbTViOU15cl9ROXZkUVdQa0RTUjJXeDI0RlpXbnZwbUlPUw?oc=5",
       "date": "Wed, 09 Dec 2026 14:09:33 GMT",
@@ -30,166 +210,13 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 4,
-      "title": "Messi chính thức lên tiếng về khả năng tái xuất Newell's Old Boys - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWdrenNfeWk0OUtWM2ZKSnZVUmRCNmRZenBJaTM5cDRvWG1YSFF6VjgzZzhGRC0xcFU5d2tzem9EWXZTNVJLX3ZWLVZJNlgtRHBSWS1henZRZ2lMcXpvcHRqdFFQb1liOGZoYmRpd3I4eTA3RlZKYmhrbWF4MnhnWTRmM2ZGVUZaZjVJLVlhSHVXdmd5c29tMU5sNVBPMWppOWdWTXNtQldEd3c?oc=5",
-      "date": "Wed, 09 Dec 2026 12:06:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 5,
-      "title": "Tin đồn chuyển nhượng tối 9/12: Al Hilal chi 100 triệu euro mua Vinicius; MU quan tâm Watkins - bongda.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnZfR3oydTZfbUl2WHBKbll2aW1RaE9vSzdUdTZiSmxLd2UxMEptc3ZZTVNNWHVDSFZVbjZxelBBQ0dHXzBtVzA1bWM1NUdPcWJGOTlyTXhkOUFtZlNzMXE2Wi1RcU1KMFQwUzg1MldCRWttcWFQZnlPTHN0b3BlN2JjOEJ6WXVkeDdQRGJkLUxRWno2dVBHMWFxQnRzSGdoakxkV3VGb2xEcTBvMFh5UUp3ZWNpV0JidzdiV3lISUVZLUE?oc=5",
-      "date": "Wed, 09 Dec 2026 09:26:03 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 6,
-      "title": "Messi lên tiếng về hợp đồng mới với Inter Miami, tiết lộ thời điểm khó khăn",
-      "link": "https://thanhnien.vn/messi-len-tieng-ve-hop-dong-moi-voi-inter-miami-tiet-lo-thoi-diem-kho-khan-185261208083708838.htm",
-      "date": "Tue, 08 Dec 26 08:50:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/8/messi-thi-dau-1789264216000252747987-18-656-822-2192-crop-179669379454997544679.jpg",
-      "content": "Messi vừa có cuộc phỏng vấn riêng với kênh ESPN kể từ sau thất bại tại MLS Cup. Danh thủ 39 tuổi thừa nhận, anh đã trải qua nửa sau năm 2026 đầy khó khăn, và đang cố gắng tìm lại niềm vui chơi bóng."
-    },
-    {
-      "id": 7,
-      "title": "U.23 Việt Nam năm 2027 rất mạnh",
-      "link": "https://thanhnien.vn/u23-viet-nam-nam-2027-rat-manh-185261209230243978.htm",
-      "date": "Thu, 10 Dec 26 00:00:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/9/photo-1796832051106-17968320518651764161314-180-0-1430-2000-crop-17968321530741687996349.jpeg",
-      "content": "Chưa bao giờ bóng đá VN lại sở hữu một thế hệ cầu thủ trẻ đầy tiềm năng như hiện nay. Đây sẽ là nguồn lực chính để U.23 VN hướng đến chiến dịch săn vé tham dự Olympic 2028."
-    },
-    {
-      "id": 8,
+      "id": 24,
       "title": "Các tiền đạo nội tịt ngòi tại V-League, đội tuyển Việt Nam  bất an trước vòng loại World Cup",
       "link": "https://thanhnien.vn/cac-tien-dao-noi-tit-ngoi-tai-v-league-doi-tuyen-viet-nam-bat-an-truoc-vong-loai-world-cup-185261209085241969.htm",
       "date": "Wed, 09 Dec 26 16:43:00 +0700",
       "source": "Thanh Nien",
       "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/9/17965569787556104418889209612752g43561440497664087238110c1e7683862da7f014d67a9110bc4-17967805711511281020456-67-0-1667-2560-crop-17967808062381226073714.jpg",
       "content": "Theo thống kê của ban tổ chức V-League 2026 - 2027, tính sau 10 vòng đấu, không có tiền đạo đang khoác áo đội tuyển Việt Nam có tên trong tốp 10 cầu thủ ghi bàn nhiều nhất."
-    },
-    {
-      "id": 9,
-      "title": "CHÍNH THỨC: Vừa sa thải Wilcox, MU lập tức chiêu mộ người cũ Man City - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdG5NMWNvcVNpNng4U0hjS3piaVdHTjZMVUhqUm5vNWJCU3JLZ1NqZE1TdUtpSjFPcC1mY3k1RDAxN2U3RkdiWnQtS2FUY3V3a05vTjhGTjFWWWhHX2hmU05zb1hwcGlfSFVaNHhzbDVLQVhzSWFMcEQyM2FqRVpRYzFZRFA3ZllVb2ozWHZrei13YklRVE9BSnRsdEJHRGxaUjhHdVFnamdlcVFvVVczY0syZw?oc=5",
-      "date": "Wed, 09 Dec 2026 02:04:49 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 09 Dec 2026 16:03:21 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
-      "content": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?"
-    },
-    {
-      "id": 11,
-      "title": "Mâu thuẫn trong thế giới quan bóng đá của Arteta",
-      "link": "https://vnexpress.net/mau-thuan-trong-the-gioi-quan-bong-da-cua-arteta-5154319.html",
-      "date": "Wed, 09 Dec 2026 19:06:54 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/09/e273bd0381a84576bcb4d1b5583859-6406-3076-1796807423.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=BmSt3X3vir_MXQn7nuM50A",
-      "content": "Trong thế giới quan bóng đá của Mikel Arteta, ông tin rằng một HLV tài ba nhất là người có thể vận hành lối chơi theo kiểu Giovanni Trapattoni ở mức 8,5 điểm, và theo kiểu Pep Guardiola cũng ở mức 8,5 điểm."
-    },
-    {
-      "id": 12,
-      "title": "Techcom Life và khát vọng nâng tầm marathon Việt Nam",
-      "link": "https://tuoitre.vn/techcom-life-va-khat-vong-nang-tam-marathon-viet-nam-10026120920393893.htm",
-      "date": "12/9/2026 9:10:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/9/1-17968229543701451631450-35-0-839-1536-crop-17968233150801792351148.png",
-      "content": "Techcom Life đồng hành cùng Giải Marathon Quốc tế TP.HCM 2026, khuyến khích lối sống năng động và phát triển bền vững. Khát vọng chinh phục kỷ lục quốc gia."
-    },
-    {
-      "id": 13,
-      "title": "M.U khủng hoảng trầm trọng, HLV Pochettino bất ngờ tìm đến huyền thoại Alex Ferguson",
-      "link": "https://thanhnien.vn/mu-khung-hoang-tram-trong-hlv-pochettino-bat-ngo-tim-den-huyen-thoai-alex-ferguson-185261209160138952.htm",
-      "date": "Wed, 09 Dec 26 16:11:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/9/2026-12-08t200311z198089736up1emc81jpae9rtrmadp3soccer-champions-mun-rbl-17968066306151030057740-0-0-1340-2560-crop-1796806691375851328131.jpg",
-      "content": "Trong bối cảnh Manchester United (M.U) đang chìm sâu vào khủng hoảng thành tích lẫn biến động thượng tầng, HLV Mauricio Pochettino đã tìm đến cựu 'thuyền trưởng' Alex Ferguson để xin lời khuyên."
-    },
-    {
-      "id": 14,
-      "title": "Đại hội Thể thao toàn quốc 2026 tạo ra hiệu quả kinh tế to lớn, bất ngờ dòng tiền trăm tỉ",
-      "link": "https://tuoitre.vn/dai-hoi-the-thao-toan-quoc-2026-tao-ra-hieu-qua-kinh-te-to-lon-bat-ngo-dong-tien-tram-ti-100261209131507634.htm",
-      "date": "12/9/2026 2:13:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/9/6fe4190b-b848-4795-984d-264b4ef320e1-17967961169611655695405-0-0-758-1448-crop-179679613952112965120.png",
-      "content": "Không chỉ là ngày hội của những người làm thể thao, Đại hội Thể thao toàn quốc lần thứ X - năm 2026 còn tạo ra dòng tiền hàng trăm tỉ đồng, mở ra những góc nhìn mới về tiềm năng phát triển kinh tế thể thao tại Việt Nam."
-    },
-    {
-      "id": 15,
-      "title": "Lịch thi đấu mới nhất, kênh phát bán kết U.17 World Cup: Khó đoán kịch bản, Senegal tạo sốc?",
-      "link": "https://thanhnien.vn/lich-thi-dau-moi-nhat-kenh-phat-ban-ket-u17-world-cup-kho-doan-kich-ban-senegal-tao-soc-185261208130447857.htm",
-      "date": "Tue, 08 Dec 26 13:08:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/8/thiet-ke-chua-co-ten-17967089510791255974274-0-83-1249-2469-crop-1796709182544774830865.png",
-      "content": "Vòng bán kết U.17 World Cup 2026 hứa hẹn rất hấp dẫn với hai cuộc đối đầu giữa Tây Ban Nha và Senegal, Pháp và Ý. Sau loạt tứ kết đầy bất ngờ, khi những ứng viên vô địch như Brazil, Argentina đồng loạt bị loại, cuộc đua đến ngôi vương càng trở nên khó đoán."
-    },
-    {
-      "id": 16,
-      "title": "‘Bước chân nhỏ, bản lĩnh lớn’: Khi thể thao là hành trình của cả gia đình",
-      "link": "https://tuoitre.vn/buoc-chan-nho-ban-linh-lon-khi-the-thao-la-hanh-trinh-cua-ca-gia-dinh-100261209205910567.htm",
-      "date": "12/9/2026 10:59:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/9/711a3646-1796824142391916491745-389-0-3530-6000-crop-17968241852961236628566.jpg",
-      "content": "Hàng nghìn em nhỏ đã cùng cha mẹ tham gia Giải chạy thiếu nhi Kids Run trong khuôn khổ Giải Marathon Quốc tế TP.HCM Techcombank 2026."
-    },
-    {
-      "id": 17,
-      "title": "Bình luận viên cờ vua xin lỗi sau tranh cãi nhại giọng người Ấn Độ",
-      "link": "https://laodong.vn/the-thao/binh-luan-vien-co-vua-xin-loi-sau-tranh-cai-nhai-giong-nguoi-an-do-1814328.ldo",
-      "date": "Wednesday, 09 December 2026 15:48:29 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 18,
-      "title": "HLV Napoli 'chốt' tương lai De Bruyne - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNazNQczFjNUt5MmdKdmRmMS1rb3VmZ3dDV0RLODhzYjdzeFpfdDBsVksyWkE3QnN5a2hBcERNRGNnN0QwcjEwcE1iNm9SYUo3ZlE2cVNmOFhoN2tfeTdSal9RbG9lVEUwXzdHSkJaNi05OVV6V0hJa183MGRXcnFnT2x2Ulc?oc=5",
-      "date": "Wed, 09 Dec 2026 08:45:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 19,
-      "title": "Tin tức chuyển nhượng 9/12: MU ký em Bellingham, PSG mua Estevao - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0tSSWZfUVZkUEk4bzJGWFVMa1ZKcm1nLVVjRGVlS0pER0lFQ2hHckZYRktVenltdnhvdWtRczRvODE1N1NpUTBGT0hiS0tDLVc3UnFMck9PWXNzZ2pXbDY3Z2hILTFvcjRwbS0yZFZuREM5dzNiazd5SkRzU2x4RTFHM2tPOGNSOUNDMmExaWt1YmhyWk5CWm00aHo5UQ?oc=5",
-      "date": "Wed, 09 Dec 2026 07:05:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 20,
-      "title": "Bayern Munich thua sốc tại Champions League",
-      "link": "https://laodong.vn/bong-da-quoc-te/bayern-munich-thua-soc-tai-champions-league-1813948.ldo",
-      "date": "Wednesday, 09 December 2026 07:59:51 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 21,
-      "title": "Ronaldo trải qua trận đấu đen đủi khó tin ở AFC Champions League",
-      "link": "https://tuoitre.vn/ronaldo-trai-qua-tran-dau-den-dui-kho-tin-o-afc-champions-league-100261209045218094.htm",
-      "date": "12/9/2026 5:55:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/8/ronaldo-al-nassr-afc-17967660364691898613177-59-337-419-1024-crop-1796771382291129040965.jpg",
-      "content": "Dứt điểm ra ngoài trước khung thành bỏ trống rồi lại vô tình kiến tạo cho đối thủ ghi bàn, Cristiano Ronaldo trải qua trận đấu đầy trớ trêu ở AFC Champions League Elite rạng sáng 9-12 (giờ Việt Nam)."
     }
   ]
 }
