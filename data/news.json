@@ -1,27 +1,72 @@
 {
-  "updated_at": "2026-12-12 02:05:33 +0700",
-  "total": 22,
+  "updated_at": "2026-12-12 17:12:57 +0700",
+  "total": 25,
   "items": [
     {
       "id": 1,
-      "title": "Vinicius Jr ra quyết định bất ngờ về việc gia nhập MU - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTloV2ZmcUttYnNEU2kzUVNDTVRrdW5Sc2wza1dkM0RCT3dUS2J0bHdCeExlVTZra2RaUWZ3c3NHWHZwNWlJVkstdzJSNFg0LXJSVFc1OVk3cEFaMmRGVjREN19mdHFWZmwyTUZJRTdud1Azb1FkSW9WXzZHcklnNXlSSGNldm1TNzZodXBCeVBHOUlfWnA4SGlaVUc?oc=5",
-      "date": "Fri, 11 Dec 2026 13:23:00 GMT",
+      "title": "Antonio Nusa là mục tiêu đáng chú ý của Arsenal trong kỳ chuyển nhượng mùa Đông tới - Báo Thế giới và Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkFfYU5ZSm1PX2M2N2VMdlJLbmtKQkVIaVVJamszSS1CbFc0REtRUlVGUWl5TkppUF9tQmhaWktkSjV3cFJ0UU15TGU1NzhpZnF5b1Nvc1hXTHl3QUhUMmlMYzNyNWIteEpLYmx3ckRGMDc5OWxUUWd0aGxUVi14aGpSLVFOVkt5ZzhlS1pWV0k2WGFJM2Y2RjlGLTE2WEFQRWVkRzdnTkdCeGU3akN6ZFdLbzBCVUU?oc=5",
+      "date": "Sat, 12 Dec 2026 08:59:15 GMT",
       "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 2,
-      "title": "Lịch thi đấu chung kết U.17 World Cup mới nhất: Tây Ban Nha đại chiến Ý, cực hay",
-      "link": "https://thanhnien.vn/lich-thi-dau-chung-ket-u17-world-cup-moi-nhat-tay-ban-nha-dai-chien-y-cuc-hay-185261211003029488.htm",
-      "date": "Sat, 12 Dec 26 00:00:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/10/lich-chung-ket-tranh-hang-3-1796923396538880857516-0-0-1340-2560-crop-179692349992011337886.png",
-      "content": "U.17 World Cup 2026 đã xác định được hai đội góp mặt ở trận chung kết là Ý và Tây Ban Nha. Màn so tài này hứa hẹn hấp dẫn, khi cả hai đều đứng trước cơ hội lần đầu đăng quang ở sân chơi thế giới dành cho lứa tuổi U.17."
+      "title": "Những bí mật không thể tiết lộ giữa Enzo Maresca và Chelsea",
+      "link": "https://laodong.vn/bong-da-quoc-te/nhung-bi-mat-khong-the-tiet-lo-giua-enzo-maresca-va-chelsea-1815683.ldo",
+      "date": "Saturday, 12 December 2026 10:23:10 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+      "content": ""
     },
     {
       "id": 3,
+      "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+      "link": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+      "date": "Sat, 12 Dec 2026 04:23:24 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 4,
+      "title": "Hoàng Thái Thiên Long - VĐV triển vọng của jujitsu Việt Nam",
+      "link": "https://vtv.vn/hoang-thai-thien-long-vdv-trien-vong-cua-jujitsu-viet-nam-100261212153700416.htm",
+      "date": "Sat, 12 Dec 2026 15:47:00 +07",
+      "source": "VTV TheThao",
+      "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/12/package-media-52351279412451552522784-58395889292604362269680.png",
+      "content": "VTV.vn - Tập võ từ 4 tuổi, Hoàng Thái Thiên Long từng bước trở thành một trong những gương mặt trẻ triển vọng của jujitsu Việt Nam, với khát vọng chinh phục đỉnh cao thế giới."
+    },
+    {
+      "id": 5,
+      "title": "Việt kiều Pháp chói sáng ở CLB Hà Nội: Thầy Kim lưu tâm đặc biệt, sớm gọi lên đội tuyển Việt Nam?",
+      "link": "https://thanhnien.vn/viet-kieu-phap-choi-sang-o-clb-ha-noi-thay-kim-luu-tam-dac-biet-som-goi-len-doi-tuyen-viet-nam-185261212131311274.htm",
+      "date": "Sat, 12 Dec 26 15:02:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/12/aymeric-2-17970558634401698751198-154-45-1440-2502-crop-1797055974984814601237.jpg",
+      "content": "Màn tỏa sáng của Việt kiều Pháp Aymeric Faurand-Tournaire tại CLB Hà Nội mang lại cho HLV Kim Sang-sik lời gợi ý để giải bài toán hàng công đội tuyển Việt Nam."
+    },
+    {
+      "id": 6,
+      "title": "Barcelona trở lại đỉnh cao thế giới lần đầu tiên kể từ kỷ nguyên Messi",
+      "link": "https://laodong.vn/bong-da-quoc-te/barcelona-tro-lai-dinh-cao-the-gioi-lan-dau-tien-ke-tu-ky-nguyen-messi-1815754.ldo",
+      "date": "Saturday, 12 December 2026 15:19:58 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
+    },
+    {
+      "id": 7,
+      "title": "Indonesia được ghi tên vào sách Kỷ lục Guinness thế giới, nhờ vô địch FIFA ASEAN Cup 2026",
+      "link": "https://tuoitre.vn/indonesia-duoc-ghi-ten-vao-sach-ky-luc-guinness-the-gioi-nho-vo-dich-fifa-asean-cup-2026-100261212090115868.htm",
+      "date": "12/12/2026 10:29:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/12/capture-17970435954201194968180-0-0-481-918-crop-1797043616343198364896.jpg",
+      "content": "Tổ chức Kỷ lục Thế giới Guinness (GWR) chính thức công nhận đội tuyển Indonesia là nhà vô địch đầu tiên của Giải FIFA ASEAN Cup."
+    },
+    {
+      "id": 8,
       "title": "Bảng xếp hạng V-League mới nhất: Nam Định xây chắc ngôi đầu, Hà Nội bứt phá 'vù vù' lên tốp 2",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-xay-chac-ngoi-dau-ha-noi-but-pha-vu-vu-len-top-2-185261211211046408.htm",
       "date": "Fri, 11 Dec 26 21:17:00 +0700",
@@ -30,175 +75,157 @@
       "content": "CLB Nam Định ngắt mạch bất bại của SLNA để vững vàng ngôi đầu trên bảng xếp hạng V-League mới nhất, còn CLB Hà Nội áp sát ngay sau với chiến thắng 3-0 và đẩy Thể Công Viettel càng chìm sâu vào khủng hoảng."
     },
     {
-      "id": 4,
-      "title": "Đừng vội chê Richarlison, MU có lý do để chiêu mộ tiền đạo Brazil - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHBSR180ZWFpQzVUTkppSXFXNHRuU0RjMkVNYmdRdzVOdF9nZWNKX2FOZVJXY1pzRDBfQ0w1cmQ2U0s1SlFtbmtzRG1UMGVwOFZEMU5rV1l6dTcwSVdVcHRlZ01PWXhLYTFXdjhkZU44NUpEYXdtaHNSRlNMMnA4TlQ5OHN3ekVWbE1mN3NpcmEwZTZ4TGFQa1FJckxpQW9ZUUNoMUxDQjVjaXVlSHA0X3p3?oc=5",
-      "date": "Fri, 11 Dec 2026 09:14:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 5,
-      "title": "Tay vợt bóng bàn số 1 thế giới của Trung Quốc thua sốc ở giải chung kết cuối năm",
-      "link": "https://tuoitre.vn/tay-vot-bong-ban-so-1-the-gioi-cua-trung-quoc-thua-soc-o-giai-chung-ket-cuoi-nam-100261211202253959.htm",
-      "date": "12/11/2026 8:43:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/11/wang-manyu-1-edit-1796997338626252744825-22-0-1362-2560-crop-17969973770141042293348.jpg",
-      "content": "Tay vợt nữ số 1 thế giới Vương Mạn Dục (Trung Quốc) bất ngờ thất bại trước đối thủ người Nhật Bản Hina Hayata ngay trận ra quân tại giải bóng bàn WTT Finals 2026."
-    },
-    {
-      "id": 6,
-      "title": "Lý do FIFA hoãn giải Hòa bình",
-      "link": "https://laodong.vn/bong-da-quoc-te/ly-do-fifa-hoan-giai-hoa-binh-1815212.ldo",
-      "date": "Friday, 11 December 2026 10:34:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 7,
-      "title": "MU bước vào kỳ chuyển nhượng tháng 1 trong cảnh kỳ lạ - Tạp chí Saostar",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODMwdFdHRHY3aGZJMGI3UC1ZOUhJRHFHRnBvR0tjV2tWWERtcXJHUDhyX2VkdDB4WVlRQk02VmVsb3FmOVhMb0NzcVNQUXkySXFSanlYbHotem1mZ2lwVk1hTmZGTmdDWEZIYTFFOU1rQmFLSVJlVlp1amFvNE96cVgtZ1BHM1k2eXlYQ3F1SmZFV0E3eE9oWWpOaE83cG9aa2hCRHNuRFhXMTY2YUpv?oc=5",
-      "date": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 8,
-      "title": "Vì sao Việt Nam và các đội tuyển Đông Nam Á chờ quyết định từ Hội đồng FIFA?",
-      "link": "https://thanhnien.vn/vi-sao-viet-nam-va-cac-doi-dong-nam-a-cho-quyet-dinh-tu-hoi-dong-fifa-185261211083152619.htm",
-      "date": "Fri, 11 Dec 26 08:53:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/11/dtvn-17938430104371359043028-21-434-825-1970-crop-17969526404741699664849.jpg",
-      "content": "Theo ASEAN Football News, lễ bốc thăm vòng loại World Cup 2030 khu vực châu Á bị hoãn vì cuộc họp của Hội đồng FIFA tại Qatar ngày 16.12 sẽ có nhiều quyết định then chốt về thể thức, ảnh hưởng đến các đội Đông Nam Á trong đó có Việt Nam."
-    },
-    {
       "id": 9,
-      "title": "Lịch trực tiếp vòng 11 V-League: Nóng ở Hàng Đẫy",
-      "link": "https://tuoitre.vn/lich-truc-tiep-vong-11-v-league-nong-o-hang-day-100261210131240272.htm",
-      "date": "12/11/2026 6:00:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/93810447016095194378837942083099064235603861n-17966567755641880192849-129-305-867-1715-crop-1796882945310455024766.jpg",
-      "content": "Tâm điểm của vòng 11 V-League 2026-2027 là hai trận đấu trên sân Hàng Đẫy. CLB Hà Nội gặp Thể Công - Viettel (19h15 ngày 11-12), Công An Hà Nội tiếp Hoàng Anh Gia Lai (19h15 ngày 13-12)."
+      "title": "Vinicius ở lại Real Madrid đến hết mùa, giá chuyển nhượng khoảng 130 triệu euro - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XVDBsMWdGeXAyX3Z5anVBYUNZdVpBYTdxSjJqVDZ0WG9TbXQ5QlM2a1VtakVvaFZ1RW85NzdJRUxVd2lkSlRyU05jZlVQbHM?oc=5",
+      "date": "Fri, 11 Dec 2026 10:50:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 10,
-      "title": "Women's World Cup draw live: USWNT drawn in Group H, to face Sweden",
-      "link": "https://www.espn.com/soccer/story/_/id/50717362/2027-womens-world-cup-draw-live-updates-uswnt",
-      "date": "Fri, 11 Dec 2026 12:28:13 EST",
+      "title": "✍️2027 Women's World Cup match schedule",
+      "link": "https://www.espn.com/soccer/story/_/id/50752317/2027-fifa-women-world-cup-fixtures-schedule-match",
+      "date": "Sat, 12 Dec 2026 04:24:34 EST",
       "source": "ESPN Soccer",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
       "id": 11,
-      "title": "🦖 Ranking every Women's World Cup mascot",
-      "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
-      "date": "Fri, 11 Dec 2026 12:22:52 EST",
+      "title": "U.S. with 'score to settle' as Sweden awaits again at Women's World Cup",
+      "link": "https://www.espn.com/soccer/story/_/id/50754295/womens-world-cup-draw-2027-usa-sweden-group-emma-hayes",
+      "date": "Sat, 12 Dec 2026 04:06:56 EST",
       "source": "ESPN Soccer",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
       "id": 12,
-      "title": "Rosenior, a Paris derby and the Ligue 1 title race",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 16:57:15 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b015/live/45ccaff0-f3f7-11f1-a443-271e54337b63.jpg",
-      "content": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title."
+      "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+      "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+      "date": "Sat, 12 Dec 2026 04:06:56 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 13,
-      "title": "Muir among GB stars at European Cross Country Championships",
-      "link": "https://www.bbc.co.uk/sport/athletics/articles/c6y49exl4k40o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 15:36:15 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7f9c/live/30b591e0-f55f-11f1-a177-cdd300155b36.png",
-      "content": "GB's Megan Keith, Laura Muir and Innes FitzGerald are among the athletes competing at the European Cross Country Championships."
+      "title": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
+      "link": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc",
+      "date": "Sat, 12 Dec 2026 04:06:56 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 14,
-      "title": "2027 Women's World Cup Power Rankings: USWNT doesn't have favorites tag",
-      "link": "https://www.espn.com/soccer/story/_/id/50722859/2027-women-world-cup-draw-power-rankings-uswnt",
-      "date": "Fri, 11 Dec 2026 10:12:39 EST",
+      "title": "World Cup predictions: Breaking down every group, must-see games",
+      "link": "https://www.espn.com/soccer/story/_/id/50733088/2027-womens-world-cup-draw-group-predictions-analysis",
+      "date": "Sat, 12 Dec 2026 04:04:09 EST",
       "source": "ESPN Soccer",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
       "id": 15,
-      "title": "Hà Nội FC tiếp đà hồi sinh ở V-League",
-      "link": "https://vnexpress.net/ha-noi-fc-tiep-da-hoi-sinh-o-v-league-5155213.html",
-      "date": "Fri, 11 Dec 2026 21:33:37 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/11/1796994602044a44f61866485429cc-4896-3745-1796999382.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=HGpxgAXyB3TPSoXfLlXQ3w",
-      "content": "Hà Nội- Hà Nội FC tái lập thành tích tốt nhất dưới thời HLV Harry Kewell, đè bẹp Thể Công 3-0 ở vòng 11 V-League 2026-2027."
+      "title": "2027 Women's World Cup draw: How the USWNT stacks up against group stage opponents",
+      "link": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
+      "date": "Sat, 12 Dec 2026 04:01:08 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 16,
-      "title": "Nam Định khiến Sông Lam Nghệ An lần đầu biết thua ở V-League 2026-2027",
-      "link": "https://tuoitre.vn/nam-dinh-khien-song-lam-nghe-an-lan-dau-biet-thua-o-v-league-2026-2027-100261211184232501.htm",
-      "date": "12/11/2026 8:40:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/11/caio-179698925600366478434-38-0-744-1349-crop-17969947839331028906757.jpg",
-      "content": "Thép Xanh Nam Định là đội đầu tiên chặn được chuỗi 10 trận bất bại liên tiếp của \"hiện tượng\" Sông Lam Nghệ An tại V-League 2026-2027."
+      "title": "One thing to know about the 29 qualified World Cup teams' tactics",
+      "link": "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis",
+      "date": "Sat, 12 Dec 2026 04:00:25 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 17,
-      "title": "Ronaldo rời Al Nassr gia nhập Fenerbahce? - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzRQLXV1WEd5WFlHOEJDVk1zTFY1UXNWc3YyajE4TmNPbXZScTU4dldTcTVlRzBIcDJFb1p6bnVwVVpRek4tSmFpUzVjUU5TQ19pbVJ6RGhtd2dJcjgwNHBPM3p0U1F3SzhfYTdUc2JqUExzYUk2ekdvb1pkb09RU183WVlOR3hnNHo2eTRYOVA5NW9JR0w1MDJXSF8?oc=5",
-      "date": "Fri, 11 Dec 2026 13:13:44 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Al Nassr đề nghị hợp đồng cực khủng với con trai Ronaldo",
+      "link": "https://thanhnien.vn/al-nassr-de-nghi-hop-dong-cuc-khung-voi-con-trai-ronaldo-185261212101808827.htm",
+      "date": "Sat, 12 Dec 26 10:23:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/12/ronaldo-jr-17476159930941846977228-91-687-895-2223-crop-17970453719152146990365.jpg",
+      "content": "Theo trang 365Scores Arabic, CLB Al Nassr đang chuẩn bị bản hợp đồng chuyên nghiệp đầu tiên dành cho Cristiano Jr, con trai của danh thủ Ronaldo, với giá trị cực khủng đối với một cầu thủ mới 16 tuổi."
     },
     {
       "id": 18,
-      "title": "Vanderbilt RB Sedrick Alexander plans to enter NCAA Transfer Portal - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVXFIMDBhVEZiR244UXRpdzJNMndzYUw4UUtBOGFFZDlTY3BPUHdpM0tWcEZ4YUI0XzJiRlNGc1NCRFdDVWRPLUVSNmZxSFBLREJBMXVuamhYTUN0VjJCdW9MX1RMU1FyQ25mYXJtcUI2NHB0UzNlSUdQRTZjX0dwTm5kblBoWWFHWTFLc1ZPanBDZzg1Y1pCVUhSV2FHNUJ1RDF3RG9B?oc=5",
-      "date": "Fri, 11 Dec 2026 17:29:47 GMT",
-      "source": "Google News EN",
+      "title": "Jamie Murray phản đối việc cắt giảm tiền thưởng cho các tay vợt đánh đôi",
+      "link": "https://laodong.vn/tennis/jamie-murray-phan-doi-viec-cat-giam-tien-thuong-cho-cac-tay-vot-danh-doi-1815883.ldo",
+      "date": "Saturday, 12 December 2026 16:23:10 +07:00",
+      "source": "Lao Dong",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "content": ""
     },
     {
       "id": 19,
-      "title": "Vanderbilt football running back Sedrick Alexander to enter transfer portal - The Tennessean",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUXBjYldOLTFKbnVZeWRUNU91N2ZsSjdVUWFTSURoellrOGVyOFNVTGtlVThiNkZtSzdYV2YzVkUxU2VtcFFIVmV6aTM5Zjc4Qmo5NjZnME9UcndJaWdaRjhneFJxTTMycTBpVzZGa0JTRHlhdzZIY1FKcFE2dTlyWmtUeTZwMm01UHpodWE3MllEdnczbEZUT21yR0lVM1NDM2QwSmdIQkVUMXcwSkZEV0tuUG9KTjBJRG9IQ0toaGJTTG5DS0RLMk5ORTY5ekpLU2dhUlpia2s3N1BkeXc?oc=5",
-      "date": "Fri, 11 Dec 2026 17:27:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "title": "NÓNG: PSG chốt thương vụ chiêu mộ Marcus Rashford từ MU - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLURUajNXc2JDMTFpM0VVMWJnWDRCWXNJS1o0a1pVcnNhVkthb1U0TUV1d01hcTVkLTA0amFaTV8zWEFfUFpZd3pZQTJXRWt2SnBMamF5b0pwYnAyNHMxYkVVSzJWZFZkT3drc1FJbmZoMUEwb1U3UWw2OEtKaFpYdVhMTC02VWlqOGdmcTVmeGdES0lmTEFxX3BzaF9uZw?oc=5",
+      "date": "Sat, 12 Dec 2026 00:33:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 20,
-      "title": "Flick suggests Barcelona leaning towards no January signings",
-      "link": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings",
-      "date": "Fri, 11 Dec 2026 12:22:52 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "title": "FIFA bị tố sa thải quan chức theo yêu cầu của chính quyền Trump",
+      "link": "https://vnexpress.net/fifa-bi-to-sa-thai-quan-chuc-theo-yeu-cau-cua-chinh-quyen-trump-5155244.html",
+      "date": "Sat, 12 Dec 2026 07:10:51 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/12/trump1-1797013729-1115-1797013835.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=sExrakhERq5j4mMGd8tgXw",
+      "content": "FIFA phải chi 415.000 USD để dàn xếp tranh chấp với một quan chức an ninh World Cup 2026, bị cho là mất việc vì từng làm việc dưới thời Joe Biden."
     },
     {
       "id": 21,
-      "title": "Miami still in negotiations with Suárez over new deal for 2027",
-      "link": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract",
-      "date": "Fri, 11 Dec 2026 12:22:52 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "title": "Lịch thi đấu chung kết U.17 World Cup mới nhất: Tây Ban Nha đại chiến Ý, cực hay",
+      "link": "https://thanhnien.vn/lich-thi-dau-chung-ket-u17-world-cup-moi-nhat-tay-ban-nha-dai-chien-y-cuc-hay-185261211003029488.htm",
+      "date": "Sat, 12 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/10/lich-chung-ket-tranh-hang-3-1796923396538880857516-0-0-1340-2560-crop-179692349992011337886.png",
+      "content": "U.17 World Cup 2026 đã xác định được hai đội góp mặt ở trận chung kết là Ý và Tây Ban Nha. Màn so tài này hứa hẹn hấp dẫn, khi cả hai đều đứng trước cơ hội lần đầu đăng quang ở sân chơi thế giới dành cho lứa tuổi U.17."
     },
     {
       "id": 22,
-      "title": "Oregon football transfer portal tracker: Who’s in, who’s out for the Ducks? - OregonLive.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFlpMUMwU1FGUWhKMGFKVHR1RDJJU0JYb3dPZkkxbERMbUFKU2tHYXBPVTRqOG85RVRraGhrb3hHOUhnSG91RkY4WjlDak1IY3ZWbjc2dmlUODZ1elB3R2Q2OURCRk9CVVNTS2JqSWI2NzFxYTUwNXcwbndYS2xKUTN4QTd1dFQ1b2N4T25wTkpuZE5xREx4Nml2eEIyYzdRMDdTRFVhdlVzeEV6SEpjSGU1ZVQ5bjA?oc=5",
-      "date": "Fri, 11 Dec 2026 16:52:00 GMT",
+      "title": "Tin đồn chuyển nhượng tối 12/12: Real và Barca săn đón Ruben Dias; Liverpool đàm phán mua Camara - yeuthethao.net.vn",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRWZUo3Q1hFUTR1VXFzaTdsaUV6TThaelpfelk5ZUNvVmh2U0tHUHE3NENQemRaQUhiU3hOMFB3a3dOODV2SDhXVUVMX1B2Y0xiRVJLYXZzNUM5SzRiUFVlS0U2VTd2VFFDVkJBc2JSdF80Nm42Y1NjcnRSNDk0V3pEZnRKZFdVMzJ0eWVuZGNRaTNBNS1BTmFxb0paVW9Jc0FnTXlNMVNTVklNcVpCTFZPNzhlZGhGYjlPNXdWTjBtcVlXTG9HSU51X1Q?oc=5",
+      "date": "Sat, 12 Dec 2026 09:08:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 23,
+      "title": "Missouri State football captain intends to transfer - Springfield News-Leader",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQTdONzBLNDJhMmFqVGhvaVZYWlprSkpFTENmSlNyVUw0UllvUVlnMzlMUkJnYlBtcjZuREZ2RjNubGNvMVFqZnZzaXRYYWVhTHM1SVpLMXh5Q1VrSVFSMExwNEU3emxCMDhGT3Frci1zOGVrQ0dHdlYwSWpXQTBnNW9FRGlIOENrM280Y1RkMm9jRTdRN0hzUGxINENKYk1KY2xIX0pqTnp4XzZHdFY0eUhuYlFKTEJLQnhVcnVFZ2I5M21WUS1RRg?oc=5",
+      "date": "Sat, 12 Dec 2026 09:01:00 GMT",
       "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 24,
+      "title": "HLV Pochettino nêu rõ tiêu chí chuyển nhượng của Man Utd - bongda.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUtNQWZoa1ZGT2czeElGTjlOLTFtNGFVOERJNURGbHdQVEczblE4dnY5RDdweFVWa1VBdGJvcnYyWUtDV3NHRUZ0Nmt5cjNFcDNoc1Q3UHVXb1Uzd21vOFFIekRfZHhvcXR5MUhiZ09kZjliRUFldEVvVk9aVm8xU3lBNW9HWm9Uc0tITGthVXJOUTEtR0E?oc=5",
+      "date": "Sat, 12 Dec 2026 08:55:30 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 25,
+      "title": "Tottenham boost European hopes with narrow win over Charlton",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026 06:21:26 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aca/live/b9af75e0-f5ac-11f1-a177-cdd300155b36.jpg",
+      "content": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton."
     }
   ]
 }
