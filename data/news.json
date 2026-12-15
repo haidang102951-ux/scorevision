@@ -1,9 +1,108 @@
 {
-  "updated_at": "2026-12-15 10:02:08 +0700",
-  "total": 25,
+  "updated_at": "2026-12-16 06:34:48 +0700",
+  "total": 23,
   "items": [
     {
       "id": 1,
+      "title": "Bất ngờ cuộc đua Vua phá lưới nội V-League",
+      "link": "https://thanhnien.vn/bat-ngo-cuoc-dua-vua-pha-luoi-noi-v-league-185261215203947619.htm",
+      "date": "Wed, 16 Dec 26 03:06:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/vtung-1797341699566240365620-0-0-1280-2048-crop-1797341859008349005752.jpg",
+      "content": "Ở V-League 2026-2027, cuộc đua Vua phá lưới nội trở nên bất ngờ và cực kỳ thú vị khi 2 gương mặt dẫn đầu là Nguyễn Văn Tùng (CLB Hà Nội) và Nguyễn Lê Phát (CLB Ninh Bình)."
+    },
+    {
+      "id": 2,
+      "title": "MU gây sốc, nhà vô địch World Cup bất ngờ đứng trước cửa ra đi - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0UwbnB4UG9feEllUVdEZzJZckZnZXZlUWN5VGg2WG82MmxaTXJ1bVM3T0JRYjNhZDZ1UC1jand6WnRvSzRqcGJ1WjFyVnVtd0dCaFowaDd5cmt2N212N092aW9LOUI4RXRfeUpOTkJSQngtc1NFdjhxZVpiTk1hcjRwUHdHYkJiak1ZYUJhWDFuTHlNQ0tUM3JSaXd2el8zWkw5XzZn?oc=5",
+      "date": "Tue, 15 Dec 2026 09:46:47 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 3,
+      "title": "3 tháng sau tranh cãi Himass - Tanvuu, PUBG muốn 'quay xe' với Việt Nam?",
+      "link": "https://tuoitre.vn/3-thang-sau-tranh-cai-himass-tanvuu-pubg-muon-quay-xe-voi-viet-nam-100261215203719899.htm",
+      "date": "12/15/2026 8:59:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/15/edit-pubg-gamer-1790215221524699102044-1790217377710814699659-85-0-1090-1920-crop-1797340982821235839585.jpeg",
+      "content": "Gần 3 tháng sau những tranh cãi liên quan đến án phạt dành cho hai tuyển thủ Himass và TanVuu, những tín hiệu mới từ nhà phát hành Krafton làm dấy lên nhận định PUBG có thể trở lại Việt Nam trong năm 2027."
+    },
+    {
+      "id": 4,
+      "title": "Barca chưa từ bỏ Haaland, Laporta bí mật gặp người đại diện - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFBNMWZRaHpJcnhneEE1RnhzMS1RbWNiTml2eEtJbmhrX0FkTV9PWTNqaG10OUVUdlFRSlRCX3AzTWttZV80QW5pWXZmdW5tLXB4alROUVctZExLR2JTSXc1U3pFdk9OeHhycVZzT2lvN3hIR0FpdDN5eU9sSEYydkw4YW45S3RUYVRWT0lCYWRZYWt1RmJ6Tmg5Rm5Ucjc0M2tEenBYZDBwTVFoamdBSDNUeEM?oc=5",
+      "date": "Tue, 15 Dec 2026 14:24:56 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 5,
+      "title": "Người đầu tiên lập kỷ lục thế giới mới về giá trị cầu thủ cao nhất! Phí chuyển nhượng của Yamal có thể lên tới 260 triệu euro - Ngôi Sao VN – Chuyển động cùng Sao",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU2s5Ymx2aUpvc3hXMF9HdmdSb0tBRWdrZGFPS0JhSXQwUEZzdkd3UEFkb1E0MVpkNUtBcmI5c1ZjRXBOczZxcE5pWTBSRFJKSHJ3MEZyblUzWlVfRzBjOVVFREVpVER2dnByOVhkOHUzTGxUYVVKZ3JQcVV2VXdOQXBGQ0RCa2Yta3N1UWlqS2ZvQWlpZkZjRWFMdE5lMnRKSWJjNG16bUo4dTNHanB2bjlvZ2dub1ZSenBzVklHdEE1Y3pNTDJVcTkzNlJSb21wejN0UDNrWXg2dTVsLVRzd2d3dnlRUGZobGZvUlFCcGhCdTRmVTgwZ01MTWg4V1RrdFdKelpGQ1FGd1VBT3c?oc=5",
+      "date": "Tue, 15 Dec 2026 06:26:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 6,
+      "title": "Messi sends 'big hug and thank you' after winning record 3rd straight MVP award",
+      "link": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
+      "date": "Tue, 15 Dec 2026 14:55:36 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
+    },
+    {
+      "id": 7,
+      "title": "MU tranh sao 85 triệu euro với Arsenal, đón McTominay trở lại? - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGE0Y3BKNEh1VlRyby13Rlc1UnhGR3hOaFhod0VtVzlXVlY3YWlGTEZNblJudlhCZ0ZQbGlNWWNlZzVaZk92WUZ3TVp3RzhMWXRSWTIxZ3lITWdRM0pSY2U1V1pfTnh2RUZPUTVoR2hVa0Q4QmFQbzFhSF9KT05BZlM3V3BIWEpjaGxnZWVOUmdOcUpuTmd0alFvSk9fNmhtSDlyYlFxSlliVWZEZ2dVdTltaEprMUtxVTEw?oc=5",
+      "date": "Tue, 15 Dec 2026 11:33:43 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 8,
+      "title": "European football leaders to ask FIFA for minimum rest periods for players",
+      "link": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football",
+      "date": "Tue, 15 Dec 2026 14:55:36 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 9,
+      "title": "Lịch thi đấu V-League hôm nay: Nam Định muốn gia tăng khoảng cách điểm số, quyết thắng Bắc Ninh",
+      "link": "https://thanhnien.vn/lich-thi-dau-v-league-hom-nay-nam-dinh-muon-gia-tang-khoang-cach-diem-so-quyet-thang-bac-ninh-185261215195643252.htm",
+      "date": "Wed, 16 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/222-1797339206885293273633-0-0-626-1002-crop-17973392386911735931118.jpg",
+      "content": "CLB Nam Định quyết tâm thắng CLB Bắc Ninh ở vòng 12 V-League 2026 - 2027 lúc 18 giờ hôm nay (16.12) để gia tăng khoảng cách điểm số trước sự bám đuổi ráo riết của CLB Công an Hà Nội và CLB Hà Nội."
+    },
+    {
+      "id": 10,
+      "title": "Tin nóng bóng đá 15.12: Barca từng từ chối bán Yamal với mức giá kỷ lục",
+      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-1512-barca-tung-tu-choi-ban-yamal-voi-muc-gia-ky-luc-1817591.ldo",
+      "date": "Tuesday, 15 December 2026 18:30:00 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 11,
+      "title": "Chủ tịch AFC nêu lý do hoãn Asian Cup 2027, đội tuyển Việt Nam bị ảnh hưởng?",
+      "link": "https://thanhnien.vn/chu-tich-afc-neu-ly-do-hoan-asian-cup-2027-doi-tuyen-viet-nam-bi-anh-huong-185261215083708485.htm",
+      "date": "Tue, 15 Dec 26 08:42:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/dtvn-1793756097609126567006-180-602-984-2138-crop-17972985883031713933051.jpg",
+      "content": "Trả lời phỏng vấn trên chương trình Al-Muntasaf của kênh Al Ekhbariya tại Ả Rập Xê Út ngày 15.12, Chủ tịch AFC Shaikh Salman bin Ebrahim Al Khalifa tiết lộ lý do hoãn Asian Cup 2027 phù hợp với tổ chức giải đấu này vào các năm chẵn."
+    },
+    {
+      "id": 12,
       "title": "AFC bất ngờ nhắc tên Đình Bắc trong hành trình lịch sử của U.23 Việt Nam tại châu Á",
       "link": "https://thanhnien.vn/afc-bat-ngo-nhac-ten-dinh-bac-trong-hanh-trinh-lich-su-cua-u23-viet-nam-tai-chau-a-185261214230018936.htm",
       "date": "Tue, 15 Dec 26 00:00:00 +0700",
@@ -12,220 +111,103 @@
       "content": "Liên đoàn Bóng đá châu Á (AFC) dành sự chú ý cho Nguyễn Đình Bắc trong bài viết mở đầu loạt tổng kết năm 2026."
     },
     {
-      "id": 2,
-      "title": "Lý do Premier League lo sợ viễn cảnh Man United xuống hạng",
-      "link": "https://laodong.vn/bong-da-quoc-te/ly-do-premier-league-lo-so-vien-canh-man-united-xuong-hang-1816867.ldo",
-      "date": "Monday, 14 December 2026 15:39:26 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": ""
-    },
-    {
-      "id": 3,
-      "title": "XÁC NHẬN: MU ra quyết định việc chiêu mộ ngôi sao từ CLB vĩ đại châu Âu - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ053SVBTZTh5cENWMFd4bzRTTDZkSWRKUkdoV1BLYzZEZXkxNUc3SzcyQXlpOGpmUnhuY2h4WHdXWHFvQ0hEaUJZUXludUt1VUJCbmNGRWpMNURycW16RzFBeGtJeHVUd3N2a3d2a1VxelBORFZrTVRpdGM3dFRFZy1TNTZINjEwbklPTWlhVzRZamxwRFlhOU1fTTBfbW0yVW80MmlCQTlPcmtlZVpRZW1Sdw?oc=5",
-      "date": "Mon, 14 Dec 2026 22:23:44 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 4,
-      "title": "Chuyển nhượng MU 15/12: Săn 'sát thủ' 60 triệu Euro; Mất trắng nhà vô địch World Cup? - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXlsNkd6dEVnMnJzSDgzNVUwNWUtUE5VLWdHemtJMkVOajBmdmNHWmY3bGlLQ0xqVG1pSlhvVFNadnBYVU1OZUFuQnNZX09oUE5GYVRQV3pndkQ0emgxRGltUUFZNEpoV2hweGF3ZzZwTVFhMXJWZEtadVdOMEFjcTZyX1pqN0o5TjNxV0d5Mml4TUlNUDhUS2wxU21OOEc5Z3Z4dzMtb2FiVEtoRkdDeTlzbVpydzFTZDR6ZmlYM18?oc=5",
-      "date": "Tue, 15 Dec 2026 00:28:12 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 5,
-      "title": "Bóng đá Campuchia bám sát Việt Nam trên bảng xếp hạng của AFC",
-      "link": "https://tuoitre.vn/bong-da-campuchia-bam-sat-viet-nam-tren-bang-xep-hang-cua-afc-100261214154630758.htm",
-      "date": "12/15/2026 5:47:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/14/campuchia-svay-rieng-17972378534711456994607-32-0-833-1529-crop-17972378687171617739537.jpg",
-      "content": "Những thành tích ấn tượng của các CLB Campuchia tại đấu trường châu lục trong vài năm qua đang giúp nền bóng đá nước này thu hẹp đáng kể khoảng cách với Việt Nam trên bảng xếp hạng của Liên đoàn Bóng đá châu Á (AFC)."
-    },
-    {
-      "id": 6,
-      "title": "HLV Arteta tiết lộ cách Arsenal vượt qua khủng hoảng phong độ",
-      "link": "https://laodong.vn/the-thao/hlv-arteta-tiet-lo-cach-arsenal-vuot-qua-khung-hoang-phong-do-1816593.ldo",
-      "date": "Monday, 14 December 2026 08:36:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 7,
-      "title": "Không phải Mbappe, lộ diện cầu thủ đắt giá ngang Yamal, đồng top 1 thế giới - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmRVN1N6V2FON2FMZ1lTZFRndUxDVVpKcGJfUnlIeVFuLUlYaFZZRzNpSTlBMWtTVkZfVHJwcjU2bTFURm5EYUl4UDlncnBOMGJYTnJoT3lBbVg2SmUwckJEdVVXVXFETHZndTZrcVJla0NGandWQ3BnR1U1anJkNjJFYlRyT1VwdXJQc1djX1J5TXN4Y2JYaDNobHZWNUE3bFR0TjltVUhmcnpxcC0tcE8ydG02Vm96bFE?oc=5",
-      "date": "Mon, 14 Dec 2026 23:25:28 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 8,
-      "title": "Vượt Vinicius, sao trẻ Real Madrid tái lập kỳ tích gần 100 năm - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1FwVzYyTEZkYng1YmlBMVVTZmMxajc4M0xKRFBlUHo0UEE0dmpsMGgxZDFLR2hPV2dPQXFFcFVpVnJDb2w2eTV0RDZYUjQzc0NoUmRma003Vnh3ZXNhcFVsUldpVHdIbXB6emYtUjlZWmlsMXRnYVhreExvSHlyaC1QZXRwenEzQWxXUENnU1FBSEpaZFV2dGI1bV9VRXhCVUp6TFpTMA?oc=5",
-      "date": "Mon, 14 Dec 2026 22:49:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 9,
-      "title": "Chuyển nhượng MU 14/12: Bật đèn xanh bán sao 30 triệu Bảng; Sáng tỏ vụ bom tấn Osimhen - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnZjSWlxNWlYRUJyRy0tMVFHdnZrTG9RZjJnTEtVSVl1LTVTV3AyNGNIT0p5cUk2bWxkdjBmSlR3YlQ1cTBnb1ZiOF9KeHpueDFjOWFfYjM0al9GeEROb1RsX1pKRHladzZUUWZJR2RsbXN3ekdyRHlGbXlKcWp6bksxLTBRNlUxZDBCWENQVnNzTXdUVHdSb25odExuMlhDWGFZWUNLZDg5dTgtV2gwaXF2SWxLdDZWU2lWZ2JvTW5HX2lESEE?oc=5",
-      "date": "Mon, 14 Dec 2026 21:41:18 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "Sự khó lường của Premier League",
-      "link": "https://laodong.vn/bong-da-quoc-te/su-kho-luong-cua-premier-league-1817085.ldo",
-      "date": "Tuesday, 15 December 2026 07:00:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 11,
-      "title": "Arsenal định giá 40 triệu euro cho trung vệ Cristhian Mosquera - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUlTVmNBb2VCbjVQR3FWYlpfTF9ueUpFekJqVlhaRWNUUlJfNHp6cXZjWEo5UExnQzZBTGpkMnlKdDVGVEg5QUprbWxwSEZDRjJXOUFRZ013M2pIVTFlNm9tYUtRVHdUN3hXdHNsMzRFejk3WjNYd2Vfa2dPak1KYkxHcnN3TkxfWWJsZTAtN09JamJCM2tsclUwdjJjejlKWDAw?oc=5",
-      "date": "Mon, 14 Dec 2026 23:27:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 12,
-      "title": "Arsenal định giá 40 triệu euro cho trung vệ Cristhian Mosquera - bongda.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSklkV2h1aUtwbU1FQV91WUFuVENXYUM0a1BUV0xRb2U2NkdvOGZuQ1RIdzlxYjB3a0toNmNPRXZQcVM5X3hZRkZJWkFJRzNQOFlteWRBdFdTNkZPczB6dHduengzQ2tTQW8zQlo2ODVvbnNkekx6QkdwdlAyVWY3dzdNeXY0QnNCRmE1RXJnTkZJeE4wOWhVM0lBTVdRUQ?oc=5",
-      "date": "Mon, 14 Dec 2026 23:26:57 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 13,
-      "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 14 Dec 2026 23:10:23 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5b58/live/b3116cd0-f803-11f1-8c8f-abeebef60fff.jpg",
-      "content": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?"
+      "title": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+      "link": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp",
+      "date": "Tue, 15 Dec 2026 11:14:57 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
     },
     {
       "id": 14,
-      "title": "Who has made Troy's Premier League team of the week?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 14 Dec 2026 23:05:20 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b249/live/5fdd4f60-f7fa-11f1-8195-9b194497d3ab.png",
-      "content": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
+      "title": "Vừa vô địch World Cup, Trần Quyết Chiến liền về nước đấu với dàn sao Hàn Quốc",
+      "link": "https://tuoitre.vn/vua-vo-dich-world-cup-tran-quyet-chien-lien-ve-nuoc-dau-voi-dan-sao-han-quoc-100261215145433886.htm",
+      "date": "12/15/2026 4:12:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/15/tran-quyet-chien-billiards-carom-3-bang-1778163953635509831979-287-0-1627-2560-crop-17973211940331046417211.jpeg",
+      "content": "Ngày 15-12, giải billiards quan trọng nhất năm tại Việt Nam là HBSF Final 2026 chính thức khởi tranh, quy tụ dàn ngôi sao, trong đó có Trần Quyết Chiến."
     },
     {
       "id": 15,
-      "title": "Zirkzee ưu tiên trở lại Serie A thay vì gia nhập Forest - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzBQUDZFWHdnalZaUndjZlJnNVdVREF2UlVIVnV3V01JNnBtVFJ4Y00zNnNQbm45UkE3Q1phdkhXSlhQQW15TWRPOTczdnlyS203cGlxcEtfTEVibjRSaC16RTQwU0F1V0JYWXZ3TFJuMXA2VmxQRWtlek50N3c1VWdlLVl1aGVRS3R2Nk5fbUltT0lScnhQb2Zn?oc=5",
-      "date": "Mon, 14 Dec 2026 23:05:00 GMT",
-      "source": "Google News VN",
+      "title": "D3 Football Transfer Portal: NCAA Outcomes by the Numbers - YD3 - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1SSkxPVlkwWXhTbHV5OFR3Z0FwZkdNTHVRZUlpUGlPQy1ra2RQZDQ4S3AtcDFmZDVIWFdz?oc=5",
+      "date": "Tue, 15 Dec 2026 21:04:52 GMT",
+      "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 16,
-      "title": "Chelsea đàm phán chiếu mộ cặp đôi 142 triệu Euro của Man City - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlBXaWVTT0ZtMGhyejkxNUNVdzJHYkF6MUNUNzktT1FfbURqeFQyN0d6eGxZZDhnTzBLWmg3V3JpX19FelYzb1VwMnhpaVAxYWxRZHpYdmJsWmJ5UzVobHV3WTBPclF3UmlEY3AtSlNPcmRLY25KLWJvUW93RXFnU3BUN0NaM282MnZrVzF0TExGWlZjejRBNzVxajFFeXI3M0daOHc1Zw?oc=5",
-      "date": "Mon, 14 Dec 2026 22:37:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+      "title": "LSU football 2027 transfer portal tracker - LouisianaSports.Net",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFVEd0dSUERzVGpqRWkwNlVOSVdxUHRBbWh5U1BBQXNLQzZCRVRPbFF5N2MzaVpsUW9xMmRhOFR5MXBSZmdHVGQzSnlhSXpqaW1tT2FjTWpxekozZV9GUnJOWk5xV19ISUZGcjRsUmI5WTFxVlRjTFZUNmVjV2hzZA?oc=5",
+      "date": "Tue, 15 Dec 2026 21:00:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 17,
-      "title": "Nóng cuộc đua thăng hạng V-League",
-      "link": "https://thanhnien.vn/nong-cuoc-dua-thang-hang-v-league-18526121421495333.htm",
-      "date": "Tue, 15 Dec 26 04:28:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/14/photo-1797259752080-1797259753269440759693-81-0-1331-2000-crop-1797259769069235819715.jpeg",
-      "content": "CLB Công an Nhân dân (CAND), Hưng Yên, Becamex TP.HCM và Bình Minh Sài Gòn đang tạo nên cuộc đua 'tứ mã' thăng hạng nghẹt thở, với điểm số sát nút sau từng vòng."
+      "title": "College football transfer portal live updates: Arkansas QB KJ Jackson, Texas Tech's Will Hammond to hit portal - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVmNaMlpzNmhhS01tME1YS2FBcWFxTDF6VkNrVFZEeVZLNUdxeWh5MElLbjU1a3BIbUNzdEVuc0ZFYjdSRG0xZVVMVW9sT1pGeUhQc0hjTmtOc3o4T1l2Q2pZRTI0MGJhS29Hc3NJXzJQdndJejlnQnVhNERidy0xelFxZElFUjlfMG5vRnJHY0pJSEVvRjVQRzhBTWk1aHViUTdTMzhwTnBRN2xFMlNGX1lOX19GYWdoLU9HaFlyY09vWWl6OHZnRHhTbm5QTVdVRDg2dk1ibklEZ2xmc05jVjFqOHNqVmlzTkpTNWN0cVVGZlZCWF9tZGZ6Y0F6QQ?oc=5",
+      "date": "Tue, 15 Dec 2026 20:46:25 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 18,
-      "title": "Việt Nam bỏ xa đội vô địch Ý về hiệu quả dứt điểm tại World Cup U17",
-      "link": "https://tuoitre.vn/viet-nam-bo-xa-doi-vo-dich-y-ve-hieu-qua-dut-diem-tai-world-cup-u17-100261214184353383.htm",
-      "date": "12/14/2026 7:28:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/14/dai-nhan-u17-viet-nam-17954392024301039720928-17956501276311314280785-0-0-502-959-crop-1797248323011275363881.png",
-      "content": "Dù dừng bước ngay từ vòng bảng World Cup U17 2026, tuyển U17 Việt Nam vẫn dẫn đầu một số thống kê ấn tượng về hiệu quả ghi bàn, vượt xa cả U17 Ý, nhà vô địch ở giải."
+      "title": "Texas Tech football transfer portal tracker | follow the player movement - Fort Worth Star-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NaGlHNTVsX2QwMEZWTVFFXzBYZlVwUkRDaWM3ZVhUc28ySzlOV0lsZ3dYWVRCOXd3NWZGM2trQXQ3QzdlN3lEU1BMU3BHb0ZSckxlcjhGTHhUdlU1UUUzWThCNGlrcFJIWFE?oc=5",
+      "date": "Tue, 15 Dec 2026 20:25:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 19,
-      "title": "Truyền thông châu Á kỳ vọng HLV Kim Sang-sik đưa tuyển Việt Nam đến World Cup 2030",
-      "link": "https://laodong.vn/the-thao/truyen-thong-chau-a-ky-vong-hlv-kim-sang-sik-dua-tuyen-viet-nam-den-world-cup-2030-1816614.ldo",
-      "date": "Monday, 14 December 2026 08:55:19 +07:00",
+      "title": "Michigan State football running back to enter transfer portal - Spartans Wire",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYjdrWTZUbGxUYlAxdjdDdkxJZTJRd3hKbGFuaWg5Y2FHWFJXZnVSMW9UY0ctbUF1TEtmdjlxMnZiTVAxcU51TUR3Z1h3NkNsbkcxc3hkeWFQX0FQcjFNblJReEZOS083Vjl3UVV4X2ZTQkREVzNucjhuams4clpzWHp5dDdYR1NPNm1EaVJ1NV9MNmZidnlyMGNnS1psNXJTVlFJRzVYODBhTTNaRHJRYXdmYi0yVHZ5X3VpYXNWVHVqWUVQMko5d2VaWGNQMG1DYlFRaFdFN2NNQVU0OHdVQ3NRSzk1X3M?oc=5",
+      "date": "Tue, 15 Dec 2026 20:25:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 20,
+      "title": "OU mailbag: How many players will Oklahoma add in the transfer portal? - On3",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0h4c25Rdk1YNVNfRFB4X2wyVXEyQ1MySG50Z0plT2FUNUNfNmotYWFrczNmQllGaGZuZGlDdTRjdV93YU1kbzFJTXZiaWV2ZHVhZHVZcmZKMW5mS1JJV1dIeV9Tcy1kLVNtY0lWbnVYSC01Tkc1T2UzdnpMNmpHd0xHMHJqa05LVmVqbU80R3RkYmhPWEN1SWpOX2V4dkJTZXhuQ3hNelZfb2FtNTllVERrcENielZF?oc=5",
+      "date": "Tue, 15 Dec 2026 20:19:52 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 21,
+      "title": "Trần Quyết Chiến tiếp đà thăng hoa sau chức vô địch World Cup",
+      "link": "https://tuoitre.vn/tran-quyet-chien-tiep-da-thang-hoa-sau-chuc-vo-dich-world-cup-100261215231358673.htm",
+      "date": "12/15/2026 11:40:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/15/anh-chup-man-hinh-2026-12-15-230717-17973508539172126604545-0-0-302-577-crop-17973524197971093498715.png",
+      "content": "Sau khi đăng quang World Cup carom 3 băng tại Ai Cập, Trần Quyết Chiến tiếp tục thi đấu ấn tượng với hai chiến thắng liên tiếp tại giải HBSF - MIN TABLE FINAL 2026."
+    },
+    {
+      "id": 22,
+      "title": "U16 Việt Nam thua ngược Hàn Quốc dù dẫn trước 2 bàn",
+      "link": "https://laodong.vn/the-thao/u16-viet-nam-thua-nguoc-han-quoc-du-dan-truoc-2-ban-1817713.ldo",
+      "date": "Tuesday, 15 December 2026 20:15:07 +07:00",
       "source": "Lao Dong",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
     },
     {
-      "id": 20,
-      "title": "Tay vợt Brazil chấm dứt sự thống trị của châu Á trong làng bóng bàn",
-      "link": "https://tuoitre.vn/tay-vot-brazil-cham-dut-su-thong-tri-cua-chau-a-trong-lang-bong-ban-100261214195649113.htm",
-      "date": "12/15/2026 5:54:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/15/calderano-1-brazil-edit-179729575724618788143-175-0-1400-2341-crop-1797295855505256881880.jpg",
-      "content": "Tay vợt người Brazil Hugo Calderano đã làm nên lịch sử khi đăng quang nội dung đơn nam WTT Finals 2026, chấm dứt 21 năm thống trị của các tay vợt châu Á tại giải đấu mang tính \"chung kết năm\" của làng bóng bàn đỉnh cao."
-    },
-    {
-      "id": 21,
-      "title": "Kane: 'Mourinho giúp tôi đạt đẳng cấp Messi, Ronaldo'",
-      "link": "https://vnexpress.net/kane-mourinho-giup-toi-dat-dang-cap-messi-ronaldo-5156123.html",
-      "date": "Tue, 15 Dec 2026 05:00:00 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/14/a-nh-ma-n-hi-nh-lu-c-179725095-4189-2926-1797251287.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=DX8yPEpq72QwbAvKScv6AQ",
-      "content": "Tiền đạo Harry Kane cho rằng 17 tháng làm việc với Jose Mourinho tại Tottenham đã góp phần đưa anh từ tiền đạo hàng đầu Ngoại hạng Anh lên đỉnh bóng đá thế giới."
-    },
-    {
-      "id": 22,
-      "title": "Sao trẻ tiềm năng của Man United bất ngờ đổi ý về tương lai - Bongda24h",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb2tZaFJIZi1IVEhTdzZwX19jWUlrSmRSZ3d2XzVURF9oelJBZVpiYWFXZDVjNkZaX0hPVVVhSTBwX21pTnZjTzM2Z1dNZFZDYWIxUjBYR3NXQVRLbWRvV2pyTXZpZWV5eDNPekNnTVRTMS1Rb1p0TGhrYXBHRUVkeFJCUUJjeTdKMWFXN2hHcWp1SnI1eGl4bmxaWjZNUDJiOXhMNmFDejl5VE1PVW42SNIBtgFBVV95cUxNcU5KV3ZNRWNhakRva19DU2lWZmk1blpFSmt2MFZYUGY5d1RLdFNSZlJ0ZTZlbktYaEFoOEFaZF84aExUSi1nckQ2LTZPa1c2TGRHZWpaLU42bjI2ZzlfcVdSM3hxcml4RnVIX0VOSVJKZHFTZDNUYXc2SFRXY1MzWnlKckZMTFdyYkt1anVhUWZZa1dGUDdMU054UWRTS2IxNVhZWkttLUNiejdrT3p2WjhkTldKUQ?oc=5",
-      "date": "Sun, 13 Dec 2026 06:00:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 23,
-      "title": "College football transfer portal live updates: Texas Tech QB Will Hammond to enter portal after College Football Playoff - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNldnTWFmQXkxekZqQTZUSEE3QUxieTlpWVJBM2c5TG1IYkRrMmQ0TGVaWkk0YzNTOThPSC1ZeHVmamVSRVlPaWZjOVNyQlpVb09WSnViU3hYMHlSWnZIWnlpeDR3VmlvVGl1ZmdESzN3VW5Bdl9LbnlKSElFOVNLLTZVVFJpMHFLQ1dfM1RfRjVUc2hNQ1dCZTF5dmpfYU5weWFYM0g4YXhta1dOOUVoaWMtU1g4SnFMWGpnTFU0SHpPNTNZS3hrb2ZvT1ZURERpUWRtdFduUnBkdVlEQnpsUExuRWdMVnA2VERRN2VZdmdXOFk2S1UxUXVzMGN0VUxqZEtOUHp6eC05dGMxZUE?oc=5",
-      "date": "Tue, 15 Dec 2026 00:55:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 24,
-      "title": "Cheek Announces He Will Enter NCAA Transfer Portal - 7220 Sports",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rUlV4ZFF6SXd5ZHRJXzZJUks2Mzk5YWtlU2lBYU1va0wtY00xNDhkV1FhUkZoSEtFTi1MY1NOanJKNU80b0pCQk9RYXFSNXBWN0dBRW5FQjZKbWdzS1JncEZGdDZsbFROYnc3dXY3NmlVbTg4R0RUZC13NA?oc=5",
-      "date": "Tue, 15 Dec 2026 00:53:28 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 25,
-      "title": "MU bán Zirkzee và Heaven ngay kỳ chuyển nhượng mùa đông - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdGdtaUEySVVfMGNhbGxvWUNqWXJERnYxckJoOTcza2lueW1qRGU4bS1GNGhnM3JETVZxbTZLdmpXZ09KR0plNzE1OWVmVVVnelN0UDlWUnVKeW9tYXlORHlrQ0JHYTdiYm9Od3BwdGF2eXdIM1o2ZkZNamhzSjhwaEZ6WUVZd0tzdEV2bVI3eDJxTVFl?oc=5",
-      "date": "Tue, 15 Dec 2026 00:44:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "U.16 Việt Nam ghi 2 bàn vào lưới Hàn Quốc: Bài học giá trị, lối chơi kiểm soát đẹp mắt",
+      "link": "https://thanhnien.vn/u16-viet-nam-ghi-2-ban-vao-luoi-han-quoc-bai-hoc-gia-tri-loi-choi-kiem-soat-dep-mat-18526121519000075.htm",
+      "date": "Tue, 15 Dec 26 19:04:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/0f67c56a77880faa83ad57ee00302bed-17973358064801670151535-310-358-938-1558-crop-17973359555991995425339.jpeg",
+      "content": "U.16 Việt Nam khép lại trận giao hữu với U.16 Hàn Quốc tại Hà Nội vào chiều nay (15.12) với thế trận khả quan cùng bài học kinh nghiệm gặt hái từ đối thủ đến từ nền bóng đá mạnh bậc nhất châu Á."
     }
   ]
 }
