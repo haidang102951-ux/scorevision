@@ -1,9 +1,18 @@
 {
-  "updated_at": "2026-12-16 17:41:00 +0700",
-  "total": 23,
+  "updated_at": "2026-12-17 03:06:54 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
+      "title": "HLV Vũ Hồng Việt tiết lộ Văn Toàn sắp lấy vợ, chúc học trò sớm có con",
+      "link": "https://tuoitre.vn/hlv-vu-hong-viet-tiet-lo-van-toan-sap-lay-vo-chuc-hoc-tro-som-co-con-100261216224922033.htm",
+      "date": "12/16/2026 11:19:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/nguyen-van-toan-clb-nam-dinh-v-hai-phong-0604-2025-1-1743948354092412076225-284-0-1624-2560-crop-17974351120672067107158.jpg",
+      "content": "HLV trưởng Thép Xanh Nam Định hé lộ tiền đạo Nguyễn Văn Toàn sắp cưới vợ và chúc hạnh phúc đến cầu thủ này."
+    },
+    {
+      "id": 2,
       "title": "Chelsea bất ngờ đổi kế hoạch chuyển nhượng với sao 120 triệu Euro - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazVOajd4aFByV01tQlFSaTB1eEdxZjAwYnY1ME5pMjdPVHoxUGlOV09Ya1Q5cXJIdm1lNVotUEZjY25rWk9LaVJGelBWTVBYYlY0Q09jX05fR3YyWHhoUkhUSHZoRm9SQy1lZVlmQW83OHp1NlFDTERxQUhBd0VKSDZ1Yks1bXdjSk5YWHFlYmQzalF1VzZ0QkZLMGV2UFFJT0l4aFQzUGtWaFNock1oSXVfRzd1bUpURGc?oc=5",
       "date": "Wed, 16 Dec 2026 03:36:00 GMT",
@@ -12,7 +21,61 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 2,
+      "id": 3,
+      "title": "Việt Nam nhận tin không vui khi FIFA ra quyết định về số đội dự World Cup 2030",
+      "link": "https://tuoitre.vn/viet-nam-nhan-tin-khong-vui-khi-fifa-ra-quyet-dinh-ve-so-doi-du-world-cup-2030-100261216223854513.htm",
+      "date": "12/16/2026 10:59:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/gianni-infantino-world-cup-2026-fifa-1784048655136677339527-0-0-1340-2560-crop-17974351276731352866532-34-66-1047-2000-crop-179743761790177749961.jpg",
+      "content": "Liên đoàn Bóng đá thế giới (FIFA) đã chính thức bác bỏ đề xuất nâng số đội tham dự World Cup 2030 lên 64, đồng thời thông qua những thay đổi quan trọng về thể thức tranh vé vớt liên lục địa."
+    },
+    {
+      "id": 4,
+      "title": "Văn Toàn tiết lộ một cầu thủ sẽ đến dự lễ ăn hỏi ở Tây Ninh",
+      "link": "https://laodong.vn/the-thao/van-toan-tiet-lo-mot-cau-thu-se-den-du-le-an-hoi-o-tay-ninh-1818259.ldo",
+      "date": "Wednesday, 16 December 2026 19:24:54 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 5,
+      "title": "Romano tiết lộ ngân sách chuyển nhượng tháng Giêng của Man Utd - yeuthethao.net.vn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazVmMlY1Uk5LU01MWEVCZ2Rabml5LW5TcDFKX2s3a21sTGh0OS1FR1JzbUxXREliZTBuQlZhemlZR3g3NzFvT2tTSnhaaDFtSXFPRlYzYzF4N3l6el9USzVmR1NQcnlaNlhkZzBMZTQ5QnVHQUhNNW9tOTh6NzZzdGRPZEJoY19qNEc5ZHItUVMtSFdrSURsbkp3cENyNk0zNzF3?oc=5",
+      "date": "Wed, 16 Dec 2026 09:50:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 6,
+      "title": "Cucurella reveals what he told Messi in World Cup final: 'You're very good'",
+      "link": "https://www.espn.com/soccer/story/_/id/50797585/marc-cucurella-lionel-messi-world-cup",
+      "date": "Wed, 16 Dec 2026 12:19:09 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
+    },
+    {
+      "id": 7,
+      "title": "Bảng xếp hạng V-League mới nhất: CLB Đà Nẵng dần chìm sâu cùng thầy Lee, Nam Định 'sừng sững' tốp 1",
+      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-da-nang-dan-chim-sau-cung-thay-lee-nam-dinh-sung-sung-top-1-185261216134618543.htm",
+      "date": "Wed, 16 Dec 26 20:20:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/16/nam-dinh-bac-ninh-17974263831881038320047-45-0-1087-1990-crop-17974264575791493324755.jpg",
+      "content": "Hai trận đấu sớm vòng 12 diễn ra hôm nay (16.12) đã khiến cục diện bảng xếp hạng V-League thay đổi."
+    },
+    {
+      "id": 8,
+      "title": "Bóng đá Trung Quốc chú ý đến 2 ngôi sao trẻ của Việt Nam",
+      "link": "https://tuoitre.vn/bong-da-trung-quoc-chu-y-den-2-ngoi-sao-tre-cua-viet-nam-100261216150343001.htm",
+      "date": "12/16/2026 7:15:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/pham-tuan-kiet-u16-1797407318215894108980-159-85-465-669-crop-17974073616791562139654-30-58-305-584-crop-17974248315571972787751.jpg",
+      "content": "Thủ môn Lê Hoàng Gia Bảo và tiền vệ Phạm Tuấn Kiệt, cùng sinh năm 2010, đã để lại những ấn tượng đáng chú ý với truyền thông Trung Quốc qua các giải đấu quốc tế trong năm 2026."
+    },
+    {
+      "id": 9,
       "title": "Đặc quyền gây tranh cãi của châu Âu ở Cup Liên lục địa",
       "link": "https://vnexpress.net/dac-quyen-gay-tranh-cai-cua-chau-au-o-cup-lien-luc-dia-5156861.html",
       "date": "Wed, 16 Dec 2026 15:34:38 +0700",
@@ -21,7 +84,7 @@
       "content": "Theo thể thức thi đấu được FIFA thông qua năm 2023, đương kim vô địch châu Âu PSG vào thẳng trận chung kết FIFA Intercontinental Cup và chỉ cần thắng để bảo vệ ngôi vô địch thế giới cấp CLB."
     },
     {
-      "id": 3,
+      "id": 10,
       "title": "Công bố đoạn hội thoại VAR gây tranh cãi ở trận Arsenal - Man City",
       "link": "https://vnexpress.net/cong-bo-doan-hoi-thoai-var-gay-tranh-cai-o-tran-arsenal-man-city-5156817.html",
       "date": "Wed, 16 Dec 2026 14:28:20 +0700",
@@ -30,43 +93,7 @@
       "content": "Anh- Trọng tài VAR Darren England năm lần khẳng định tay Viktor Gyokeres ở vị trí tự nhiên, trước khi quyết định không cho Man City hưởng phạt đền trong trận hòa Arsenal 2-2 tại Ngoại hạng Anh."
     },
     {
-      "id": 4,
-      "title": "Nữ võ sĩ gây tranh cãi giới tính thắng knock-out sau 2 năm vắng bóng",
-      "link": "https://vnexpress.net/nu-vo-si-gay-tranh-cai-gioi-tinh-thang-knock-out-sau-2-nam-vang-bong-5156630.html",
-      "date": "Wed, 16 Dec 2026 13:54:24 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/16/a-nh-ma-n-hi-nh-lu-c-179738565-7427-6581-1797386084.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=NTVNyaVoKhwZc_pQgjjsuw",
-      "content": "Pháp- Nhà vô địch Olympic Imane Khelif thắng knock-out kỹ thuật Elsa Hemat trong trận quyền Anh chuyên nghiệp đầu tiên, sau hơn hai năm vắng bóng trên võ đài."
-    },
-    {
-      "id": 5,
-      "title": "Yamal vượt qua Mbappe và Haaland, chính thức trở thành cầu thủ đắt giá nhất lịch sử bóng đá - thethaovanhoa.vn",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1hFWVVZTW43T3h5bFhza0QtVXFBbzVrR3o3TEg3NnlVdUM1RkNqUmR5cl9va0hJa0kzT2pQdDI0YUxQSXQ3SW55ZkpScXpqYk5WOUMtTE5JMEJKazhtckxNVl9oY0hxVk1pWVRNY2t1dS1OZU5RN1BMeWN5cGRjc3BPaXI3T0gyQUxZMlBJUEVoS3JDeWJiTlJTVklRTUpXZnhMUnNJOG1VSlIwVzRFYmZjcjBqLXI4UmZrRFpseTBGdm1ZWmNvd1ZlZU1Rak9ZdDBB?oc=5",
-      "date": "Wed, 16 Dec 2026 08:54:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 6,
-      "title": "Arsenal tính chi 130 triệu euro cho sao đang 'thất sủng' tại Real Madrid - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbS1RTzlGSW4wR1J1ZXNZZmF0cGVnc0dQSTRuTEFhV2xfVDBDbV9nb3lOUjRLNHJHRm9EUERNSmd5UlFrX0V1ZFpiX0xtR2lFMWM4anlUckdxZFNVYXBJUVBpRnVKd01CNC1jMDNyWTlfRHFRbzJ2UWF4UktUV2RxNXd6d2VkNTlXcm44Q0ptM1JQelRiWG0xWFBqSk5wOGttTkF5dnpqaV9XaTV5VUE?oc=5",
-      "date": "Wed, 16 Dec 2026 07:54:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 7,
-      "title": "Một kỷ lục của Ronaldo ở Saudi Arabia bị phá",
-      "link": "https://laodong.vn/the-thao/mot-ky-luc-cua-ronaldo-o-saudi-arabia-bi-pha-1818025.ldo",
-      "date": "Wednesday, 16 December 2026 14:09:48 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": ""
-    },
-    {
-      "id": 8,
+      "id": 11,
       "title": "Bất ngờ cuộc đua Vua phá lưới nội V-League",
       "link": "https://thanhnien.vn/bat-ngo-cuoc-dua-vua-pha-luoi-noi-v-league-185261215203947619.htm",
       "date": "Wed, 16 Dec 26 03:06:00 +0700",
@@ -75,139 +102,103 @@
       "content": "Ở V-League 2026-2027, cuộc đua Vua phá lưới nội trở nên bất ngờ và cực kỳ thú vị khi 2 gương mặt dẫn đầu là Nguyễn Văn Tùng (CLB Hà Nội) và Nguyễn Lê Phát (CLB Ninh Bình)."
     },
     {
-      "id": 9,
-      "title": "Man City transfer rumours: Erling Haaland - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RNXl0QnNxXzVyeFRpdU9BMFJfWVVPT2VLd3lfZzFyYnJjMzNpbmltcW9ndFJhMlFVZWs0bFBLdWdtQnh5WDhvT2xSWkdpR0s5WWwzY0UxaFNRaUdWV1dEWjdETnd3bHlC?oc=5",
-      "date": "Wed, 16 Dec 2026 08:10:58 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "3 tháng sau tranh cãi Himass - Tanvuu, PUBG muốn 'quay xe' với Việt Nam?",
-      "link": "https://tuoitre.vn/3-thang-sau-tranh-cai-himass-tanvuu-pubg-muon-quay-xe-voi-viet-nam-100261215203719899.htm",
-      "date": "12/15/2026 8:59:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/15/edit-pubg-gamer-1790215221524699102044-1790217377710814699659-85-0-1090-1920-crop-1797340982821235839585.jpeg",
-      "content": "Gần 3 tháng sau những tranh cãi liên quan đến án phạt dành cho hai tuyển thủ Himass và TanVuu, những tín hiệu mới từ nhà phát hành Krafton làm dấy lên nhận định PUBG có thể trở lại Việt Nam trong năm 2027."
-    },
-    {
-      "id": 11,
-      "title": "Ronaldo bị tiền đạo người Anh phá kỷ lục ở Saudi Arabia",
-      "link": "https://tuoitre.vn/ronaldo-bi-tien-dao-nguoi-anh-pha-ky-luc-o-saudi-arabia-10026121610483756.htm",
-      "date": "12/16/2026 11:20:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/ronaldo-1797395144365555657642-0-211-1180-2466-crop-17973951684621219809819.png",
-      "content": "Chỉ sau 14 trận, tiền đạo người Anh Ivan Toney đã ghi 20 bàn cho Al Ahli ở Giải vô địch quốc gia Saudi Arabia (Saudi Pro League) mùa này, nhanh hơn kỷ lục trước đó của Cristiano Ronaldo 4 trận."
-    },
-    {
       "id": 12,
-      "title": "Công chúa tuyết' Cốc Ái Lăng bất ngờ nhận làn sóng chỉ trích từ Trung Quốc",
-      "link": "https://tuoitre.vn/cong-chua-tuyet-coc-ai-lang-bat-ngo-nhan-lan-song-chi-trich-tu-trung-quoc-100261216101927272.htm",
-      "date": "12/16/2026 11:02:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/eileen-gu-4-1797390376512479485905-0-66-607-1225-crop-17973904273231027421313.jpg",
-      "content": "Nữ VĐV trượt tuyết nổi tiếng Cốc Ái Lăng đang hứng chịu làn sóng chỉ trích dữ dội từ cư dân mạng Trung Quốc vì phản ứng của cô trước vụ đầu bếp Lương Kiệt Tài bị hành hung đến chết tại Mỹ."
+      "title": "HLV Kim Sang-sik 'ở lại' VFF, nhận tin vui về nhân sự U.23 Việt Nam",
+      "link": "https://thanhnien.vn/hlv-kim-sang-sik-o-lai-vff-nhan-tin-vui-ve-nhan-su-u23-viet-nam-185261208160849147.htm",
+      "date": "Thu, 17 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/8/tuankhai2doclaptn8-12-26-1796720774395391269348-66-0-461-632-crop-1796720897202434711149.png",
+      "content": "Đội tuyển U.23 Việt Nam chuẩn bị hướng đến một loạt sân chơi quốc tế quan trọng của năm 2027. Tín hiệu tích cực cho bóng đá trẻ nước nhà, đó là chúng ta có nhiều phát hiện nhân sự đáng chú ý trong năm 2026."
     },
     {
       "id": 13,
-      "title": "Tiền vệ U17 Việt Nam vào nhóm pressing hàng đầu tại World Cup U17",
-      "link": "https://laodong.vn/the-thao/tien-ve-u17-viet-nam-vao-nhom-pressing-hang-dau-tai-world-cup-u17-1817789.ldo",
-      "date": "Wednesday, 16 December 2026 08:03:51 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
+      "title": "Cựu trợ lý HLV Park Hang-seo vẫn chưa biết thắng ở V-League",
+      "link": "https://vnexpress.net/cuu-tro-ly-hlv-park-hang-seo-van-chua-biet-thang-o-v-league-5156962.html",
+      "date": "Wed, 16 Dec 2026 21:53:44 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/16/1795346338699-g428685043937662-7440-4111-1797432722.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=VReEXbX8PeePwQ2uhMKSjw",
+      "content": "Nghệ An- HLV Lee Young-jin không thắng 5 trận liền sau khi Đà Nẵng thua SLNA 1-3 ở vòng 12 V-League 2026-2027 tối nay."
     },
     {
       "id": 14,
-      "title": "Tin đồn chuyển nhượng sáng 16/12: Arsenal nhận giá kỷ lục cho Nusa; Barcelona chèo kéo Haaland - bongda.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHJCYXJ0TUUwSTAtcWRJa2o0OHAtRVFCQ1IySXJSRmFYblFlVFVkVDYtQWw1akI4R1laZTJ0bXdjS0RmVUk2NkJRb0lpUGRwU0R6Q2Zta3AySV9GazBrRTNNalZTT3BlWUhkU3FhZnFBbzRXY1BuanNjQTNPeW5OZF9WQ3BmT3Q4MFVGc2ZxNVJtM0phNHhqVWNEX1RGX29mRkJUY0V4M3RDQXhsXzd0TWt3TkltTVZXSkZjS3F3S3RuZFg4?oc=5",
-      "date": "Tue, 15 Dec 2026 23:54:33 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "title": "Nam Định bất bại 10 trận liên tiếp, sắp sửa vô địch lượt đi V-League 2026 - 2027",
+      "link": "https://tuoitre.vn/nam-dinh-bat-bai-10-tran-lien-tiep-sap-sua-vo-dich-luot-di-v-league-2026-2027-100261216184608666.htm",
+      "date": "12/16/2026 9:49:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/tuan-hai-1797421483465626110766-0-0-945-1804-crop-1797421500922780083256.jpeg",
+      "content": "Chiến thắng 1-0 trước Bắc Ninh ở vòng 12 V-League 2026 - 2027 giúp Thép Xanh Nam Định nối dài chuỗi bất bại 10 trận liên tiếp và củng cố vững chắc ngôi đầu bảng xếp hạng."
     },
     {
       "id": 15,
-      "title": "Tin đồn chuyển nhượng sáng 16/12: Arsenal nhận giá kỷ lục cho Nusa; Barcelona chèo kéo Haaland - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMmlQOS1TUDlUQlBWdmRtUUZfLXc3Y3NqQWR4TEVGeUFCcUFoMVh3ejFuNjI2SGFKX3Zua0tZbW54cXQxTFRxcEtHOTNMZXlGTUtCZk0tSUk1RGt1NDc5eGhmbzE3NS1uQ2txS2drODVxYmZFQUp3dmktYzBtS1J6aXNocV81Y1JkSHVMZkJSdUMzdmg3T2YxRHQ5UEZiNjB5d0VIcFBRYkJqWGhEMVJVUFRMb1g2U2lvSl9lMlFvbjlqRXdXZDREM1h3?oc=5",
-      "date": "Tue, 15 Dec 2026 23:54:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Tin nóng bóng đá 16.12: Rooney điểm mặt 4 ngôi sao Man United cần đẩy đi",
+      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-1612-rooney-diem-mat-4-ngoi-sao-man-united-can-day-di-1818093.ldo",
+      "date": "Wednesday, 16 December 2026 18:30:00 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": ""
     },
     {
       "id": 16,
-      "title": "Barca chưa từ bỏ Haaland, Laporta bí mật gặp người đại diện - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFBNMWZRaHpJcnhneEE1RnhzMS1RbWNiTml2eEtJbmhrX0FkTV9PWTNqaG10OUVUdlFRSlRCX3AzTWttZV80QW5pWXZmdW5tLXB4alROUVctZExLR2JTSXc1U3pFdk9OeHhycVZzT2lvN3hIR0FpdDN5eU9sSEYydkw4YW45S3RUYVRWT0lCYWRZYWt1RmJ6Tmg5Rm5Ucjc0M2tEenBYZDBwTVFoamdBSDNUeEM?oc=5",
-      "date": "Tue, 15 Dec 2026 14:24:56 GMT",
+      "title": "Yamal vượt qua Mbappe và Haaland, chính thức trở thành cầu thủ đắt giá nhất lịch sử bóng đá - thethaovanhoa.vn",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1hFWVVZTW43T3h5bFhza0QtVXFBbzVrR3o3TEg3NnlVdUM1RkNqUmR5cl9va0hJa0kzT2pQdDI0YUxQSXQ3SW55ZkpScXpqYk5WOUMtTE5JMEJKazhtckxNVl9oY0hxVk1pWVRNY2t1dS1OZU5RN1BMeWN5cGRjc3BPaXI3T0gyQUxZMlBJUEVoS3JDeWJiTlJTVklRTUpXZnhMUnNJOG1VSlIwVzRFYmZjcjBqLXI4UmZrRFpseTBGdm1ZWmNvd1ZlZU1Rak9ZdDBB?oc=5",
+      "date": "Wed, 16 Dec 2026 08:54:00 GMT",
       "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 17,
-      "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
-      "link": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
-      "date": "Wed, 16 Dec 2026 03:41:45 EST",
+      "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
+      "link": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+      "date": "Wed, 16 Dec 2026 12:19:09 EST",
       "source": "ESPN Soccer",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
       "id": 18,
-      "title": "Biến lớn tại MU: Ngôi sao 52 triệu euro muốn tháo chạy khỏ Old Trafford - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQam9udkJaYy1NbmdGTnJvWmdDSWpyaUp1QXBoRjRaZERrM0Z1d3UyRVdjeTF2SG84cDJIUG1RZzRycVk2RUViVjJHTTJfNmdyYTVMRGJkQ3NtVmx5eDdpeTlZQVBQQTUwaWhoNEg3cUJrSFpXcnpzc1NIVzhDQmF1SkVHR2NNZGZNQTlpczdCdGEyOWkwOVBZWDlRd1pxc3ctMGFYcE5UUXdlOWtNVmJ6Ymhn?oc=5",
-      "date": "Wed, 16 Dec 2026 02:08:00 GMT",
+      "title": "Barça's Balde on Premier League move links: 'Whatever happens, happens'",
+      "link": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
+      "date": "Wed, 16 Dec 2026 12:19:09 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 19,
+      "title": "World Cup 2030 sẽ có 48 đội",
+      "link": "https://vnexpress.net/world-cup-2030-se-co-48-doi-5156978.html",
+      "date": "Wed, 16 Dec 2026 23:15:11 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/16/don-jpg-1797436793-4449-1797437255.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vts1LeckZTudKVr7R7b-RQ",
+      "content": "FIFA chưa mở rộng quy mô World Cup 2030 lên 64 đội, vẫn giữ thể thức như kỳ 2026, trong đó phân bổ 46 suất vào thẳng VCK."
+    },
+    {
+      "id": 20,
+      "title": "Arsenal won title despite most injuries in Europe",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 15:00:09 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "content": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues."
+    },
+    {
+      "id": 21,
+      "title": "Arsenal đối mặt rào cản 100 triệu euro vụ Antonio Nusa - yeuthethao.net.vn",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS0hKVE5xUzBsc3B4a1BXRWNYdFpJNWVVNDdyaW1kQjdIX19pdkIzRnYwR3Y5eWxyd3lrM2xXb0ZkeV9nZTk2R0t4a3dPR3FIbkl0MEdNLVk2U2NFd3NDaFk0bjBNcE1TSE9qVmtyM0QydEN2ZmtWMk1DRkQ5UUdqbnNaOENhVm5raXc1Uy03dDZFU1NQU2FORw?oc=5",
+      "date": "Wed, 16 Dec 2026 14:45:00 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 19,
-      "title": "Has Women's Champions League become predictable? Can it be fixed?",
-      "link": "https://www.espn.com/soccer/story/_/id/50788418/women-champions-league-barcelona-chelsea-arsenal-bayern",
-      "date": "Wed, 16 Dec 2026 03:17:21 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 20,
-      "title": "Women's Champions League permutations: Who has qualified ahead of final round?",
-      "link": "https://www.espn.com/soccer/story/_/id/50540247/womens-champions-league-permutations-qualified",
-      "date": "Wed, 16 Dec 2026 03:17:21 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 21,
-      "title": "Man City reach Carabao Cup semifinals -- and it might mean more than any Premier League result",
-      "link": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
-      "date": "Wed, 16 Dec 2026 03:11:18 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
       "id": 22,
-      "title": "U.23 Việt Nam sẽ chơi tấn công hào sảng và đẹp mắt ở giải châu Á",
-      "link": "https://thanhnien.vn/u23-viet-nam-se-choi-tan-cong-hao-sang-va-dep-mat-o-giai-chau-a-185261215211434722.htm",
-      "date": "Wed, 16 Dec 26 10:44:00 +0700",
+      "title": "V-League: Tuấn Hải tỏa sáng, CLB Nam Định thắng kịch tính Bắc Ninh",
+      "link": "https://thanhnien.vn/v-league-tuan-hai-toa-sang-clb-nam-dinh-thang-kich-tinh-bac-ninh-185261216192643113.htm",
+      "date": "Wed, 16 Dec 26 20:08:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/tnw-u23-vietnam-17944583041751364967758-116-71-1335-2400-crop-1797345412451109889593.jpg",
-      "content": "U.23 Việt Nam đang dần được định hình diện mạo trong 2 năm tới, với triết lý triển khai bóng tuần tự từ sân nhà và tấn công tốc độ, bài bản."
-    },
-    {
-      "id": 23,
-      "title": "Những sự trở lại đem đến hy vọng cho đội tuyển Việt Nam",
-      "link": "https://thanhnien.vn/nhung-su-tro-lai-dem-den-hy-vong-cho-doi-tuyen-viet-nam-185261215200321751.htm",
-      "date": "Wed, 16 Dec 26 10:44:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/1-1797338801782515355165-9-0-649-1024-crop-17973395764241745198321.jpg",
-      "content": "V-League 2026 - 2027 đang chứng kiến sự trở lại của những nhân tố quan trọng, hứa hẹn giúp HLV Kim Sang-sik nâng chất đội tuyển VN trong năm 2027."
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/16/17974209408254565676173657170456g6314023621468146139133bb2f7cb3cebc07d2dd13bf6ffcb30-1797424455568636771115-0-0-1600-2560-crop-17974256821912131713551.jpg",
+      "content": "Tiền đạo Phạm Tuấn Hải đã tỏa sáng với bàn thắng duy nhất để giúp CLB Nam Định đánh bại CLB Bắc Ninh, ở trận đấu thuộc vòng 12 V-League diễn ra vào tối 16.12 trên sân Thiên Trường."
     }
   ]
 }
