@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18 02:29:37 +0700",
+  "updated_at": "2026-12-18 05:58:41 +0700",
   "total": 23,
   "items": [
     {
       "id": 1,
-      "title": "XÁC NHẬN: Yamal nhận đề nghị chuyển nhượng 250 triệu Euro - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1EzeVF2VWsxZ2I4alRteWRDckdGaFhOSVVCekNsd2lXUll2SDNjRVJEOWlVWUdwYlZaOS1wbmtFaEhjbFhqOUlyNjNQNFVrUS1scWFpTl9feDRVZllYTFZiR2NBbHlFZU5YWDBNV290TEhGX0xSQ2pMM0hhX1dNeGFPX0FTRV9FNU5CVHZ5VHU1YXRpMW12bmhOWVpFQlk?oc=5",
-      "date": "Thu, 17 Dec 2026 17:12:46 GMT",
+      "title": "Chuyển nhượng 17/12: Real sáng cửa đón thần đồng, Arsenal săn sao 80 triệu euro - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkdFM2xZVDhJUDRjaXpsdEhlYk1EWTM4YXpzYzh5blU2UnFFcHhRV0ZXMTBSRld1cDFCMGE5c0haUzlwNHpoMzhWSTh2ZXYzY29lTkZSMjVnTFE3dG51VlNiMlFnYV9OMVZlcksxd25BQU5zcEdxdGU0UWdTOU9ZNWJVa3NTZFA1Qmtzbi1ROFFHMzFPSENoS3kwRFNxZWxfRlpmUGZxUEhZbFlhN0V4RWUxQVhZNGF0SlEzTGRtSUg?oc=5",
+      "date": "Thu, 17 Dec 2026 19:57:38 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
@@ -22,15 +22,24 @@
     },
     {
       "id": 3,
+      "title": "XÁC NHẬN: Yamal nhận đề nghị chuyển nhượng 250 triệu Euro - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1EzeVF2VWsxZ2I4alRteWRDckdGaFhOSVVCekNsd2lXUll2SDNjRVJEOWlVWUdwYlZaOS1wbmtFaEhjbFhqOUlyNjNQNFVrUS1scWFpTl9feDRVZllYTFZiR2NBbHlFZU5YWDBNV290TEhGX0xSQ2pMM0hhX1dNeGFPX0FTRV9FNU5CVHZ5VHU1YXRpMW12bmhOWVpFQlk?oc=5",
+      "date": "Thu, 17 Dec 2026 17:12:46 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 4,
       "title": "VAR bắt việt vị gây tranh cãi ở trận thắng của Ninh Bình",
       "link": "https://vnexpress.net/var-bat-viet-vi-gay-tranh-cai-o-tran-thang-cua-ninh-binh-5157387.html",
       "date": "Thu, 17 Dec 2026 21:24:22 +0700",
       "source": "VnExpress",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/17/screenshot-at-1797516579-1425-1797516777.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=dEGbI5MOj6oJp049HbOn-g",
+      "content": "Hà Tĩnh- VAR bắt việt vị Charles Atshimene không rõ ràng trong trận Ninh Bình thắng Hà Tĩnh 1-0 ở vòng 12 V-League 2026-2027 tối 17/12."
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "Bảng xếp hạng V-League mới nhất: CLB CAHN và Hà Nội cùng ở vị trí khó tin, Nam Định 'lo ngay ngáy'",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-cahn-va-ha-noi-cung-o-vi-tri-kho-tin-nam-dinh-lo-ngay-ngay-185261217210733572.htm",
       "date": "Thu, 17 Dec 26 21:25:00 +0700",
@@ -39,7 +48,7 @@
       "content": "Sau lượt trận ngày 17.12, khoảng cách giữa các đội đầu bảng trở về như trước khi cả CLB Công an Hà Nội (CAHN), Hà Nội và Ninh Bình đều giành chiến thắng."
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Vì sao FIFA tăng gấp 3 tiền hỗ trợ cho các thành viên, bao gồm Việt Nam?",
       "link": "https://tuoitre.vn/vi-sao-fifa-tang-gap-3-tien-ho-tro-cho-cac-thanh-vien-bao-gom-viet-nam-100261217165058801.htm",
       "date": "12/17/2026 8:15:00 PM",
@@ -48,7 +57,7 @@
       "content": "Liên đoàn Bóng đá Việt Nam (VFF) sẽ được hưởng khoản hỗ trợ lên đến 25 triệu USD (khoảng 650 tỉ đồng) từ FIFA trong giai đoạn 2027-2030, cao gấp hơn 3 lần chu kỳ trước."
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Lý do tiền vệ Hoàng Đức vắng mặt tại lễ ăn hỏi của bạn thân Văn Toàn",
       "link": "https://laodong.vn/bong-da/ly-do-tien-ve-hoang-duc-vang-mat-tai-le-an-hoi-cua-ban-than-van-toan-1818678.ldo",
       "date": "Thursday, 17 December 2026 16:11:24 +07:00",
@@ -57,34 +66,7 @@
       "content": ""
     },
     {
-      "id": 7,
-      "title": "Zirkzee, Foden & dàn sao cần tìm bến đỗ mới trong kỳ chuyển nhượng tháng 1 - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0d0LW1KT1lkTEhzeTdMNnl5dk56cVhkX0VjNHdtR1F0VXFNMkd2Ml96X1pTX0N1aDl6bEt6ZjN2ZFBGNy1HcEh5aWJJakZCSE5ub3VGSEJGcnNoMXhhRlJZZGI0U3ZPbUtrSGNpMUw2bzRmN1BaUWU0MXA3cElTQmp0TEtqeVVTb1pLMzNOY19XdXphSDRaeU5IZXB5bXU4Q3ZWdkNKQ0xGbk92Z185NlhuX1hDOVFHWThr?oc=5",
-      "date": "Thu, 17 Dec 2026 17:05:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 8,
-      "title": "Pochettino mâu thuẫn với ban lãnh đạo MU về công tác tuyển mộ nhân sự - SOHA",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdEU1OEhWZVU3dEEwTWN2MzlRdE1vdGM4TThyZkxrakh5akVHZUJyMzc0dWtJTHEtRW5JellGUm1YVVlYblE0VG9xTXdoZkRkMkdfTjllWmg3NlZqR3FNTEE3U1ZfczMtSnlYa2xxZE5sTlBRZnZSWm5hTTFsS0RxOWNRUHViSlpkZHVwczA3aUZSWm5LYWV0d3hpRHRaVWxTQzFnOXlaVXo4LWI0?oc=5",
-      "date": "Thu, 17 Dec 2026 15:03:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 9,
-      "title": "Đình Bắc ghi bàn sau 1 tháng chấn thương ở tuyển Việt Nam",
-      "link": "https://tuoitre.vn/dinh-bac-ghi-ban-sau-1-thang-chan-thuong-o-tuyen-viet-nam-100261217213847376.htm",
-      "date": "12/17/2026 10:00:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/dinh-bac-3-1797517575825307693519-43-0-1115-2048-crop-1797518694264513341321.jpg",
-      "content": "Tối 17-12, tiền đạo Nguyễn Đình Bắc ghi bàn ấn định chiến thắng 3-1 cho CLB Công An Hà Nội trước Hải Phòng tại vòng 12 LPBank V-League 2026 - 2027."
-    },
-    {
-      "id": 10,
       "title": "FIFA chốt 48 đội tham dự World Cup 2030, cơ hội nào cho đội tuyển Việt Nam?",
       "link": "https://thanhnien.vn/fifa-chot-48-doi-tham-du-world-cup-2030-co-hoi-nao-cho-doi-tuyen-viet-nam-185261217073037226.htm",
       "date": "Thu, 17 Dec 26 07:37:00 +0700",
@@ -93,7 +75,16 @@
       "content": "Hội đồng FIFA đã chính thức thông qua số lượng đội tham dự World Cup 2030 vẫn 48 đội, với khu vực châu Á có 8 suất chính thức và 1 suất play-off. Đội tuyển Việt Nam vào vòng loại thứ ba mới có hy vọng."
     },
     {
-      "id": 11,
+      "id": 9,
+      "title": "Zirkzee, Foden & dàn sao cần tìm bến đỗ mới trong kỳ chuyển nhượng tháng 1 - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0d0LW1KT1lkTEhzeTdMNnl5dk56cVhkX0VjNHdtR1F0VXFNMkd2Ml96X1pTX0N1aDl6bEt6ZjN2ZFBGNy1HcEh5aWJJakZCSE5ub3VGSEJGcnNoMXhhRlJZZGI0U3ZPbUtrSGNpMUw2bzRmN1BaUWU0MXA3cElTQmp0TEtqeVVTb1pLMzNOY19XdXphSDRaeU5IZXB5bXU4Q3ZWdkNKQ0xGbk92Z185NlhuX1hDOVFHWThr?oc=5",
+      "date": "Thu, 17 Dec 2026 17:05:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 10,
       "title": "Vinicius mua nhà ở London, Arsenal tiến gần 'bom tấn' 130 triệu euro - Tạp chí Bóng đá",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWFjNzc4c0I1cHpqMklRYl83TUxpNWVkaS1CRGlwdEdtOTVPNHhkZjlDNEoydnNnMFN2bVhEWXBWbXNLRmtYUXlvV3gtZFdFZHJpR1FlT2xKalMwaUVpVGpab2MzUnhvbThGbVhVdGQ3ZFZvMTFGTjhuZnktdkNBREFIakFORUczZGhNTkwzb2tJTjhUUkE0U2xsc202STRYbU55dVFyYzEyblBXOUEwSi1GVVd4bjVYQTJzQndNenJlUFhuMDhJ?oc=5",
       "date": "Thu, 17 Dec 2026 03:47:03 GMT",
@@ -102,16 +93,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 12,
-      "title": "Chuyển nhượng 17/12: Real sáng cửa đón thần đồng, Arsenal săn sao 80 triệu euro - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkdFM2xZVDhJUDRjaXpsdEhlYk1EWTM4YXpzYzh5blU2UnFFcHhRV0ZXMTBSRld1cDFCMGE5c0haUzlwNHpoMzhWSTh2ZXYzY29lTkZSMjVnTFE3dG51VlNiMlFnYV9OMVZlcksxd25BQU5zcEdxdGU0UWdTOU9ZNWJVa3NTZFA1Qmtzbi1ROFFHMzFPSENoS3kwRFNxZWxfRlpmUGZxUEhZbFlhN0V4RWUxQVhZNGF0SlEzTGRtSUg?oc=5",
-      "date": "Thu, 17 Dec 2026 01:56:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 13,
+      "id": 11,
       "title": "HLV Vũ Hồng Việt tiết lộ Văn Toàn sắp lấy vợ, chúc học trò sớm có con",
       "link": "https://tuoitre.vn/hlv-vu-hong-viet-tiet-lo-van-toan-sap-lay-vo-chuc-hoc-tro-som-co-con-100261216224922033.htm",
       "date": "12/16/2026 11:19:00 PM",
@@ -120,43 +102,7 @@
       "content": "HLV trưởng Thép Xanh Nam Định hé lộ tiền đạo Nguyễn Văn Toàn sắp cưới vợ và chúc hạnh phúc đến cầu thủ này."
     },
     {
-      "id": 14,
-      "title": "Gattuso đã làm gì để cùng Lazio đảo lộn trật tự Serie A?",
-      "link": "https://vnexpress.net/gattuso-da-lam-gi-de-cung-lazio-dao-lon-trat-tu-serie-a-5157393.html",
-      "date": "Fri, 18 Dec 2026 00:00:00 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/17/afp-d9n26we-v1-highres-fblitas-6162-4568-1797520523.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=t29vuOgkKWR-MBTk7OW8FA",
-      "content": "8 tháng sau thất bại cùng Italy ở vòng loại World Cup 2026, HLV Gennaro Gattuso đưa Lazio từ kẻ bên lề lên đỉnh bảng, trở thành đội duy nhất bất bại ở 5 giải VĐQG hàng đầu châu Âu, và mơ vô địch Serie A sau 27 năm."
-    },
-    {
-      "id": 15,
-      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 16:29:22 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-      "content": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000."
-    },
-    {
-      "id": 16,
-      "title": "12 đội bóng Việt Nam và Nhật Bản tranh tài tại giải U13 quốc tế ở TPHCM",
-      "link": "https://laodong.vn/the-thao/12-doi-bong-viet-nam-va-nhat-ban-tranh-tai-tai-giai-u13-quoc-te-o-tphcm-1818848.ldo",
-      "date": "Thursday, 17 December 2026 20:22:56 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 17,
-      "title": "Việt Nam toàn thắng ngày ra quân Giải thể thao điện tử FC Pro All Star 2026",
-      "link": "https://tuoitre.vn/viet-nam-toan-thang-ngay-ra-quan-giai-the-thao-dien-tu-fc-pro-all-star-2026-100261217183017756.htm",
-      "date": "12/17/2026 7:08:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/vn-17975069456481175603481-104-77-843-1488-crop-1797506993667948975854.png",
-      "content": "Cả 3 đại diện Việt Nam cùng giành chiến thắng trong ngày khai màn giải FC Pro All Star 2026 tại TP.HCM, nổi bật là màn ngược dòng của Lê Hà Anh Tuấn."
-    },
-    {
-      "id": 18,
+      "id": 12,
       "title": "Man City bất ngờ khiến cả Ngoại hạng Anh bất bình - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOXhITDVoSHhxUVNCQzJVYlo0TkdoUVZxeXZlWXIyV1ZfSktaY2RqQzVoaDVqa0xaRzJpZElyRm85TUlzUFZrWk81NjRBUDVaazQxZUw5dHhOaUg2cHc0ZHQ5dDRtVlYxblZ2T0k1TlU5czJWaERtTXl3Vk0wVVdLUVhtZktldTd6V2NuNG0xcXA5TTZrNHQ2dmN0eklua1ZCZEVWdUFOenV4OHdudEdNTkRYUWxsR0t2OGRVbjd3?oc=5",
       "date": "Thu, 17 Dec 2026 10:23:00 GMT",
@@ -165,49 +111,103 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 19,
-      "title": "Bất ngờ cuộc đua Vua phá lưới nội V-League",
-      "link": "https://thanhnien.vn/bat-ngo-cuoc-dua-vua-pha-luoi-noi-v-league-185261215203947619.htm",
-      "date": "Wed, 16 Dec 26 03:06:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/15/vtung-1797341699566240365620-0-0-1280-2048-crop-1797341859008349005752.jpg",
-      "content": "Ở V-League 2026-2027, cuộc đua Vua phá lưới nội trở nên bất ngờ và cực kỳ thú vị khi 2 gương mặt dẫn đầu là Nguyễn Văn Tùng (CLB Hà Nội) và Nguyễn Lê Phát (CLB Ninh Bình)."
-    },
-    {
-      "id": 20,
-      "title": "Đình Bắc sánh ngang tiền đạo Tây Ban Nha, kém Messi ở thống kê cấp độ đội tuyển",
-      "link": "https://tuoitre.vn/dinh-bac-sanh-ngang-tien-dao-tay-ban-nha-kem-messi-o-thong-ke-cap-do-doi-tuyen-100261217211615663.htm",
-      "date": "12/17/2026 9:29:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/dinh-bac-anh-khoa-1-1790944534436613704457-1795917943996262667340-0-0-759-1450-crop-17975168558351059610716.jpeg",
-      "content": "Tiền đạo Nguyễn Đình Bắc của tuyển Việt Nam bất ngờ lọt vào danh sách 10 cầu thủ ghi nhiều bàn thắng nhất cho tuyển quốc gia trong năm 2026."
-    },
-    {
-      "id": 21,
-      "title": "MU đàm phán chiêu mộ đồng đội Ronaldo với giá 45 triệu bảng - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTJTeUZzU2xoX295cEVXUE04cndXTXh0YVl5VDExbGs0X3dRdnZ0MGFmTHR3aXFCNXUwZTdrcHk4Uy00Z21kSzN6cHhrS0pYZTdzakJXVUJsTkdsYktZX3NicktxbmZ1dXcydUlMZEdzbWczRmF5a2pDQjlDallUOThrUjRxaHc3LWowX2xkdzJMUFlZN2ZtMzlEajRTeHBjVi1yMm9lQkg0QTBvMGc?oc=5",
-      "date": "Thu, 17 Dec 2026 14:07:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 22,
-      "title": "Ngôi sao vô địch Saudi Pro League cùng Ronaldo sẵn sàng tới Old Trafford - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejBLb0N4NEUwZ0ZQcjl3YlpzVnJsX21WaTU1NFZGRFp6YWdBZXd2QkJ6TVd3R29ZaGlRSk5GbzQ3ZzEyQjIyZFpoTnR0N0plb2dGSnRDQXF0eFRnb3p0V0VHajBFdkNySFRQLUpnTTdnZDJna1l6RlFEZGFwSGpnUGprTWtTc0J3YUhpbUJOLURmdXJ3RFdWYm5wa2lnTHhDNWo1OWtiMkZaOEpnSnVYTXFXX1otRl9FR0E?oc=5",
-      "date": "Thu, 17 Dec 2026 13:57:15 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 23,
-      "title": "Barca nhận tin không thể vui hơn về việc chiêu mộ Haaland - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS1VGMUNER01PbWhmNEVHa0JKc2lHUnhDdmJCWEhCdjB0aGlwejBpWlhFQkIwcVVWZEFrZ1ZFZTZmOGZkdEJJZHZQclJmUG9iWTIyajRxVnhpRDJEMnNfeFIyZXlKZVFCZ1dhbktpOUQ0WWJWbmJabFh0dUdVRnVpLWJUeW1nWkFtUkI2SWg5MVMtMjhsREFPT2p4N2FRNU1VaVE?oc=5",
-      "date": "Thu, 17 Dec 2026 13:13:00 GMT",
+      "id": 13,
+      "title": "Chuyển nhượng mùa Đông 2027: Cuộc đào tẩu của các ngôi sao - BÁO SÀI GÒN GIẢI PHÓNG",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0h3WWhKVUNja21aeEhsWU53bGRTMUdBOGo1SFBhMXlOOVdBRThGMHMtNEU4aTlrMWxaTXJjZFdia21keTNObXJJZGMzb1Z5S3g5VHd2UzZKSHhHVVlvdVd0ZXN0SHJsY2pmcW5EVWx2bGoyMnRiSmNtYl9ZSzJldXdld01ha1N3OVpRUERpb2N0ZUR0TmxmaElxM0g1NmRwTkNV?oc=5",
+      "date": "Thu, 17 Dec 2026 10:06:05 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 14,
+      "title": "Former Oregon, Cal LB Kamar Mothudi plans to enter transfer portal - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbi1vamtOYkFlbFVDMy1OS3NhN25wRGVYRl9HMUFNR2YteFF4Zi00Y0lfQlBqZ0FGN1Y4VHhsRHpTbjEtU1dyTXhGT25PckFnWkFPT19vUy1UUGFJOUxaeWFYOTF3LUxNeDlMSTBPWTdodkpyTUY1UzVMZ3Y1a0dBVjNBUmZKR1MtbnEzQ0MtMkZhZVZKNmNN?oc=5",
+      "date": "Thu, 17 Dec 2026 21:16:28 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 15,
+      "title": "Gattuso đã làm gì để cùng Lazio đảo lộn trật tự Serie A?",
+      "link": "https://vnexpress.net/gattuso-da-lam-gi-de-cung-lazio-dao-lon-trat-tu-serie-a-5157393.html",
+      "date": "Fri, 18 Dec 2026 00:00:00 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/17/afp-d9n26we-v1-highres-fblitas-6162-4568-1797520523.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=t29vuOgkKWR-MBTk7OW8FA",
+      "content": "8 tháng sau thất bại cùng Italy ở vòng loại World Cup 2026, HLV Gennaro Gattuso đưa Lazio từ kẻ bên lề lên đỉnh bảng, trở thành đội duy nhất bất bại ở 5 giải VĐQG hàng đầu châu Âu, và mơ vô địch Serie A sau 27 năm."
+    },
+    {
+      "id": 16,
+      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 17 Dec 2026 16:29:22 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
+      "content": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000."
+    },
+    {
+      "id": 17,
+      "title": "Đình Bắc ghi bàn sau 1 tháng chấn thương ở tuyển Việt Nam",
+      "link": "https://tuoitre.vn/dinh-bac-ghi-ban-sau-1-thang-chan-thuong-o-tuyen-viet-nam-100261217213847376.htm",
+      "date": "12/17/2026 10:00:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/dinh-bac-3-1797517575825307693519-43-0-1115-2048-crop-1797518694264513341321.jpg",
+      "content": "Tối 17-12, tiền đạo Nguyễn Đình Bắc ghi bàn ấn định chiến thắng 3-1 cho CLB Công An Hà Nội trước Hải Phòng tại vòng 12 LPBank V-League 2026 - 2027."
+    },
+    {
+      "id": 18,
+      "title": "12 đội bóng Việt Nam và Nhật Bản tranh tài tại giải U13 quốc tế ở TPHCM",
+      "link": "https://laodong.vn/the-thao/12-doi-bong-viet-nam-va-nhat-ban-tranh-tai-tai-giai-u13-quoc-te-o-tphcm-1818848.ldo",
+      "date": "Thursday, 17 December 2026 20:22:56 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 19,
+      "title": "Việt Nam toàn thắng ngày ra quân Giải thể thao điện tử FC Pro All Star 2026",
+      "link": "https://tuoitre.vn/viet-nam-toan-thang-ngay-ra-quan-giai-the-thao-dien-tu-fc-pro-all-star-2026-100261217183017756.htm",
+      "date": "12/17/2026 7:08:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/vn-17975069456481175603481-104-77-843-1488-crop-1797506993667948975854.png",
+      "content": "Cả 3 đại diện Việt Nam cùng giành chiến thắng trong ngày khai màn giải FC Pro All Star 2026 tại TP.HCM, nổi bật là màn ngược dòng của Lê Hà Anh Tuấn."
+    },
+    {
+      "id": 20,
+      "title": "MU nhắm mua tiền đạo vừa phá kỷ lục của Ronaldo - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHZaTGRLWU1OLUw1VHNfUXJJYU9DWXdXcGdMblYwcEVWYjFMUzhvOGliMmx2RXFPMWxWdmUzQS1VQ3g3cjlsTFZBQ0FleVBnQlRZdkgyZVhsd2JHNFpOeTg1UUptZ3FRX0R0cWk4REpQMVRQa1FrdWY2RGhPcWRyaWxrc1pBREgyamhMZW5lOVl0Q3dzeHNOTWFPZ1AtMVJURWp6anFOZTVPUQ?oc=5",
+      "date": "Thu, 17 Dec 2026 02:54:31 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 21,
+      "title": "Ronaldo lập cú đúp, tiến gần cột mốc kỷ lục 1.000 bàn thắng",
+      "link": "https://thanhnien.vn/ronaldo-lap-cu-dup-tien-gan-cot-moc-ky-luc-1000-ban-thang-185261217064126289.htm",
+      "date": "Thu, 17 Dec 26 06:45:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/16/ronaldo-17974642317641285001397-70-248-874-1784-crop-1797464435095844053101.jpg",
+      "content": "Ngày 17.12, Ronaldo lập cú đúp giúp Al Nassr đánh bại đối thủ Al Feiha với tỷ số 4-2 trên sân khách, qua đó chỉ còn 9 bàn nữa để đạt mốc kỷ lục 1.000 bàn thắng."
+    },
+    {
+      "id": 22,
+      "title": "Đặc quyền gây tranh cãi của châu Âu ở Cup Liên lục địa",
+      "link": "https://vnexpress.net/dac-quyen-gay-tranh-cai-cua-chau-au-o-cup-lien-luc-dia-5156861.html",
+      "date": "Wed, 16 Dec 2026 15:34:38 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/16/psg1-png-1797409881-2232-1797410039.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=mmahpMcvXa5HYg_zbEighw",
+      "content": "Theo thể thức thi đấu được FIFA thông qua năm 2023, đương kim vô địch châu Âu PSG vào thẳng trận chung kết FIFA Intercontinental Cup và chỉ cần thắng để bảo vệ ngôi vô địch thế giới cấp CLB."
+    },
+    {
+      "id": 23,
+      "title": "Công bố đoạn hội thoại VAR gây tranh cãi ở trận Arsenal - Man City",
+      "link": "https://vnexpress.net/cong-bo-doan-hoi-thoai-var-gay-tranh-cai-o-tran-arsenal-man-city-5156817.html",
+      "date": "Wed, 16 Dec 2026 14:28:20 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/16/gyokeres-jpg-1797405815-2490-1797406064.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=N_vz6cewnIBpSxqrQsc7Sw",
+      "content": "Anh- Trọng tài VAR Darren England năm lần khẳng định tay Viktor Gyokeres ở vị trí tự nhiên, trước khi quyết định không cho Man City hưởng phạt đền trong trận hòa Arsenal 2-2 tại Ngoại hạng Anh."
     }
   ]
 }
