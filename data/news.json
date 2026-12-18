@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:57:37 +0700",
+  "updated_at": "2026-12-18 14:44:36 +0700",
   "total": 23,
   "items": [
     {
@@ -13,6 +13,24 @@
     },
     {
       "id": 2,
+      "title": "Ronaldo được minh oan vụ bị cáo buộc ‘lăng mạ’, con trai sắp gia nhập Al Nassr",
+      "link": "https://thanhnien.vn/ronaldo-duoc-minh-oan-vu-bi-cao-buoc-lang-ma-con-trai-sap-gia-nhap-al-nassr-185261218095647112.htm",
+      "date": "Fri, 18 Dec 26 10:25:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/18/ronaldo-17952193360321165388076-94-196-898-1732-crop-1797562558970447625559.jpg",
+      "content": "Ronaldo bị cáo buộc 'lăng mạ' và chế giễu ngoại hình của một nhân viên an ninh trẻ tuổi, nhưng sự thật không phải như vậy. Một đoạn video toàn cảnh sự việc đã làm rõ vấn đề và minh oan cho danh thủ 41 tuổi."
+    },
+    {
+      "id": 3,
+      "title": "AFC thay đổi thể thức vòng loại World Cup 2030, ảnh hưởng đội tuyển Việt Nam?",
+      "link": "https://thanhnien.vn/afc-thay-doi-the-thuc-vong-loai-world-cup-2030-anh-huong-doi-tuyen-viet-nam-185261218083745019.htm",
+      "date": "Fri, 18 Dec 26 08:50:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/18/dinh-bac-vn-179119888513338267712-76-189-828-1626-crop-1797557752390851366836.jpg",
+      "content": "Theo CNN Indonesia, đề xuất của AFC về việc thay đổi thể thức vòng loại World Cup 2030 đã được FIFA phê duyệt, dự kiến có 3 giai đoạn tranh vé vào VCK và xác định suất play-off. Các đội tuyển Việt Nam và Indonesia sẽ chịu ảnh hưởng lớn."
+    },
+    {
+      "id": 4,
       "title": "XÁC NHẬN: Yamal nhận đề nghị chuyển nhượng 250 triệu Euro - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1EzeVF2VWsxZ2I4alRteWRDckdGaFhOSVVCekNsd2lXUll2SDNjRVJEOWlVWUdwYlZaOS1wbmtFaEhjbFhqOUlyNjNQNFVrUS1scWFpTl9feDRVZllYTFZiR2NBbHlFZU5YWDBNV290TEhGX0xSQ2pMM0hhX1dNeGFPX0FTRV9FNU5CVHZ5VHU1YXRpMW12bmhOWVpFQlk?oc=5",
       "date": "Thu, 17 Dec 2026 23:12:46 GMT",
@@ -21,16 +39,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 3,
-      "title": "Đỗ Hoàng Hên tiết lộ lý do duy trì chế độ ăn chay suốt 7 năm",
-      "link": "https://laodong.vn/bong-da/do-hoang-hen-tiet-lo-ly-do-duy-tri-che-do-an-chay-suot-7-nam-1818376.ldo",
-      "date": "Thursday, 17 December 2026 09:30:48 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 4,
+      "id": 5,
       "title": "Chuyển nhượng 17/12: Real sáng cửa đón thần đồng, Arsenal săn sao 80 triệu euro - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkdFM2xZVDhJUDRjaXpsdEhlYk1EWTM4YXpzYzh5blU2UnFFcHhRV0ZXMTBSRld1cDFCMGE5c0haUzlwNHpoMzhWSTh2ZXYzY29lTkZSMjVnTFE3dG51VlNiMlFnYV9OMVZlcksxd25BQU5zcEdxdGU0UWdTOU9ZNWJVa3NTZFA1Qmtzbi1ROFFHMzFPSENoS3kwRFNxZWxfRlpmUGZxUEhZbFlhN0V4RWUxQVhZNGF0SlEzTGRtSUg?oc=5",
       "date": "Thu, 17 Dec 2026 19:57:38 GMT",
@@ -39,7 +48,16 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 5,
+      "id": 6,
+      "title": "Đội tuyển Việt Nam tìm nhân tài tuyến giữa: 'Mỏ vàng' ngay cạnh thầy Kim",
+      "link": "https://thanhnien.vn/doi-tuyen-viet-nam-tim-nhan-tai-tuyen-giua-mo-vang-ngay-canh-thay-kim-185261218101921915.htm",
+      "date": "Fri, 18 Dec 26 12:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/18/thailan-vietnam-4-1787407899218679765257-133-0-945-1551-crop-1797565477294746727327.jpg",
+      "content": "Vị trí tiền vệ trung tâm đang đặt HLV Kim Sang-sik trước một nghịch lý: đội tuyển Việt Nam thiếu hụt nhân sự, trong khi lứa U.23 lại sở hữu không ít gương mặt tiềm năng."
+    },
+    {
+      "id": 7,
       "title": "VAR bắt việt vị gây tranh cãi ở trận thắng của Ninh Bình",
       "link": "https://vnexpress.net/var-bat-viet-vi-gay-tranh-cai-o-tran-thang-cua-ninh-binh-5157387.html",
       "date": "Thu, 17 Dec 2026 21:24:22 +0700",
@@ -48,70 +66,7 @@
       "content": "Hà Tĩnh- VAR bắt việt vị Charles Atshimene không rõ ràng trong trận Ninh Bình thắng Hà Tĩnh 1-0 ở vòng 12 V-League 2026-2027 tối 17/12."
     },
     {
-      "id": 6,
-      "title": "Tin đồn chuyển nhượng sáng 18/12: MU quan tâm Simakan; Barca để mắt đến Haaland - bongda.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDEyU1BrY005Y3VRc2hBRXFXLUdZOGV6UGlwb1k3V3hzUUVVUnEzcUVjNzhaS3BmTmp6YnUzUEFDNndFeWNULTVKNFpuWTh6dDV1Rmk2RmRaTGh1TnpPQVFUVWNVcGZ2ZVRSQUp5WnpCLVZuQnQyNTJ6RDc1UmxNTDVpSzlVdmlQUTcyVHRSWHh3MG53NUJ3OHFYbUwwNXpfZ2xiUVlzOFRfOWVrd09JcQ?oc=5",
-      "date": "Thu, 17 Dec 2026 23:12:50 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 7,
-      "title": "Alvarez tìm bến đỗ mới tại Anh, dễ thành \"bom tấn\" chuyển nhượng mùa đông (Clip tin nóng) - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTlFURUVzNVRuRDlxbEk2WThTZkZCdnZOSW1LVkZSb3U5V19GeS1lU3VlZy0yVVNxaDJEeU9yMV9oeEJrYXBMd3BHTE05aWlmR0lDaWVucVVmUWRXR2RLZ1dPOGM5ZDRPUXpHaWNsSWJPX0ZJa1ZUS0p5QTdoWGpTb1dOemNadHFwM1RfNjhkUDVBVFV0WFl2dTN4d01teDhPUzBvWFh4aUVtWGkyT20zaVF4dzZiU0hJOF9PWjhWWjNxaUJpSmZFTTVSRkM?oc=5",
-      "date": "Thu, 17 Dec 2026 22:59:33 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 8,
-      "title": "Bảng xếp hạng V-League mới nhất: CLB CAHN và Hà Nội cùng ở vị trí khó tin, Nam Định 'lo ngay ngáy'",
-      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-cahn-va-ha-noi-cung-o-vi-tri-kho-tin-nam-dinh-lo-ngay-ngay-185261217210733572.htm",
-      "date": "Thu, 17 Dec 26 21:25:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/17/17975154118296064834878214080769g438931912772902163411fbc2ae21a96154e0ee0204e6e1740c-1797515926915105888897-36-0-1636-2560-crop-17975159841391961961836.jpg",
-      "content": "Sau lượt trận ngày 17.12, khoảng cách giữa các đội đầu bảng trở về như trước khi cả CLB Công an Hà Nội (CAHN), Hà Nội và Ninh Bình đều giành chiến thắng."
-    },
-    {
-      "id": 9,
-      "title": "Futsal Việt Nam đứng trước cơ hội dự Olympic 2032",
-      "link": "https://laodong.vn/the-thao/futsal-viet-nam-dung-truoc-co-hoi-du-olympic-2032-1818925.ldo",
-      "date": "Friday, 18 December 2026 07:57:59 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 10,
-      "title": "Ông Kim tìm 'Xuân Son mới' cho đội tuyển Việt Nam",
-      "link": "https://thanhnien.vn/ong-kim-tim-xuan-son-moi-cho-doi-tuyen-viet-nam-185261217184933597.htm",
-      "date": "Fri, 18 Dec 26 06:59:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/17/olaha-manh-duc-1797508165036862360660-47-0-583-1024-crop-1797509714363236231208.jpg",
-      "content": "Đội tuyển VN cần một mũi tiên phong đủ sức mạnh, cơ bắp và bản lĩnh để đảm đương nhiệm vụ ghi bàn và dẫn dắt hàng công, giống Xuân Son từng làm tại ASEAN Cup 2024."
-    },
-    {
-      "id": 11,
-      "title": "Futsal Việt Nam tiến gần cột mốc lịch sử dự Olympic",
-      "link": "https://tuoitre.vn/futsal-viet-nam-tien-gan-cot-moc-lich-su-du-olympic-100261217214051912.htm",
-      "date": "12/18/2026 6:36:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/edit-futsal-viet-nam-va-thai-lan-17975182144821032762598-33-0-641-1161-crop-1797551476441551763864.jpeg",
-      "content": "Futsal Việt Nam đứng trước cơ hội lịch sử khi Ủy ban Olympic quốc tế (IOC) đưa môn thể thao này vào danh sách ứng viên góp mặt tại Olympic Brisbane 2032."
-    },
-    {
-      "id": 12,
-      "title": "Man City bất ngờ khiến cả Ngoại hạng Anh bất bình - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOXhITDVoSHhxUVNCQzJVYlo0TkdoUVZxeXZlWXIyV1ZfSktaY2RqQzVoaDVqa0xaRzJpZElyRm85TUlzUFZrWk81NjRBUDVaazQxZUw5dHhOaUg2cHc0ZHQ5dDRtVlYxblZ2T0k1TlU5czJWaERtTXl3Vk0wVVdLUVhtZktldTd6V2NuNG0xcXA5TTZrNHQ2dmN0eklua1ZCZEVWdUFOenV4OHdudEdNTkRYUWxsR0t2OGRVbjd3?oc=5",
-      "date": "Thu, 17 Dec 2026 22:25:33 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 13,
       "title": "Lý do tiền vệ Hoàng Đức vắng mặt tại lễ ăn hỏi của bạn thân Văn Toàn",
       "link": "https://laodong.vn/bong-da/ly-do-tien-ve-hoang-duc-vang-mat-tai-le-an-hoi-cua-ban-than-van-toan-1818678.ldo",
       "date": "Thursday, 17 December 2026 16:11:24 +07:00",
@@ -120,25 +75,52 @@
       "content": ""
     },
     {
+      "id": 9,
+      "title": "Messi trở về Argentina dự tiệc cưới De Paul, tham gia đấu trận chia tay Tevez",
+      "link": "https://thanhnien.vn/messi-tro-ve-argentina-du-tiec-cuoi-de-paul-tham-gia-dau-tran-chia-tay-tevez-185261218103503698.htm",
+      "date": "Fri, 18 Dec 26 10:49:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/18/messi-17914201395782109634929-322-402-1126-1938-crop-179756487179125848243.jpg",
+      "content": "Trả lời phỏng vấn kênh ESPN ngày 18.12, cựu tiền đạo Carlos Tevez xác nhận, Messi sẽ trở về Argentina dự tiệc cưới của De Paul và tham gia trận đấu chia tay sự nghiệp của anh vào ngày 20.12. Đáng tiếc là Ronaldo không thể góp mặt."
+    },
+    {
+      "id": 10,
+      "title": "Ngôi sao trẻ Real Madrid công khai đòi rời CLB",
+      "link": "https://tuoitre.vn/ngoi-sao-tre-real-madrid-cong-khai-doi-roi-clb-100261218093238518.htm",
+      "date": "12/18/2026 10:42:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/18/download-1311zon-17975607703061593898147-17975654868061437979685-0-72-475-979-crop-17975655180891270795393.jpg",
+      "content": "Tiền đạo trẻ Enrick vừa công khai tuyên bố ra đi trong buổi phỏng vấn sau trận đấu giữa Real Madrid và Real Avila tại Cúp nhà vua Tây Ban Nha."
+    },
+    {
+      "id": 11,
+      "title": "Dự báo thời điểm Ronaldo chạm mốc 1.000 bàn thắng",
+      "link": "https://tuoitre.vn/du-bao-thoi-diem-ronaldo-cham-moc-1000-ban-thang-100261218092602782.htm",
+      "date": "12/18/2026 9:45:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/18/ronaldo-21112026-17952214854191231442276-0-0-1340-2560-crop-17975606730131445739468.jpeg",
+      "content": "Siêu sao Cristiano Ronaldo chỉ còn cách cột mốc 1.000 bàn thắng 9 lần lập công. Vậy khi nào anh sẽ chạm đến thành tích cá nhân vĩ đại này?"
+    },
+    {
+      "id": 12,
+      "title": "Dàn sao Man United bất mãn vì thương vụ của Liverpool - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0FENWpmLUVVNjBvTWsyUU9qYVFDd1g1Ym8xd2lKTkFfRXl0eFk1TTJFYXRCS2h6ZndCZTR5emJBdzJ6aW9hdzQ3akJ6ZlRtLV83eTF5ZWUzcUlVZXVIeXhvRVF0U0hVcU1uSVd4MzdFNzBGeW55ZGF5aFY5VFBheGcxd1h1eHVabXlOTVRMMEhndjhJLWF5Xy1xMko4N3dWbzBIMTNnMG7SAa4BQVVfeXFMUGtYLWtOY05RLUhYNi1tZVRTSnVGQmxuU1l6N2F3OW85eXFKTm1jdV9GeTBpOVNJT3ZOZUUtaVYxVktXTjlIMjdRdWV3b2txVlpVOV8tdDZIRUJ1Y01rMVRPZGxKa2lUaDJTYVJ4eUd1Qi0yVGhNOGpCWVNnRV9LdEhXUENUNTlwT1R0QUNUcTJybXpzcV9LM1FWUmo4QzVxakwzTmVCVE9kNW1rVTN3?oc=5",
+      "date": "Fri, 18 Dec 2026 02:27:56 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 13,
+      "title": "Bảng xếp hạng V-League mới nhất: CLB CAHN và Hà Nội cùng ở vị trí khó tin, Nam Định 'lo ngay ngáy'",
+      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-cahn-va-ha-noi-cung-o-vi-tri-kho-tin-nam-dinh-lo-ngay-ngay-185261217210733572.htm",
+      "date": "Thu, 17 Dec 26 21:25:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/17/17975154118296064834878214080769g438931912772902163411fbc2ae21a96154e0ee0204e6e1740c-1797515926915105888897-36-0-1636-2560-crop-17975159841391961961836.jpg",
+      "content": "Sau lượt trận ngày 17.12, khoảng cách giữa các đội đầu bảng trở về như trước khi cả CLB Công an Hà Nội (CAHN), Hà Nội và Ninh Bình đều giành chiến thắng."
+    },
+    {
       "id": 14,
-      "title": "Vì sao đồng đội của Ronaldo có thể giúp MU trụ hạng? - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONG0wc0hQdFdvQ2hKaE84X1FOQ2t3UVJWZTNmdS1fdFFJWXNQNEpNUlc0WjFiT1JMc0lRdlBnYVJxeUhZNlF0MEIyUXF6MGNOd19vZnY1RDEySmZaN2xlcTR2d1dWbFNCQUhCcG1RdVJzU1FfcFJQa3pzV2JyNlVSZExiUGo0MkZvYkszLUY3MGdEYi1rZ2h1bUtwLTdIZFZaWHU1SmVVOVpWOExzeV9z?oc=5",
-      "date": "Fri, 18 Dec 2026 00:34:18 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 15,
-      "title": "Sao Real Madrid: 'Mourinho là HLV hàng đầu, nhưng tôi muốn ra đi' - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW5jc21RdU9kNEpLYllTYzJvMmFZZlFBVDVQRHFwaXp3WXdyME1HZ3VUdi1TamxldDlNUG13ZWlEYVlDQzhlUTMyQzZ1aUpuMjFIN3NIcDVVMk0zWEVWVGpFbWVsQ3hoWjhCVmp6TFdHNkhiTHhTQ3ByaVBGX1NrUFEzRzZId3ctb0JScUFsM1NfMmZVMXdGQm1PcHZVT3ljckhia2Fn?oc=5",
-      "date": "Thu, 17 Dec 2026 22:51:17 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 16,
       "title": "Vì sao FIFA tăng gấp 3 tiền hỗ trợ cho các thành viên, bao gồm Việt Nam?",
       "link": "https://tuoitre.vn/vi-sao-fifa-tang-gap-3-tien-ho-tro-cho-cac-thanh-vien-bao-gom-viet-nam-100261217165058801.htm",
       "date": "12/17/2026 8:15:00 PM",
@@ -147,16 +129,7 @@
       "content": "Liên đoàn Bóng đá Việt Nam (VFF) sẽ được hưởng khoản hỗ trợ lên đến 25 triệu USD (khoảng 650 tỉ đồng) từ FIFA trong giai đoạn 2027-2030, cao gấp hơn 3 lần chu kỳ trước."
     },
     {
-      "id": 17,
-      "title": "Vinicius mua nhà ở London, Arsenal tiến gần 'bom tấn' 130 triệu euro - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWFjNzc4c0I1cHpqMklRYl83TUxpNWVkaS1CRGlwdEdtOTVPNHhkZjlDNEoydnNnMFN2bVhEWXBWbXNLRmtYUXlvV3gtZFdFZHJpR1FlT2xKalMwaUVpVGpab2MzUnhvbThGbVhVdGQ3ZFZvMTFGTjhuZnktdkNBREFIakFORUczZGhNTkwzb2tJTjhUUkE0U2xsc202STRYbU55dVFyYzEyblBXOUEwSi1GVVd4bjVYQTJzQndNenJlUFhuMDhJ?oc=5",
-      "date": "Thu, 17 Dec 2026 03:47:03 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 18,
+      "id": 15,
       "title": "HLV Vũ Hồng Việt tiết lộ Văn Toàn sắp lấy vợ, chúc học trò sớm có con",
       "link": "https://tuoitre.vn/hlv-vu-hong-viet-tiet-lo-van-toan-sap-lay-vo-chuc-hoc-tro-som-co-con-100261216224922033.htm",
       "date": "12/16/2026 11:19:00 PM",
@@ -165,49 +138,76 @@
       "content": "HLV trưởng Thép Xanh Nam Định hé lộ tiền đạo Nguyễn Văn Toàn sắp cưới vợ và chúc hạnh phúc đến cầu thủ này."
     },
     {
+      "id": 16,
+      "title": "Nhận định trận Bayern Munich vs Werder Bremen tại Bundesliga",
+      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-bayern-munich-vs-werder-bremen-tai-bundesliga-1818993.ldo",
+      "date": "Friday, 18 December 2026 11:29:17 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 17,
+      "title": "Marcus Reed: Tài năng 18 tuổi khiến các đội bóng Premier League chú ý",
+      "link": "https://laodong.vn/bong-da-quoc-te/marcus-reed-tai-nang-18-tuoi-khien-cac-doi-bong-premier-league-chu-y-1818860.ldo",
+      "date": "Friday, 18 December 2026 10:30:00 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 18,
+      "title": "Futsal Việt Nam đứng trước cơ hội dự Olympic 2032",
+      "link": "https://laodong.vn/the-thao/futsal-viet-nam-dung-truoc-co-hoi-du-olympic-2032-1818925.ldo",
+      "date": "Friday, 18 December 2026 07:57:59 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
       "id": 19,
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 23:09:32 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
-      "content": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States."
+      "title": "Ông Kim tìm 'Xuân Son mới' cho đội tuyển Việt Nam",
+      "link": "https://thanhnien.vn/ong-kim-tim-xuan-son-moi-cho-doi-tuyen-viet-nam-185261217184933597.htm",
+      "date": "Fri, 18 Dec 26 06:59:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/17/olaha-manh-duc-1797508165036862360660-47-0-583-1024-crop-1797509714363236231208.jpg",
+      "content": "Đội tuyển VN cần một mũi tiên phong đủ sức mạnh, cơ bắp và bản lĩnh để đảm đương nhiệm vụ ghi bàn và dẫn dắt hàng công, giống Xuân Son từng làm tại ASEAN Cup 2024."
     },
     {
       "id": 20,
-      "title": "Zirkzee, Foden & dàn sao cần tìm bến đỗ mới trong kỳ chuyển nhượng tháng 1 - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0d0LW1KT1lkTEhzeTdMNnl5dk56cVhkX0VjNHdtR1F0VXFNMkd2Ml96X1pTX0N1aDl6bEt6ZjN2ZFBGNy1HcEh5aWJJakZCSE5ub3VGSEJGcnNoMXhhRlJZZGI0U3ZPbUtrSGNpMUw2bzRmN1BaUWU0MXA3cElTQmp0TEtqeVVTb1pLMzNOY19XdXphSDRaeU5IZXB5bXU4Q3ZWdkNKQ0xGbk92Z185NlhuX1hDOVFHWThr?oc=5",
-      "date": "Thu, 17 Dec 2026 17:05:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Futsal Việt Nam tiến gần cột mốc lịch sử dự Olympic",
+      "link": "https://tuoitre.vn/futsal-viet-nam-tien-gan-cot-moc-lich-su-du-olympic-100261217214051912.htm",
+      "date": "12/18/2026 6:36:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/edit-futsal-viet-nam-va-thai-lan-17975182144821032762598-33-0-641-1161-crop-1797551476441551763864.jpeg",
+      "content": "Futsal Việt Nam đứng trước cơ hội lịch sử khi Ủy ban Olympic quốc tế (IOC) đưa môn thể thao này vào danh sách ứng viên góp mặt tại Olympic Brisbane 2032."
     },
     {
       "id": 21,
-      "title": "Penn State Football Kicker Cristiano Rosa Plans To Enter Transfer Portal - Onward State",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2dDemVMaWM4X0g0emdhLTV1NmV2em9BUmtVcXJTdnhqQjhIb1p5QmJjYS0tQ0tRMEl5bTlYM1pNdTlqQzBrdzgwNW5tdlJIMGxKaHNtVExCTEpiX05FU1dJVW5lZk5wTjBpbVBfTHRLSms4ME0ycU9iZmtjTDluLTBDaUpSamtpQ3FiUEQ1LUxIUVlNTjk2b1R4MlBlOGZGaW94VjBWTWYyR3g5?oc=5",
-      "date": "Fri, 18 Dec 2026 01:32:34 GMT",
-      "source": "Google News EN",
+      "title": "Man City bất ngờ khiến cả Ngoại hạng Anh bất bình - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOXhITDVoSHhxUVNCQzJVYlo0TkdoUVZxeXZlWXIyV1ZfSktaY2RqQzVoaDVqa0xaRzJpZElyRm85TUlzUFZrWk81NjRBUDVaazQxZUw5dHhOaUg2cHc0ZHQ5dDRtVlYxblZ2T0k1TlU5czJWaERtTXl3Vk0wVVdLUVhtZktldTd6V2NuNG0xcXA5TTZrNHQ2dmN0eklua1ZCZEVWdUFOenV4OHdudEdNTkRYUWxsR0t2OGRVbjd3?oc=5",
+      "date": "Thu, 17 Dec 2026 22:25:33 GMT",
+      "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 22,
-      "title": "Đình Bắc ghi bàn sau 1 tháng chấn thương ở tuyển Việt Nam",
-      "link": "https://tuoitre.vn/dinh-bac-ghi-ban-sau-1-thang-chan-thuong-o-tuyen-viet-nam-100261217213847376.htm",
-      "date": "12/17/2026 10:00:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/17/dinh-bac-3-1797517575825307693519-43-0-1115-2048-crop-1797518694264513341321.jpg",
-      "content": "Tối 17-12, tiền đạo Nguyễn Đình Bắc ghi bàn ấn định chiến thắng 3-1 cho CLB Công An Hà Nội trước Hải Phòng tại vòng 12 LPBank V-League 2026 - 2027."
+      "title": "Nữ lực sĩ phá kỷ lục quốc gia dù từng ung thư máu",
+      "link": "https://vnexpress.net/nu-luc-si-pha-ky-luc-quoc-gia-du-tung-ung-thu-mau-5157463.html",
+      "date": "Fri, 18 Dec 2026 10:26:56 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/18/659b3ae3cfefcbdefad-1797559097-6985-1797559328.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9Ryfme8Ul5vmfB7jJnwFyQ",
+      "content": "Từng bị mẹ phản đối tập tạ vì lo không lấy được chồng, Yan-fei Zhao hai lần vô địch thế giới cấp độ trẻ, vượt qua ung thư máu và trở lại đỉnh cao."
     },
     {
       "id": 23,
-      "title": "MU nhắm mua tiền đạo vừa phá kỷ lục của Ronaldo - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHZaTGRLWU1OLUw1VHNfUXJJYU9DWXdXcGdMblYwcEVWYjFMUzhvOGliMmx2RXFPMWxWdmUzQS1VQ3g3cjlsTFZBQ0FleVBnQlRZdkgyZVhsd2JHNFpOeTg1UUptZ3FRX0R0cWk4REpQMVRQa1FrdWY2RGhPcWRyaWxrc1pBREgyamhMZW5lOVl0Q3dzeHNOTWFPZ1AtMVJURWp6anFOZTVPUQ?oc=5",
-      "date": "Thu, 17 Dec 2026 02:54:31 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Zverev có phải tay vợt số một thế giới kém nhất lịch sử?",
+      "link": "https://vnexpress.net/zverev-co-phai-tay-vot-so-mot-the-gioi-kem-nhat-lich-su-5157499.html",
+      "date": "Fri, 18 Dec 2026 10:12:20 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/18/ap26256816841966-webp-17975607-3485-5267-1797561375.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=fykhBj-uUz-s1_dg6XsbIg",
+      "content": "Alexander Zverev kết thúc năm 2026 ở vị trí số một thế giới với hai Grand Slam, nhưng việc không thắng được Jannik Sinner hay Carlos Alcaraz đặt ra hoài nghi về sức nặng của đỉnh bảng điểm ATP."
     }
   ]
 }
