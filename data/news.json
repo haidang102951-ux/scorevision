@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 14:16:16 +0700",
-  "total": 19,
+  "updated_at": "2026-12-19 20:27:53 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
@@ -13,15 +13,6 @@
     },
     {
       "id": 2,
-      "title": "Ronaldo sắp cán mốc 1.000 bàn, bùng nổ tranh cãi về kỷ lục Guinness của Pele",
-      "link": "https://tuoitre.vn/ronaldo-sap-can-moc-1000-ban-bung-no-tranh-cai-ve-ky-luc-guinness-cua-pele-100261219100413566.htm",
-      "date": "12/19/2026 10:29:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/19/ronaldo-1797653052933140093839-39-63-947-1798-crop-1797653079890486365764.png",
-      "content": "Cristiano Ronaldo đã có được 991 bàn thắng, sắp chạm mốc 1.000 bàn. Theo Liên đoàn Thống kê và Lịch sử bóng đá quốc tế (IFFHS), đây là \"kỷ lục chưa từng có\". Nhưng sách kỷ lục Guinness thế giới lại công nhận Pele là cầu thủ đầu tiên đạt đến cột mốc 1.000 bàn."
-    },
-    {
-      "id": 3,
       "title": "Tuyển Sudan xin FIFA suất đặc cách dự World Cup 2030 vì lý do đặc biệt",
       "link": "https://laodong.vn/bong-da-quoc-te/tuyen-sudan-xin-fifa-suat-dac-cach-du-world-cup-2030-vi-ly-do-dac-biet-1819434.ldo",
       "date": "Saturday, 19 December 2026 09:23:20 +07:00",
@@ -30,7 +21,70 @@
       "content": ""
     },
     {
+      "id": 3,
+      "title": "Ronaldo sắp cán mốc 1.000 bàn, bùng nổ tranh cãi về kỷ lục Guinness của Pele",
+      "link": "https://tuoitre.vn/ronaldo-sap-can-moc-1000-ban-bung-no-tranh-cai-ve-ky-luc-guinness-cua-pele-100261219100413566.htm",
+      "date": "12/19/2026 10:29:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/19/ronaldo-1797653052933140093839-39-63-947-1798-crop-1797653079890486365764.png",
+      "content": "Cristiano Ronaldo đã có được 991 bàn thắng, sắp chạm mốc 1.000 bàn. Theo Liên đoàn Thống kê và Lịch sử bóng đá quốc tế (IFFHS), đây là \"kỷ lục chưa từng có\". Nhưng sách kỷ lục Guinness thế giới lại công nhận Pele là cầu thủ đầu tiên đạt đến cột mốc 1.000 bàn."
+    },
+    {
       "id": 4,
+      "title": "Real Madrid chính thức ký hợp đồng với con trai Federico Valverde - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTkxVHJNdUtLNWhmdVJrQ2VxMXBpUHNxVV81SWlRTkV2UlJVM25EV2ZpSVhLZmswNm0tY1BkLXpDdjJHa3hNb1BMVXVHT0gtZmQ3bWs0cHk0Q2FvdWJjSkdiSmZKeEVxLUxvRTdpMGZFSkppQXBXLWhMTEJNakJZS1BieGgzOXUzSHd4b3VEaE83QU9Ic1U5QUtndVE4dnZ4MXZDMDEzMzlPNFBSOWNUag?oc=5",
+      "date": "Sat, 19 Dec 2026 07:15:56 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 5,
+      "title": "Man United bất ngờ nhắm chiêu mộ hậu vệ Chelsea",
+      "link": "https://laodong.vn/bong-da-quoc-te/man-united-bat-ngo-nham-chieu-mo-hau-ve-chelsea-1819471.ldo",
+      "date": "Saturday, 19 December 2026 14:45:56 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+      "content": ""
+    },
+    {
+      "id": 6,
+      "title": "Tin đồn chuyển nhượng tối 19/12: Man Utd hỏi mua Archie Brown; De Bruyne sắp cập bến PSV - yeuthethao.net.vn",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREw5NWhBWlIwTGs4bjFldlhwUjNJSFhwX0dZTlFzVjRKNlMxc3c5SWJUS0lpclZaV0VxMUNwYUtjSDdMWGVqTVg5d2kzTHFUeDVValp2c18zQ2Z5QTMySUE5cjZIY2d5NGpoRWJ6QnUxZ1FIbU4wckpXMkNZd1IwSE1CZmQyQUdLOGwyTU9scTlNal9SaTU2UlZaY3FlaC1HZ2Y0THRZMXNkWEotc01lMDR2WDdOMDFRaGRXSVU1bkM4UQ?oc=5",
+      "date": "Sat, 19 Dec 2026 08:53:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 7,
+      "title": "FIFA rót thêm hàng trăm triệu USD, bóng đá Việt Nam có cơ hội hưởng lợi",
+      "link": "https://laodong.vn/bong-da/fifa-rot-them-hang-tram-trieu-usd-bong-da-viet-nam-co-co-hoi-huong-loi-1819584.ldo",
+      "date": "Saturday, 19 December 2026 14:27:26 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 8,
+      "title": "V-League chưa phải 'đất lành' với HLV Hàn Quốc: Trợ lý cũ ông Park sẽ xuống hạng?",
+      "link": "https://thanhnien.vn/v-league-chua-phai-dat-lanh-voi-hlv-han-quoc-tro-ly-cu-ong-park-se-xuong-hang-18526121913434695.htm",
+      "date": "Sat, 19 Dec 26 14:25:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/19/lee-17976647751951023713231-68-0-766-1333-crop-17976648217001826221694.jpeg",
+      "content": "Những HLV Hàn Quốc ở V-League như Lee Young-jin (Đà Nẵng) hay Kim Young-chul (Thanh Hóa) đều chưa để lại dấu ấn."
+    },
+    {
+      "id": 9,
+      "title": "Đội tuyển Việt Nam đối diện lịch thi đấu dày đặc trong năm 2027",
+      "link": "https://laodong.vn/bong-da/doi-tuyen-viet-nam-doi-dien-lich-thi-dau-day-dac-trong-nam-2027-1819592.ldo",
+      "date": "Saturday, 19 December 2026 14:23:39 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 10,
       "title": "Hé lộ lịch thi đấu vòng loại World Cup 2030 có đội tuyển Việt Nam: Mật độ dày đến 'chóng mặt'",
       "link": "https://thanhnien.vn/he-lo-lich-thi-dau-vong-loai-world-cup-2030-co-doi-tuyen-viet-nam-mat-do-day-den-chong-mat-185261219085759779.htm",
       "date": "Sat, 19 Dec 26 09:12:00 +0700",
@@ -39,43 +93,34 @@
       "content": "Theo lịch thi đấu do Liên đoàn Bóng đá Indonesia (PSSI) công bố, tại vòng loại World Cup 2030 khu vực châu Á có đội tuyển Việt Nam, sẽ thi đấu trong hai đợt trận FIFA Days ngay trước Asian Cup 2027 với mật độ rất dày đặc."
     },
     {
-      "id": 5,
-      "title": "Ngoài 25 triệu USD, bóng đá Việt Nam có thể nhận thêm khoản tiền khổng lồ từ FIFA",
-      "link": "https://tuoitre.vn/ngoai-25-trieu-usd-bong-da-viet-nam-co-the-nhan-them-khoan-tien-khong-lo-tu-fifa-100261219111425594.htm",
-      "date": "12/19/2026 11:35:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/19/chu-tich-fifa-edit-17976558574931219245574-61-500-1033-2356-crop-1797655936959554719886.jpg",
-      "content": "Không chỉ được hưởng khoản hỗ trợ phát triển bóng đá lên đến 25 triệu USD trong giai đoạn 2027-2030, Việt Nam còn đứng trước cơ hội nhận thêm nguồn tài chính đáng kể từ các chương trình dành riêng cho bóng đá cấp CLB của FIFA."
+      "id": 11,
+      "title": "Beckham giữ chân Messi, Inter Miami chuẩn bị gia hạn hợp đồng với Suarez",
+      "link": "https://laodong.vn/the-thao/beckham-giu-chan-messi-inter-miami-chuan-bi-gia-han-hop-dong-voi-suarez-1819680.ldo",
+      "date": "Saturday, 19 December 2026 16:30:59 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
     },
     {
-      "id": 6,
-      "title": "Dự đoán tỉ số Ngoại hạng Anh: Tottenham gây bất ngờ trước Liverpool",
-      "link": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-tottenham-gay-bat-ngo-truoc-liverpool-100261218151225669.htm",
-      "date": "12/19/2026 7:00:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/18/afp20260801c3qv2ajv1highresfblausengchelseatottenhamfriendly-1788053540557882521068-36-0-1376-2560-crop-17975811808161146806506.jpg",
-      "content": "Liverpool có lợi thế sân nhà và đón những trụ cột trở lại. Tuy nhiên, Tottenham vẫn đủ khả năng gây bất ngờ tại Anfield."
-    },
-    {
-      "id": 7,
-      "title": "David Beckham ra quyết định về Messi, sắp gia hạn với Suarez",
-      "link": "https://thanhnien.vn/david-beckham-ra-quyet-dinh-ve-messi-sap-gia-han-voi-suarez-185261219100403169.htm",
-      "date": "Sat, 19 Dec 26 10:05:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/19/messi-beckham-17650639541602095919351-0-525-804-2061-crop-17976494004491860792002.jpg",
-      "content": "Báo Tây Ban Nha Diario AS tiết lộ, các chủ sở hữu của Inter Miami gồm Jorge Mas và David Beckham đã có quyết định về nhân sự của đội bóng trong năm 2027, với Messi vẫn ở lại CLB và sắp gia hạn với tiền đạo Suarez."
-    },
-    {
-      "id": 8,
-      "title": "chuyển nhượng bóng đá ngoại hạng anh mới nhất - Ứng dụng trên Google Play - www.phongkhongkhongquan.vn",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTE1kYS03SGxscHM0MmpPMjlMTjU5cHo5MWdNbTNqcFdjYVdqLXVBdE4zeVM3WW05RmIzWTIxVVZrQ3NGUlE3N0U2WUpMS0NJNWRKU3NvQ0JYVVFPYnNjMDVMTXcwbUR4VTk5SWo0aUJ3b0ZPdjRYSDBDWmpjYlA2enFvNW9vcTBJbllwZVJ4ODRZMndmMlZn?oc=5",
-      "date": "Sat, 19 Dec 2026 02:30:00 GMT",
+      "id": 12,
+      "title": "Sao Real Madrid công khai \"bật đèn xanh\" cho Arsenal, Mourinho liền ra tay - VOH",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdi1hUlR3U2pzY1dQNVVtLWktRTJ6YnZ3RlQ1a1ctS25mR2ZfLTUzdE1tLUZ1di0tZG5Pa1NFM3JGc3I4T1BDZDgwR3lYdGRLaEdyUFV2Zjc1LUxjcFB0YmM3QWc0OEVGMGNmZlRsM1lkZ2NSRGZBS3BNV2VFNHBWck8tVEt5ZmRDeC1VTWxVYkZZWnktaEdpVkphVmlfT0pRUk5HeDA4NnVNMlloZktr?oc=5",
+      "date": "Sat, 19 Dec 2026 08:22:07 GMT",
       "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 9,
+      "id": 13,
+      "title": "Vinicius và hai khoảnh khắc cứu rỗi cách nhau 3 mét",
+      "link": "https://vnexpress.net/vinicius-va-hai-khoanh-khac-cuu-roi-cach-nhau-3-met-5157188.html",
+      "date": "Sat, 19 Dec 2026 14:00:00 +0700",
+      "source": "VnExpress",
+      "image": "https://i1-thethao.vnecdn.net/2026/12/17/dfcc1bcdcc42416982d2d525c9bb47-4502-4038-1797486303.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=io7_vngENzDWsaCt9sRMyA",
+      "content": "Bàn thắng siêu phẩm của Vinicius ngày 13/12/2026 và pha lập công ngày 25/9/2019 có nhiều điểm chung: gần như cùng một vị trí dứt điểm, trước cùng đối thủ Osasuna và cũng sau một giai đoạn sóng gió với những tiếng huýt sáo tứ bề từ sân Bernabeu."
+    },
+    {
+      "id": 14,
       "title": "Bảng xếp hạng V-League mới nhất: Thể Công Viettel 'vững' tốp 2... từ dưới lên, HAGL chưa hết nguy nan",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-the-cong-viettel-vung-top-2-tu-duoi-len-hagl-chua-het-nguy-nan-185261218210727659.htm",
       "date": "Fri, 18 Dec 26 21:23:00 +0700",
@@ -84,94 +129,76 @@
       "content": "Tối 18.12, ở vòng 12 V-League 2026-2027, Thể Công Viettel và HAGL hòa nhau 1-1, khiến cuộc đua trụ hạng tiếp tục rất nóng."
     },
     {
-      "id": 10,
-      "title": "Third wave of Women's World Cup ticket sales to start Monday",
-      "link": "https://www.espn.com/soccer/story/_/id/50819231/third-wave-ticket-sales-women-world-cup-starts-dec-21",
-      "date": "Fri, 18 Dec 2026 23:36:24 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 11,
-      "title": "Dự đoán kết quả Barcelona vs Real Sociedad La Liga 2026/2027",
-      "link": "https://laodong.vn/infographic/du-doan-ket-qua-barcelona-vs-real-sociedad-la-liga-20262027-1819313.ldo",
-      "date": "Saturday, 19 December 2026 10:30:00 +07:00",
+      "id": 15,
+      "title": "Nhận định trận Brentford vs Newcastle tại Premier League",
+      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-brentford-vs-newcastle-tai-premier-league-1819632.ldo",
+      "date": "Saturday, 19 December 2026 16:26:54 +07:00",
       "source": "Lao Dong",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
-      "id": 12,
-      "title": "Kim Thanh và đôi tay vàng làm nên kỳ tích của bóng đá nữ Việt Nam",
-      "link": "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html",
-      "date": "Sat, 19 Dec 2026 08:17:46 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/18/wm1-wm1-85833616817367021574356534-3356-2371-1797582300.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=o1cOSIs_dzpbMYg8Rr3E4A",
-      "content": "Từng được tuyển vào đội bóng nhờ đôi bàn tay to hơn các bạn cùng trang lứa, thủ môn Trần Thị Kim Thanh ở tuổi 33 vẫn là chỗ dựa của tuyển nữ Việt Nam và giúp TP HCM giành cú ăn ba năm 2026."
-    },
-    {
-      "id": 13,
-      "title": "Manchester United: Pochettino đối mặt sức ép, Rashford trở thành tâm điểm chú ý - Báo Thế giới và Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOakMyejRxTV95OHZQaGFsQ1NsQTgxZHdsek9XX1FVN0ZXTmJFd01YQmphbXlmU05kblR3cGVha2Q2RWFBdVpyUmp5d3EzZTB2RFA3T1BHSDJVb0h5MjBJeUZJV3c4X3J3UTN2V1QxNmtCVUV4Z0gtQjFuaWNzOTdUT19oVU1oeTBDQzJqaWc0TXlrSnd4X3lSLUxDeDJrbHRXRWxBQU5UcW1la2pKV2ow?oc=5",
-      "date": "Sat, 19 Dec 2026 00:52:35 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 14,
-      "title": "Điểm tin bóng đá sáng 19/12: Barcelona cân nhắc chiêu mộ Haaland - Bongda24h",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEplSXlQQWZITzNabGJiVzlabGVoSGQ4R0pGS3pOVmNvYWxZNmRiUGpRQ2pHR3RDYlNqeEFGN1Eydi1hWU1uZzlIOHVnNV9WdEJKcm5GeWpOREZNRDBTSVN0VUVMbFdBMU5pNU9rNENQT3JmMlpLc3QzTFp3dEpnRlZBT0ljRl91OG9EQVNwOWJpSUl1TTJpTkI4NUs0S2hqaGNHNzNiQ1BTa1RDSnfSAbMBQVVfeXFMTnViQmhwQk1uTktDTG81ZTg1eUktTkM0TkhSeVQ1NU5VTm9acFdkX0tlSXRhVFJ3RnlnVlU2QkxLcVVCdFVmSVp6a1VISVBXWkJJeU5lQldVX3BncFVWUFYyVHpVYWtMVWN4eTJEQW1FR1FqcUVzR1pnRTg3dlE2alFVSTBvM0R1VXdvTTNiOU9BRGxocGdDVm5sTjZsR0t1LTVZb1FZVjhLeVd3bTFGWXNvUnM?oc=5",
-      "date": "Sat, 19 Dec 2026 00:08:12 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 15,
-      "title": "College football transfer portal live updates: Oregon State QB Braden Atkinson to enter portal after OC's departure to Miami - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNN3hpazBTZk5jTUIzV2dOckNQTVJKWS1MTUNjWXRCdDJzSmpCS2tYTk96c1l4ZUdrYzVvVFkxbElEV05hakNQLVdqM3V5bXA5M2lPTjJJamoyVmg4RFJSQ1lsYXRmS2dXNXVhaXlQSGExRnFmS0t0Z1BKX214VVRDS3laY0tIbS1kV0NMU2ZBTzIwX1hXRjdRSlpZU0RxdWJTQ2tUOVR2ZmVFby1SbGtFNi1udzJQeThtWnNoTWJmdnVsMElCZ0VFSzR5SHhWa093eHhfX2FzU0lSeWs0LWxRRWIySkxtcDdNZFF3NjdYQkladnNSdHZfWGFqMkdJOERNQWppTklRNG9aMW1uUTlpM09B?oc=5",
-      "date": "Sat, 19 Dec 2026 05:34:32 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 16,
-      "title": "Tracking potential Texas transfer portal targets: Auburn LB Xavier Atkins addresses dismissal - Burnt Orange Nation",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjZWVHBmZ0czcnFRS00wQ1RvU05uSWFpbGhSQi04azM4UnRkcEhra05uOUlUYUF2TW9vUFVlMHVwaVJ5eTFMZUY2WHNtTjVNX1dsbVl5UnhoYkVXY2RhbS1KclZkOU9Xb2xOeUdWWk5zanlrbjE0TmFETTNLOUtqdFhrQkdxbWQ5bUtvZFlwSFFfTnpmeGZvdDJHWU9rSXRadHRoYW9EdkxTTWc3UzZpdTJjVzQzaTc4RDlR?oc=5",
-      "date": "Sat, 19 Dec 2026 05:32:01 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Báo Hàn Quốc phân tích 'tỉ mỉ' lý do VFF và HLV Kim Sang-sik tái ký hợp đồng",
+      "link": "https://thanhnien.vn/bao-han-quoc-phan-tich-ti-mi-ly-do-vff-va-hlv-kim-sang-sik-tai-ky-hop-dong-185261219122759018.htm",
+      "date": "Sat, 19 Dec 26 12:38:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/19/tnw-dnkl5101-2-1797657935592784719961-107-0-1707-2560-crop-1797658033586860417397.jpg",
+      "content": "Sự kiện HLV Kim Sang-sik gia hạn hợp đồng với Liên đoàn Bóng đá Việt Nam (VFF) được giới truyền thông Hàn Quốc quan tâm. Global Biz News có bài viết chỉ ra nguyên nhân nhà cầm quân đồng hương tiếp tục được tin tưởng."
     },
     {
       "id": 17,
-      "title": "Miami Gets Major Transfer Portal Update on Oregon State QB - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJYSmpvMlRDZVI3Mk1LZTRvY01DOWw4clIxUHE2cnJIQkJkV1c1U2RobEswSVBCSEIwU3BlcFpiWGNORDROR0ppZ1F2QXJUNnhVdGc4Tl90V2xyR3loR08tdGdxcUNDb2lieXVZYVI3OXM1MWxSSGhlME5BcGhPcERyRTNkVVhXYVZsaDFJbUhNLU5qbDBSQ3dvc2loZU0?oc=5",
-      "date": "Sat, 19 Dec 2026 04:42:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Ngoài 25 triệu USD, bóng đá Việt Nam có thể nhận thêm khoản tiền khổng lồ từ FIFA",
+      "link": "https://tuoitre.vn/ngoai-25-trieu-usd-bong-da-viet-nam-co-the-nhan-them-khoan-tien-khong-lo-tu-fifa-100261219111425594.htm",
+      "date": "12/19/2026 11:35:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/19/chu-tich-fifa-edit-17976558574931219245574-61-500-1033-2356-crop-1797655936959554719886.jpg",
+      "content": "Không chỉ được hưởng khoản hỗ trợ phát triển bóng đá lên đến 25 triệu USD trong giai đoạn 2027-2030, Việt Nam còn đứng trước cơ hội nhận thêm nguồn tài chính đáng kể từ các chương trình dành riêng cho bóng đá cấp CLB của FIFA."
     },
     {
       "id": 18,
-      "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
-      "link": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
-      "date": "Fri, 18 Dec 2026 23:36:24 EST",
-      "source": "ESPN Soccer",
+      "title": "Dự đoán tỉ số Ngoại hạng Anh: Tottenham gây bất ngờ trước Liverpool",
+      "link": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-tottenham-gay-bat-ngo-truoc-liverpool-100261218151225669.htm",
+      "date": "12/19/2026 7:00:00 AM",
+      "source": "Tuoi Tre",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": ""
     },
     {
       "id": 19,
-      "title": "Pochettino: Transfers not 'the only way' to save Man United",
-      "link": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
-      "date": "Fri, 18 Dec 2026 23:36:24 EST",
-      "source": "ESPN Soccer",
+      "title": "‘Come to Arsenal’: Erling Haaland sparks transfer frenzy with three-word Martin Odegaard message - London Evening Standard",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOck5oempsOUJfaTZvSHFPZHZETmpncWMwV3lqT3pSWnZKLU5oN3FhWFFyNkpSaFN4UTAwUFBZZjl0dWc2VjZDSndmQ1NRMERMMjBoNGdxWUEyMHhpcnd5ZHFCLWRaY3ZocnVKWGo0dmsySjIwdldVcnhDekZiT005MG1VZ1c5bnRYc3pQa1pGdkVWSkhvZkNnTXJtWV9oQQ?oc=5",
+      "date": "Sat, 19 Dec 2026 03:27:59 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 20,
+      "title": "chuyển nhượng bóng đá ngoại hạng anh mới nhất - Ứng dụng trên Google Play - www.phongkhongkhongquan.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTE1kYS03SGxscHM0MmpPMjlMTjU5cHo5MWdNbTNqcFdjYVdqLXVBdE4zeVM3WW05RmIzWTIxVVZrQ3NGUlE3N0U2WUpMS0NJNWRKU3NvQ0JYVVFPYnNjMDVMTXcwbUR4VTk5SWo0aUJ3b0ZPdjRYSDBDWmpjYlA2enFvNW9vcTBJbllwZVJ4ODRZMndmMlZn?oc=5",
+      "date": "Sat, 19 Dec 2026 02:30:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 21,
+      "title": "V.League sắp mở cửa kỳ chuyển nhượng giữa mùa - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHZDbkhiWFdpMmcyYVAyckktWTJsVG1yWjY3N0NBTXd0cGFEa2hqc1FPenlrSWVOcWFoQXJHVV94NW1sem5hOTZWQUZSYlhuWWcxN3AycG1nX0NWTm5KRFJ4M1pYaFZNTHNQQ3VNem1iMlpTNFlCR3hDMDFKcFVGUXd5NUZ1NlhsQTN6aXpzQVBGRnd2ZnN0LVdXV2VsLTRF0gGmAUFVX3lxTE9lOE9OczBNQzhvOWZ2Tmx0d2JPNUZjYmtjRjM5LVNYaklmNXNBR1lDbW1XckszVmFNcU5mdUR3SWo3UExMalBxaWVpMTBjLWRjYXY4NElMWHFOdFRLZVhnZ0V3dUVHSURSd25JRF9tTTdnS1AtaUNnajV5a1N3bEcwSVhTcUNINkZPSmtCa2FzTnVRRldKOTVDelB0dW9qd0tnNmdub3c?oc=5",
+      "date": "Sat, 19 Dec 2026 08:47:53 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 22,
+      "title": "Man Utd transfer news: United expected to bank seven-figure transfer fee for JJ Gabriel from Real Madrid - Sky Sports",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPXzNoeUN0THBtSkpCdW5MSVc5bzctNzRHcGdZN0VTd29hUjFsUzEzRWp0WU81RmQ5ZFY5SnRGMS1ldjZZNE9ZSzdBVEpkX3pLT0RfTFJQWGRuTUFMQzZnWUluNG0tLXNqYU9VVDMwSUhxdDY1NURySnFqajVtMHJpczJ6a1N6Tk9YQnFSZmR5X2FoVlROSTRwbGNTdFJKRGdKbmE0cnlHbU1SUzM2ZE5mX0h4cjhXaVM3UEJqRGhQamJCRHQxUVRWcWZwaEJ3d2g3alQ3amNUckdsWi1oUHF6a1pYTkt1aEF2QUxMTW1aODlUR1M5ODlKUUFGTQ?oc=5",
+      "date": "Sat, 19 Dec 2026 08:42:31 GMT",
+      "source": "Google News EN",
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": ""
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     }
   ]
 }
