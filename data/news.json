@@ -1,9 +1,18 @@
 {
-  "updated_at": "2026-12-22 14:13:22 +0700",
+  "updated_at": "2026-12-22 22:11:32 +0700",
   "total": 24,
   "items": [
     {
       "id": 1,
+      "title": "Đội thắng hủy diệt MU 4-1 tại C1 bất ngờ muốn lấy 1 ngôi sao của Quỷ đỏ - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTBObTE4RFQyU21kamRpd0VTQng5bHBWOG1CZjRVS1FRejZLRnBNUUNNbGpnWHdBSU00NHY2TVIzbVNiQ1ZVZms1WW15aFMwUjRIQmRrOUlpRTZOYy05aDRCaHZkc1hjQlg2dXBJS2puNmtuR3pnaE5ya01oSk81RUV2QVo5aFREZGpRSVFKN0RGMEtocVFxTmlXLXR3YVdwS0xKM0RZcmNpblB1U0VUSUp3UWVZdHRH?oc=5",
+      "date": "Tue, 22 Dec 2026 11:43:12 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": ""
+    },
+    {
+      "id": 2,
       "title": "Bảng xếp hạng V-League mới nhất: Nam Định 'sừng sững' tốp 1, CLB CA TP.HCM ở vị trí bất ngờ",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-sung-sung-top-1-clb-ca-tphcm-o-vi-tri-bat-ngo-185261221212144638.htm",
       "date": "Mon, 21 Dec 26 21:29:00 +0700",
@@ -12,43 +21,70 @@
       "content": "Vòng 13 diễn ra nghẹt thở đã tác động mạnh đến bảng xếp hạng mới nhất V-League 2026 - 2027, nhưng CLB Nam Định quá xứng đáng vô địch lượt đi sau khi đánh bại kẻ thách thức CLB Hà Nội, trong khi CLB CA TP.HCM tiếp đà hồi sinh."
     },
     {
-      "id": 2,
-      "title": "CHÍNH THỨC: FIFA báo tin cực vui cho cầu thủ Việt Nam về việc xuất ngoại - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnlEbURUaEVVR0d1bHQ4X3BRVjg0NTdJeDQ1UUhMMjBpV1I0NWpOZDNWY2lVTWVLdjlLRnBxbzJPcXEwdkZtLThYLS1UenEtSlZMTkdqdjI3eV9fX1VxSlhBQ0h3dlljbGF4NFdZWkh3dUc0TmxuS3I3MEFqWk5odmRzQlRMTTBVY0dLNEMxNkstUXhIVVRlcGtEZjFXV0FqS2JwTTMzMVBQbk5VekJCTnQ3d3dmRzg?oc=5",
-      "date": "Tue, 22 Dec 2026 02:45:15 GMT",
+      "id": 3,
+      "title": "Bảng xếp hạng V-League mới nhất: Ninh Bình vươn lên tốp 3, Thể Công Viettel và Đồng Nai chìm rất sâu",
+      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-ninh-binh-vuon-len-top-3-the-cong-viettel-va-dong-nai-chim-rat-sau-185261222201045154.htm",
+      "date": "Tue, 22 Dec 26 20:21:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/ngoc-my-nbfc-vs-tcvt-minh-tu1-179794447706628536635-247-0-1587-2560-crop-1797944740027512330832.jpg",
+      "content": "Vòng 13 đã khép lại bằng thất bại nghiệt ngã khiến Thể Công Viettel chìm sâu vào khủng hoảng, trong khi CLB Ninh Bình trở lại tốp 3 và cuộc đua vô địch V-League 2026 - 2027."
+    },
+    {
+      "id": 4,
+      "title": "FIFA ra quyết định lịch sử, cầu thủ Việt Nam hưởng lợi ra sao? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmdVM0lxSzBRVkh1anRjVzRCSW9aNFpHa2MxMGhVV0thNlppZVFiRVhyWUE4X3BzbzhlTDRTNzFBWldyX243eTd6d1ZPc0UxR1BRV2M5S3BSRjM3ODVWZHJwOEloQW40Sk1oRmVoLTFhYlgxTnhtVlJTR2pNN19HRG45NW5QamVyMUtn?oc=5",
+      "date": "Tue, 22 Dec 2026 13:09:05 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 3,
-      "title": "Trọng tài Trần Ngọc Nhớ gây tranh cãi khi không cho SHB Đà Nẵng hưởng phạt đền",
-      "link": "https://laodong.vn/bong-da/trong-tai-tran-ngoc-nho-gay-tranh-cai-khi-khong-cho-shb-da-nang-huong-phat-den-1820831.ldo",
-      "date": "Tuesday, 22 December 2026 08:16:19 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 4,
-      "title": "Từ bỏ sao số 1 Serie A, MU mời chào công thần 24 năm của Dortmund - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlA5cTRYV1B6cjJPTEVVZFE0dm11T0dTZnBCNV91UXNyMU9Jc05QUXJ2eG8xVXptVFhCS0hBQThrQlo0NGE4aU52ZjN6QjR1QlNmLUtUM3BBS1VQVzNDVVBCd3NtWXdvZnhBb3FIaEFPa29nTi03T2V2R2xhYTAtbjYzUVBwQlduT053QnVXRDFJdl9xUWZ3SUxxMkFhY20ydXV4UEllbmQ2SGhTYWJ6NkRB?oc=5",
-      "date": "Tue, 22 Dec 2026 02:40:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": ""
-    },
-    {
       "id": 5,
+      "title": "Tin nóng bóng đá 22.12: Messi hé lộ tương lại tại Mỹ",
+      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2212-messi-he-lo-tuong-lai-tai-my-1821182.ldo",
+      "date": "Tuesday, 22 December 2026 18:30:00 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": ""
+    },
+    {
+      "id": 6,
+      "title": "U17 nữ Việt Nam gặp khó trong giấc mơ World Cup",
+      "link": "https://tuoitre.vn/u17-nu-viet-nam-gap-kho-trong-giac-mo-world-cup-100261222172135716.htm",
+      "date": "12/22/2026 5:38:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/u17-nu-viet-nam-an-mung-1-17917236660641778543470-161-139-1053-1843-crop-17979359915511498455996.jpg",
+      "content": "Nằm ở bảng đấu khá nặng tại Giải U17 nữ châu Á 2027, đội tuyển U17 nữ Việt Nam càng thêm khó cho giấc mơ giành vé dự World Cup."
+    },
+    {
+      "id": 7,
+      "title": "Manchester United lên kế hoạch để thoát khỏi đáy bảng Premier League - Tạp chí Saostar",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR05obmROaFJDdmRJWXBKejJxR3g1cmpVY0t3X0NodHRTdk5ISEZlUENxaFJNSTFDem9GZXg1T1hHdnZOVjFGN1BoSE5JLUVRTkJOU3ZVNHp4bm9TYVdhMkc5MFYxcDFITXV0ekJYTW9leXd3MEtLS09fM1l5N183cjg3aVI2Ylhub2VlQ0RGSFlodE9adGdIRHFrOFNaVXJRNi1ob2o1OS1TRFJ4NWFfS05zbGQtY0F1WFk2NlljN0xsdkU?oc=5",
+      "date": "Tue, 22 Dec 2026 10:00:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 8,
+      "title": "CHÍNH THỨC: FIFA báo tin cực vui cho cầu thủ Việt Nam về việc xuất ngoại - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnlEbURUaEVVR0d1bHQ4X3BRVjg0NTdJeDQ1UUhMMjBpV1I0NWpOZDNWY2lVTWVLdjlLRnBxbzJPcXEwdkZtLThYLS1UenEtSlZMTkdqdjI3eV9fX1VxSlhBQ0h3dlljbGF4NFdZWkh3dUc0TmxuS3I3MEFqWk5odmRzQlRMTTBVY0dLNEMxNkstUXhIVVRlcGtEZjFXV0FqS2JwTTMzMVBQbk5VekJCTnQ3d3dmRzg?oc=5",
+      "date": "Tue, 22 Dec 2026 02:45:15 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 9,
       "title": "Real Madrid quyết chốt bom tấn 300 triệu Euro để đá cặp với Mbappe - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGN1bTEtczhnVUV0Q0pMVy1JdTVGRU9wd0Z6RGhRS09qV3M5ZDVVUzdBVHhmblhFUWxONVNRTFdYVGVzbWwtcGVkX0dEOEVNWm9oWmRxc2JMYlE2bGkyMFNsMzg3d050OVlmaVFENDE0TUJIemV1Mm9obF9vb3RTR0VuN1JCVjFYQk9lNmdHZENWbzhtUmRia2twb1M4eEc4UlpjSHRaWDNSZldIczE0aGV3?oc=5",
       "date": "Tue, 22 Dec 2026 01:53:20 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93129_%28cropped%29.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "content": ""
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "Chuyển nhượng MU 22/12: Mở cửa bán 3 ngôi sao; Đón Quả bóng vàng giá 120 triệu Euro? - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa1RVT3A2VHR3UHo0RUJzQzI2c3hYWlp1UW5pQWdLRDlpYmVGSndhRTRvdnBqMDNULUYtcDZBNFV1bWwzNVd0cTBKMUpVMGdfVGxjZ2Q5TmdjZEtOa3Q5cEVHNnZTeUFrS3BLUEJEcFA5ZkNTdmNZdVBxU3FoaC0xejVnZ3g3RWhlVjBsTHFGTjNNVi16c291ZGx5d2dGLVlURkJSdFQwYS1IWWtxZjBwU2dKM0ZvLUtBakd2WjJyUXlmZw?oc=5",
       "date": "Tue, 22 Dec 2026 01:36:00 GMT",
@@ -57,76 +93,40 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 7,
-      "title": "Sao trẻ Molde đến Anfield, dấy tin đồn chuyển nhượng - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR0tOdldLcnc0RktHcF9IUUpmaktOdW1kbWxaV2NDR0NGYTJSZWxWTnBiUXBtNTFIVV9sQlpyd1BCa2xDZlRZM1VxNHQ5R2d1TGhkU0VjOWJMdUNBUjJzWjZOX0tEbFlSdFZETWp5OHdURnR1cDNwOUQ2aEZQQVZ2ZmNQVHpYNXNDYnQ0djZuMU10M0hU?oc=5",
-      "date": "Tue, 22 Dec 2026 04:13:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 8,
-      "title": "Barca hay Real Madrid đều phải chi hơn 500 triệu euro để sở hữu Haaland - thethaovanhoa.vn",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONFR0VVJfOHRJNF9HR0VEUUVYZkxsZ25kTGxBdFprQjM0NmZiaG1xeFRQcl8weldmeXlZOHYxLVZNVEVlWnFvWXRPU2E0VmdDRGhMekxxMXg0amhvQUJhMl9HRHhGd1ZzU3NJRU5MbG5abHIyMVNoQUZOMUxGaVQzMVoxcUdMYnlfX2RCTnk3TFZFTXQtNFotelZ5a0VSVk02WVBySW5BR3RYcWdrbUFlQWF4bzBNSlA1OVE?oc=5",
-      "date": "Tue, 22 Dec 2026 01:03:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 9,
-      "title": "FIFA ra quyết định lịch sử, cầu thủ Việt Nam sẽ được hưởng lợi ra sao?",
-      "link": "https://tuoitre.vn/fifa-ra-quyet-dinh-lich-su-cau-thu-viet-nam-se-duoc-huong-loi-ra-sao-100261221205814087.htm",
-      "date": "12/22/2026 6:13:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/dinh-bac-17971736031611717863216-32-0-1104-2048-crop-17978608537281060391283.jpg",
-      "content": "Từ ngày 1-1-2027, Liên đoàn Bóng đá thế giới (FIFA) sẽ chính thức triển khai quy chế chuyển nhượng mới, trong đó có điều khoản chưa từng có nhằm đảm bảo quyền lợi tài chính cho các cầu thủ."
-    },
-    {
-      "id": 10,
-      "title": "FIFA ra quyết định lịch sử, cầu thủ Việt Nam sẽ được hưởng lợi ra sao? - Báo Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUkZMN3pwVFBWOTZ0ZHdZRXg2N2xxdTVta2Fsb3JZOU1rYWdjNjlBU0wyYlowSUpvQ1BBV0RRb1JBMUNxT2pwNUZ0aE9mYWhBWjhpMG05d3VhYnFGODhkaXROTE1FdzA4clpsZUM5Q05VMng2RVJTNmd5MTJoc01xdXRvNzVZQUdqSGFSQWR2SFhQZlBvYkY4VE1FWUMwMkozR3BYS25LdUZWZWJsaDNr?oc=5",
-      "date": "Mon, 21 Dec 2026 23:13:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
       "id": 11,
-      "title": "Mourinho gây tranh cãi vì Vinicius: \"Quyết định khiến tôi rất đau lòng\"",
-      "link": "https://laodong.vn/bong-da-quoc-te/mourinho-gay-tranh-cai-vi-vinicius-quyet-dinh-khien-toi-rat-dau-long-1820310.ldo",
-      "date": "Monday, 21 December 2026 09:22:47 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
-      "content": ""
+      "title": "Đội tuyển Việt Nam tăng điểm FIFA nhiều nhất châu Á năm 2026",
+      "link": "https://vnexpress.net/doi-tuyen-viet-nam-tang-diem-fifa-nhieu-nhat-chau-a-nam-2026-5159053.html",
+      "date": "Tue, 22 Dec 2026 20:20:50 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/22/kim-sang-sik-jpeg-1797944796-7256-1797944920.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ADRszYiVvzIOJJizdj3Cqw",
+      "content": "Đội tuyển Việt Nam kiếm thêm 38,83 điểm trên bảng thứ tự FIFA trong năm 2026, nhiều nhất châu Á và đứng thứ 25 thế giới."
     },
     {
       "id": 12,
-      "title": "Đội tuyển Việt Nam dẫn đầu châu Á về mức tăng điểm FIFA năm 2026",
-      "link": "https://laodong.vn/the-thao/doi-tuyen-viet-nam-dan-dau-chau-a-ve-muc-tang-diem-fifa-nam-2026-1821003.ldo",
-      "date": "Tuesday, 22 December 2026 12:17:45 +07:00",
+      "title": "U23 nữ Việt Nam hội quân đầy đủ tại Trung Quốc",
+      "link": "https://laodong.vn/the-thao/u23-nu-viet-nam-hoi-quan-day-du-tai-trung-quoc-1821255.ldo",
+      "date": "Tuesday, 22 December 2026 18:26:02 +07:00",
       "source": "Lao Dong",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
     },
     {
       "id": 13,
-      "title": "24 cầu thủ U.18 Fujieda MYFC của Nhật Bản sang Việt Nam đấu 4 trận giao hữu",
-      "link": "https://thanhnien.vn/24-cau-thu-u18-fujieda-myfc-cua-nhat-ban-sang-viet-nam-dau-4-tran-giao-huu-185261222104632316.htm",
-      "date": "Tue, 22 Dec 26 10:50:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/doi-tre-clb-cong-an-ha-noi-la-doi-thu-dau-tien-cua-u18-fujieda-myfc-trong-chuyen-du-dau-1797911074832283671746-328-0-1086-1448-crop-1797911108255383904090.jpg",
-      "content": "U.18 Fujieda MYFC (Nhật Bản) đưa 24 cầu thủ sang Việt Nam từ ngày 22 đến 26.12.2026. Đội dự kiến đá 4 trận giao hữu với các đội trẻ tại Hà Nội, Hải Phòng và Bắc Ninh."
+      "title": "Đội tuyển U23 nữ Việt Nam tập huấn ở quê hương Diệp Vấn, Lý Tiểu Long",
+      "link": "https://tuoitre.vn/doi-tuyen-u23-nu-viet-nam-tap-huan-o-que-huong-diep-van-ly-tieu-long-100261222172009696.htm",
+      "date": "12/22/2026 5:48:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/u23-nu-viet-nam-17979346307842146728840-292-0-1632-2560-crop-1797934715666321773809.jpeg",
+      "content": "Ngày 22-12, đội tuyển U23 nữ Việt Nam tập trung đầy đủ tại thành phố Phật Sơn, tỉnh Quảng Đông, Trung Quốc, để chuẩn bị tập huấn."
     },
     {
       "id": 14,
-      "title": "FIFA thay đổi luật chuyển nhượng, cơ hội vàng cho cầu thủ Việt Nam xuất ngoại? - thethaovanhoa.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3Q5ckJxdTE1X3pOTWFITDEzYVItVTFNXzVEblhlZVlnUldGeG1vTktUVE5RQnBMVnJta0xYbkZmVjNiY2F2bklvcjkwdXlaaGY0S3pDeXZTdUEyY0ZmX1hKTXl3UkpRYzFXb0Y3STdZeDlrMUhKb0Z3MGM4Ti11TndZa0h3NFdSOXA4RWEtVzhuLVItdzcxU2p0SzQxa1Z2UndqZ2twd2tFbFRBUVlQYVF0YklmbWxfS21ZQmRRMTc?oc=5",
-      "date": "Tue, 22 Dec 2026 00:58:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Trọng tài Trần Ngọc Nhớ gây tranh cãi khi không cho SHB Đà Nẵng hưởng phạt đền",
+      "link": "https://laodong.vn/bong-da/trong-tai-tran-ngoc-nho-gay-tranh-cai-khi-khong-cho-shb-da-nang-huong-phat-den-1820831.ldo",
+      "date": "Tuesday, 22 December 2026 08:16:19 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     },
     {
       "id": 15,
@@ -148,38 +148,38 @@
     },
     {
       "id": 17,
-      "title": "Messi hé lộ khả năng gắn bó lâu dài với Inter Miami và nước Mỹ",
-      "link": "https://laodong.vn/the-thao/messi-he-lo-kha-nang-gan-bo-lau-dai-voi-inter-miami-va-nuoc-my-1820988.ldo",
-      "date": "Tuesday, 22 December 2026 12:03:28 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": ""
+      "title": "Real Madrid's Bellingham given freedom of Dudley",
+      "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 13:15:24 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
+      "content": "The England star receives the freedom of Dudley at the Black Country Living Museum."
     },
     {
       "id": 18,
-      "title": "Oficial: Neymar renovó con Santos hasta finales de 2027",
-      "link": "https://www.espn.com/futbol/brasil/nota/_/id/17666738/neymar-renovo-santos-finales-de-2027-nuevo-contrato",
-      "date": "Mon, 21 Dec 2026 22:20:03 EST",
-      "source": "ESPN Soccer",
+      "title": "Sao mai 18 tuổi của Liverpool có gì khiến Bayern mê mẩn? - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelNlWUljdzJRbHVrVWRFcHhhQ2ZjQzgzVnNOT1p6Z0RHWGFJWnRvcWN6TnJLWmZydERFenFDNVFacmsxaE9qZUhGY3ZTVXczNHFXZnBYR1NRQVdldjV5WEZuRTRTZE5yMWwtWnE1RmJtQWNJWm0xeVRUYThsbGVMS0J3OUVFWVYyY3VaZ19lcXRJYjNyclRfRV9XQWRHX00tUXJ3TnN0ZW5BaTNCVmFacm1YSVZYNl90ak5J?oc=5",
+      "date": "Tue, 22 Dec 2026 10:38:00 GMT",
+      "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 19,
-      "title": "Messi hé lộ tương lai tại Inter Miami và nước Mỹ",
-      "link": "https://thanhnien.vn/messi-he-lo-tuong-lai-tai-inter-miami-va-nuoc-my-185261222100518629.htm",
-      "date": "Tue, 22 Dec 26 10:13:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/messi-17979080437191243627895-67-485-871-2021-crop-1797908663555726221736.jpg",
-      "content": "Trong cuộc trò chuyện với người bạn thân Carlos Tevez, Messi đã tiết lộ về tương lai tại Inter Miami và kế hoạch sinh sống dài hạn tại nước Mỹ, vì các con của anh thích nghi rất tốt và đang theo học tại đây."
+      "title": "FIFA ra quyết định lịch sử, cầu thủ Việt Nam sẽ được hưởng lợi ra sao?",
+      "link": "https://tuoitre.vn/fifa-ra-quyet-dinh-lich-su-cau-thu-viet-nam-se-duoc-huong-loi-ra-sao-100261221205814087.htm",
+      "date": "12/22/2026 6:13:00 AM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/dinh-bac-17971736031611717863216-32-0-1104-2048-crop-17978608537281060391283.jpg",
+      "content": "Từ ngày 1-1-2027, Liên đoàn Bóng đá thế giới (FIFA) sẽ chính thức triển khai quy chế chuyển nhượng mới, trong đó có điều khoản chưa từng có nhằm đảm bảo quyền lợi tài chính cho các cầu thủ."
     },
     {
       "id": 20,
-      "title": "3 lợi ích và 3 thách thức nếu Barca chiêu mộ Haaland - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOUNabm9acVpfLWZGRGtXb1VsX2l3QXhJcms0NGc1cHlLT2hoYk05aHIwQ25EZXR6VEdHMXZvUEl4V2tRbGt6b19tcFFocTcwT2NmX3dqZ2dIb2FpYWRyQ2paeXZUSi1sekhCYUMzVk1mSmY4aHZUS0U0dEVFN2VqWnpiYnoxazRfNG10VkRvQUZ1XzAzLVBrVG1KUTB3VzJXMEtiMjI4ZUpOYm5O?oc=5",
-      "date": "Tue, 22 Dec 2026 02:45:38 GMT",
+      "title": "FIFA ra quyết định lịch sử, cầu thủ Việt Nam sẽ được hưởng lợi ra sao? - Báo Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUkZMN3pwVFBWOTZ0ZHdZRXg2N2xxdTVta2Fsb3JZOU1rYWdjNjlBU0wyYlowSUpvQ1BBV0RRb1JBMUNxT2pwNUZ0aE9mYWhBWjhpMG05d3VhYnFGODhkaXROTE1FdzA4clpsZUM5Q05VMng2RVJTNmd5MTJoc01xdXRvNzVZQUdqSGFSQWR2SFhQZlBvYkY4VE1FWUMwMkozR3BYS25LdUZWZWJsaDNr?oc=5",
+      "date": "Mon, 21 Dec 2026 23:13:00 GMT",
       "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
@@ -193,30 +193,30 @@
     },
     {
       "id": 22,
-      "title": "Tin nóng bóng đá 21.12: Dấu ấn của tuyển Việt Nam trong năm 2026",
-      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2112-dau-an-cua-tuyen-viet-nam-trong-nam-2026-1820598.ldo",
-      "date": "Monday, 21 December 2026 16:57:52 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
+      "title": "Đội tuyển Việt Nam tăng điểm cao nhất châu Á năm 2026, AFC khen ngợi thành tích hoàn hảo",
+      "link": "https://thanhnien.vn/doi-tuyen-viet-nam-tang-diem-cao-nhat-chau-a-nam-2026-afc-khen-ngoi-thanh-tich-hoan-hao-185261222170815645.htm",
+      "date": "Tue, 22 Dec 26 17:13:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-17979337432482055466824288530363592341489461183749b49d96fc8dca7a5e4431670d3471ea90-1797933763313790890751-366-0-1706-2560-crop-1797933964160119429278.jpg",
+      "content": "Trong bài viết tổng kết bóng đá năm 2026, trang chủ Liên đoàn Bóng đá châu Á (the-AFC) đã dành những đánh giá tích cực cho đội tuyển Việt Nam."
     },
     {
       "id": 23,
-      "title": "FIFA bị phản đối dữ dội khi để Netflix sở hữu bản quyền phát sóng World Cup",
-      "link": "https://tuoitre.vn/fifa-bi-phan-doi-du-doi-khi-de-netflix-so-huu-ban-quyen-phat-song-world-cup-100261222091930074.htm",
-      "date": "12/22/2026 10:27:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/87631260-8c90-4502-bc8d-20aab0c43c80-17979054537541933976560-160-0-1396-2360-crop-1797905494828103853824.jpg",
-      "content": "Thương vụ bản quyền truyền hình World Cup trị giá gần 4 tỉ USD giữa FIFA và Netflix đang vấp phải làn sóng phản đối mạnh mẽ tại Mỹ, đến mức các nghị sĩ nước này phải lên tiếng bảo vệ quyền xem bóng đá miễn phí của người dân."
+      "title": "Xác định kênh phát độc quyền U.17 nữ Việt Nam đấu giải châu Á: Đối đầu 'chị đại' Nhật Bản, Úc",
+      "link": "https://thanhnien.vn/xac-dinh-kenh-phat-doc-quyen-u17-nu-viet-nam-dau-giai-chau-a-doi-dau-chi-dai-nhat-ban-uc-185261222161213594.htm",
+      "date": "Tue, 22 Dec 26 16:32:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/img9436-1797931663751194045792-144-0-1191-2000-crop-17979320235691182005797.jpeg",
+      "content": "AFC vừa tiến hành lễ bốc thăm vòng chung kết U.17 nữ châu Á 2027."
     },
     {
       "id": 24,
-      "title": "Cầu thủ Việt Nam có thể hưởng lợi nếu xuất ngoại nhờ quy định mới của FIFA",
-      "link": "https://laodong.vn/bong-da/cau-thu-viet-nam-co-the-huong-loi-neu-xuat-ngoai-nho-quy-dinh-moi-cua-fifa-1820834.ldo",
-      "date": "Tuesday, 22 December 2026 08:43:10 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
+      "title": "Sếp trọng tài FIFA nói lời cảm ơn đặc biệt VFF, Phó tổng thư ký Phạm Quang Việt lên tiếng",
+      "link": "https://thanhnien.vn/sep-trong-tai-fifa-noi-loi-cam-on-dac-biet-vff-pho-tong-thu-ky-pham-quang-viet-len-tieng-185261222161430759.htm",
+      "date": "Tue, 22 Dec 26 16:22:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/17979249391098672573549130076150g3574426286088963895cabbc7fb4eb46673b2172795bacc63f1-1797930297773-1797930298036398707742-158-0-1205-2000-crop-17979307378281051818818.jpg",
+      "content": "Chiều 22.12, tại trụ sở Liên đoàn Bóng đá Việt Nam (VFF) đã diễn ra lễ khai mạc khóa học trọng tài liên đoàn bóng đá thành viên FIFA năm 2026."
     }
   ]
 }
