@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23 13:51:17 +0700",
-  "total": 25,
+  "updated_at": "2026-12-23 21:33:16 +0700",
+  "total": 23,
   "items": [
     {
       "id": 1,
-      "title": "Chuyển nhượng MU 22/12: Mở cửa bán 3 ngôi sao; Đón Quả bóng vàng giá 120 triệu Euro? - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa1RVT3A2VHR3UHo0RUJzQzI2c3hYWlp1UW5pQWdLRDlpYmVGSndhRTRvdnBqMDNULUYtcDZBNFV1bWwzNVd0cTBKMUpVMGdfVGxjZ2Q5TmdjZEtOa3Q5cEVHNnZTeUFrS3BLUEJEcFA5ZkNTdmNZdVBxU3FoaC0xejVnZ3g3RWhlVjBsTHFGTjNNVi16c291ZGx5d2dGLVlURkJSdFQwYS1IWWtxZjBwU2dKM0ZvLUtBakd2WjJyUXlmZw?oc=5",
-      "date": "Wed, 23 Dec 2026 02:17:10 GMT",
+      "title": "Ba lý do Lewandowski nên là mục tiêu chuyển nhượng hàng đầu của MU - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZC1JYzd2NHFPWmloS2gwc19DbnNyY0NSMmZheURIbGNYMDNTZTcxYjRqSGE5UTc4YzlieWtPUzBfRU85U0plVDVJeGtwSkYzNGs0c0tjNlVDMnhYQkloLXUxcnMxb0RoQ1BMdmc3UE8wdTFUTlBWYWdqdWozQlJRWkhKLUNxMDdJcDJJT2d4anRKWHRlNTVtLVZnQl9pTXpvNWFtZXRaVThQak9GeC1EaVB2RHY?oc=5",
+      "date": "Wed, 23 Dec 2026 12:00:00 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
@@ -22,6 +22,87 @@
     },
     {
       "id": 3,
+      "title": "Quế Ngọc Hải bất ngờ chia tay Đà Nẵng? - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUZNRTV3TjhHM3dBbFU5MkUxNWEwck1zekVFNFBlZTZUWTBMN2xaSFlTRjltaGk4d2hMTXdtRDlFRVFKbFBpWkpLRTdRbFBoeDhGOXlYZXlJTWFDdDRtcWRTWXZaU3hjdS11a29oeUJLVzJyZ0I3UFN0bEg5RTNpOW1uZWppUHBWWjZ5cWttam40OXhIQmhHOUI0aHdQcGx2aFp0Rw?oc=5",
+      "date": "Wed, 23 Dec 2026 10:46:35 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 4,
+      "title": "Tuyển Việt Nam chạy đua trước thềm phân loại hạt giống vòng loại World Cup 2030",
+      "link": "https://laodong.vn/bong-da/tuyen-viet-nam-chay-dua-truoc-them-phan-loai-hat-giong-vong-loai-world-cup-2030-1821690.ldo",
+      "date": "Wednesday, 23 December 2026 16:27:11 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 5,
+      "title": "CHÍNH THỨC: Arsenal ký hợp đồng với nhà vô địch bất bại ở châu Âu - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVoycFFJS2pnMEwwZ1gxWU1UVFJOSk1PUnhPSEZqYk9sRlJlVFhtWXhxc2RzbWlvQmJCMmk1TTc4cmdDUDBHTkEwN3NjelpOY19ySS1MVmJ1Y2ZPa21CUXFndzU2Z3A1YTZUWU9DQ1otN09EZG5EeFNOR3RCRnFscEpxcXZ1SS1zWm1aZzZUSHVkMjVReDRZMFROc0YteXgtV1JpVkZYWGNuc2tBVmZr?oc=5",
+      "date": "Wed, 23 Dec 2026 13:06:41 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 6,
+      "title": "Barcelona chốt giá bán ngôi sao chạy cánh Tây Ban Nha cho MU - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkNwdjlQcVl4LVFFYmtRVHE4dkRqTnM4S3ZGTmRLZ1hsV1Jqa2x1TnViVEU5Tm5kUE0zU2xiX2p6cTVBMGdLQU5wbGJjSkt0UktvTTNoN0RmX2JIamd5UTBIbFRYY0RjWF95TnBnd3hCX0pSRHJOdFFhWFFwdzBGVENDX1Ixd09ibVh0Q2FrMmRMRHNtOTQ3S2F0dE9NUnhXakZCZ182Zm5PZw?oc=5",
+      "date": "Wed, 23 Dec 2026 12:24:48 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 7,
+      "title": "Chuyển nhượng MU 22/12: Mở cửa bán 3 ngôi sao; Đón Quả bóng vàng giá 120 triệu Euro? - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa1RVT3A2VHR3UHo0RUJzQzI2c3hYWlp1UW5pQWdLRDlpYmVGSndhRTRvdnBqMDNULUYtcDZBNFV1bWwzNVd0cTBKMUpVMGdfVGxjZ2Q5TmdjZEtOa3Q5cEVHNnZTeUFrS3BLUEJEcFA5ZkNTdmNZdVBxU3FoaC0xejVnZ3g3RWhlVjBsTHFGTjNNVi16c291ZGx5d2dGLVlURkJSdFQwYS1IWWtxZjBwU2dKM0ZvLUtBakd2WjJyUXlmZw?oc=5",
+      "date": "Wed, 23 Dec 2026 02:17:10 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 8,
+      "title": "Tuyển thủ Việt Nam dành lời chúc đặc biệt cho TNSV THACO CUP 2027",
+      "link": "https://thanhnien.vn/tuyen-thu-viet-nam-danh-loi-chuc-dac-biet-cho-tnsv-thaco-cup-2027-185261223194048706.htm",
+      "date": "Wed, 23 Dec 26 20:12:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-17810630625212202918523021556665g892560396688089573352b105d8ed89187fe9140a3bb498c50b-17980292654731779003862-44-0-1244-1920-crop-17980295582432054848833.jpg",
+      "content": "Trước thềm vòng loại giải bóng đá Thanh Niên sinh viên Việt Nam lần V - năm 2027 Cúp THACO (TNSV THACO CUP 2027), tuyển thủ Võ Hoàng Minh Khoa đã gửi những chia sẻ và lời chúc đến các cầu thủ sinh viên trên cả nước."
+    },
+    {
+      "id": 9,
+      "title": "Có gì mới ở Giải bóng đá Thanh Niên sinh viên Việt Nam 2027?",
+      "link": "https://tuoitre.vn/co-gi-moi-o-giai-bong-da-thanh-nien-sinh-vien-viet-nam-2027-100261223155926569.htm",
+      "date": "12/23/2026 6:27:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/gioi-thieu-ao-dau-va-bong-thi-dau-17980189278171075728466-147-101-1413-2520-crop-17980247717801760699044.jpg",
+      "content": "Giải bóng đá Thanh Niên sinh viên Việt Nam lần V - 2027 cúp THACO có 2 nét mới hứa hẹn đem đến những trận tranh tài hấp dẫn."
+    },
+    {
+      "id": 10,
+      "title": "65 đội tranh vé dự vòng chung kết giải Thanh Niên sinh viên Việt Nam 2027",
+      "link": "https://laodong.vn/the-thao/65-doi-tranh-ve-du-vong-chung-ket-giai-thanh-nien-sinh-vien-viet-nam-2027-1821801.ldo",
+      "date": "Wednesday, 23 December 2026 18:12:22 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 11,
+      "title": "AFC ấn định thời gian bốc thăm vòng loại World Cup 2030: Việt Nam không được để tụt hạng FIFA",
+      "link": "https://thanhnien.vn/afc-an-dinh-thoi-gian-boc-tham-vong-loai-world-cup-2030-viet-nam-khong-duoc-de-tut-hang-fifa-185261223125837296.htm",
+      "date": "Wed, 23 Dec 26 13:07:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/hlv-kim-sang-sik-1787448737237819050319-274-530-1078-2066-crop-17980054739091898779708.jpg",
+      "content": "Ngày 23.12, Liên đoàn Bóng đá châu Á (AFC) chính thức ấn định thời gian diễn ra lễ bốc thăm vòng loại World Cup 2030, với 2 lần tổ chức. Vòng loại hai có đội tuyển Việt Nam."
+    },
+    {
+      "id": 12,
       "title": "HLV Pochettino nhận cú sốc, 3 ngôi sao từ chối đến M.U vì lương thấp: Chưa biết sẽ mua ai",
       "link": "https://thanhnien.vn/hlv-pochettino-nhan-cu-soc-3-ngoi-sao-tu-choi-den-mu-vi-luong-thap-chua-biet-mua-ai-185261223090409567.htm",
       "date": "Wed, 23 Dec 26 09:33:00 +0700",
@@ -30,7 +111,16 @@
       "content": "Sau Richarlison (đã chuyển đến Trabzonspor), HLV Pochettino vừa nhận thêm cú sốc khi các tiền đạo Ivan Toney và Ollie Watkins đều từ chối gia nhập M.U. 'Quỷ đỏ' thành Manchester phải mua sắm ngay tháng 1 tới đây."
     },
     {
-      "id": 4,
+      "id": 13,
+      "title": "\"Neymar mới\" xuất hiện tại Premier League",
+      "link": "https://laodong.vn/bong-da-quoc-te/neymar-moi-xuat-hien-tai-premier-league-1821543.ldo",
+      "date": "Wednesday, 23 December 2026 13:46:09 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 14,
       "title": "CHÍNH THỨC: FIFA báo tin cực vui cho cầu thủ Việt Nam về việc xuất ngoại - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnlEbURUaEVVR0d1bHQ4X3BRVjg0NTdJeDQ1UUhMMjBpV1I0NWpOZDNWY2lVTWVLdjlLRnBxbzJPcXEwdkZtLThYLS1UenEtSlZMTkdqdjI3eV9fX1VxSlhBQ0h3dlljbGF4NFdZWkh3dUc0TmxuS3I3MEFqWk5odmRzQlRMTTBVY0dLNEMxNkstUXhIVVRlcGtEZjFXV0FqS2JwTTMzMVBQbk5VekJCTnQ3d3dmRzg?oc=5",
       "date": "Tue, 22 Dec 2026 20:49:33 GMT",
@@ -39,97 +129,70 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 5,
-      "title": "Arteta nhắm bom tấn 100 triệu Bảng, nhà vô địch World Cup nguy cơ bật bãi - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVphMlk2d3VuTDVkQUhPWWUtSU0wTmlEc0ZUeUhmLWt6Q1NvV3huQU4xajFPNzIzbkR6Z2JIdVJ6OTFFd3FJZ0R5ajl1RUk5Wk9rb2lXTTlyNXRqZWRianU5YkNJSVkyM2xqOHdNbHdtdnBmbmNxa1lBczlMcWxUazNMWUc5dE55OGhrQmM3MVV6dE5CUktSdXp0X3ByOXl4WXMtYkxrM2hnaEdNQ0hhMm8tYk9SZw?oc=5",
-      "date": "Wed, 23 Dec 2026 03:21:47 GMT",
+      "id": 15,
+      "title": "Tiền đạo tuyển Indonesia lọt vào tầm ngắm của CLB Ligue 1 - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWwzc0NVTjRraV9rbHZZTFlGYUxwZXZfM095b25GZjBEaDkzOG11RGxmZ1F1S01GRXJpUGp6UnpPSnN6akZZbURBdVEyMWh1Q3NISFFkZURaVUJRWWVWVVZNMEFhdklxd2JwaEFfUWhVRjBSVXRZOVFLbURROG5LMVdPcnVFcTBDRkZkTG50VHJUWEdUMHZRLTRKLTluSjV6WVIxdzRRRURBY2VaQmxkVtIBtgFBVV95cUxPNjFWQ3YtSmEwSV8wNnNlNWM0Sm05MVFucndsT25tQmtSYndnWVVXQ3owYVVmOTlrQXdTYjVtU2hzYUZSYjBjaTJOS0E3cWhHVW1IZ3NEbnlORlVWQmJXcFdxdFNWMUhJYVRqSGZ0WjA2TzNYOG9aZUh5UVcxZ1U5V1FyMGJlTnlJdlNCVHFwWExmZjVKMU01bGhXeEtDV01YWmgyU0oxN0JSSnVvajl1TzIyYzJvUQ?oc=5",
+      "date": "Wed, 23 Dec 2026 12:54:40 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 6,
-      "title": "Đình Bắc không có đối thủ ở cuộc đua Quả bóng Vàng Việt Nam 2026",
-      "link": "https://laodong.vn/bong-da/dinh-bac-khong-co-doi-thu-o-cuoc-dua-qua-bong-vang-viet-nam-2026-1821424.ldo",
-      "date": "Wednesday, 23 December 2026 10:07:15 +07:00",
+      "id": 16,
+      "title": "Những vụ chuyển nhượng đình đám sau World Cup 2026 - Znews",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHRURWhtZWxNT3R0Rm9IQjBWOE5ra0RkU0wtUjM5UjVrbENaYlp1eWQ0ZlVpZm5ETUJtSWZYNEFpX1dhWmxUOHFxWWxpcmc1RDVEV3JBODVVN0NlN0hlQVhQSTJITEpoUEpUV1l4NVV2VUFDMllkalRWTFZGNzNkX2NlTU9aSU5jd1RYUw?oc=5",
+      "date": "Wed, 23 Dec 2026 10:26:59 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 17,
+      "title": "U23 nữ Việt Nam hoàn thiện chiến thuật, chuẩn bị đấu U18 Quảng Châu",
+      "link": "https://laodong.vn/the-thao/u23-nu-viet-nam-hoan-thien-chien-thuat-chuan-bi-dau-u18-quang-chau-1821752.ldo",
+      "date": "Wednesday, 23 December 2026 17:04:26 +07:00",
       "source": "Lao Dong",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
     },
     {
-      "id": 7,
-      "title": "Tin chuyển nhượng 23/12: MU từ chối sát thủ 62 triệu Bảng; Arsenal chọn bom tấn 100 triệu Euro - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVWlCN056bjhvQ1FLOE42M2xRWmRKV0x6NU5BMVFQZEwzdG1lNk1waU01X1hyWUtNZmM0TUIwS2RseEFFX2R5TTRDWGpNQ1lLSG9hMHdfUUcyN0h0S2hBXzZ2Wm9JbElmUWM0a1RWNTVHQmtQVGpFbnlnRFVzVVFVcnNSdW1wamlHdkxuUnpJV3NmNFJpQlA1YUlia0pHcXpMeGxQbHM5Sk1NUm1tdWx4andtZDk5bmU1ME9ZdEk0X0U1TEtLemJxcktRZFBCM25y?oc=5",
-      "date": "Wed, 23 Dec 2026 02:41:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "id": 18,
+      "title": "Tổng thư ký VFF: Bóng đá sinh viên rất quan trọng giúp bóng đá Việt Nam phát triển bền vững",
+      "link": "https://thanhnien.vn/tong-thu-ky-vff-bong-da-sinh-vien-rat-quan-trong-giup-bong-da-viet-nam-phat-trien-ben-vung-185261223145226949.htm",
+      "date": "Wed, 23 Dec 26 16:15:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-online-1798015117393678360681-0-424-1061-2450-crop-1798015229954131463984.jpg",
+      "content": "Phát biểu tại lễ công bố và bốc thăm xếp lịch thi đấu vòng loại giải bóng đá Thanh Niên sinh viên Việt Nam lần V - 2027 cúp THACO (TNSV THACO Cup 2027) chiều 23.12, Tổng thư ký Liên đoàn Bóng đá Việt Nam (VFF), đồng Trưởng BTC giải Nguyễn Văn Phú khẳng định, bóng đá học đường, trong đó có bóng đá sinh viên, là bộ phận quan trọng trong chiến lược phát triển bóng đá bền vững."
     },
     {
-      "id": 8,
-      "title": "Chuyển nhượng giữa mùa ở V-League: cứu cánh cho ông lớn lẫn đội đua trụ hạng",
-      "link": "https://tuoitre.vn/chuyen-nhuong-giua-mua-o-v-league-cuu-canh-cho-ong-lon-lan-doi-dua-tru-hang-100261222164445604.htm",
-      "date": "12/23/2026 8:00:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/85739865433487518053268474751844009959753971n-17979521382901506508865-253-0-756-960-crop-179799057762762955303.jpeg",
-      "content": "Thi đấu không tốt ở lượt đi, giai đoạn chuyển nhượng giữa mùa ở V-League 2026-2027 chính là cứu cánh cho cả ông lớn lẫn đội đua trụ hạng."
-    },
-    {
-      "id": 9,
-      "title": "Chuyển nhượng giữa mùa ở V-League: cứu cánh cho ông lớn lẫn đội đua trụ hạng - Báo Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGNRTFRJbGMyVzBjRmdhNGFpVHE2SkkwSG5OTTVIZDd6b2w0UnUxbC10OElNZnJiSnM5aXJWUUZmZm1GX2daYUZHMGtuRVNESEk0cW9fdkNIbDk2LTdBT2xCUXk2LUN4S0pvaFMyMFJiSnR4dmgwd2lIT0hCNVFtUEY2R0tqczZraDFPdEdHMGhYR3pqalBlWHB3aDFWUUpzV19mc1ZqbWVGQl8tRTQ4bENYVHZJOWJh?oc=5",
-      "date": "Wed, 23 Dec 2026 01:00:00 GMT",
-      "source": "Google News VN",
+      "id": 19,
+      "title": "Đầu Khương Duy và tuyển cờ vua Việt Nam dự Giải vô địch cờ nhanh và cờ chớp thế giới",
+      "link": "https://laodong.vn/the-thao/dau-khuong-duy-va-tuyen-co-vua-viet-nam-du-giai-vo-dich-co-nhanh-va-co-chop-the-gioi-1821613.ldo",
+      "date": "Wednesday, 23 December 2026 14:46:51 +07:00",
+      "source": "Lao Dong",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
     },
     {
-      "id": 10,
-      "title": "10 ngôi sao Ngoại hạng Anh có thể chuyển CLB trong tháng 1 - bongda.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdlB4OHVxUVhOeDZhWGF5Z0JoSFhhMDNTMEc5MWZCXzh3VXZ3SEVxZzJHYnBoaWo3dldmMW5CV204a3JZZ21GUU5sQzlGdk9uZW1Nd1VRWTdTQmxxS2J4MEttdi1nQzJWY2hNQkQ4MmFhQ2R3YlZRYTNFM1VCSGFLOXdzWGthczcyS2lzN0k5QW5MVGRXU285LQ?oc=5",
-      "date": "Wed, 23 Dec 2026 04:31:15 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 11,
-      "title": "Paredes vượt Messi giành giải VĐV hay nhất Argentina 2026",
-      "link": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
-      "date": "Wed, 23 Dec 2026 10:59:02 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/23/4b9d262175994ddca52138181e48ff-2242-5972-1797997045.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=WwE8uBIv6mo4Kg4IxSEI6A",
-      "content": "Leandro Paredes cùng nhận giải Cầu thủ bóng đá hay nhất với Lionel Messi, nhưng độc chiếm Olimpia Vàng – giải thưởng dành cho VĐV Argentina xuất sắc của năm, sau mùa giải bội thu cùng Boca Juniors và á quân World Cup 2026."
-    },
-    {
-      "id": 12,
-      "title": "Messi và Inter Miami sớm gây sốt ngay vòng 1 CONCACAF Champions Cup: Đối thủ mong thu bộn tiền",
-      "link": "https://thanhnien.vn/messi-va-inter-miami-som-gay-sot-ngay-vong-1-concacaf-champions-cup-doi-thu-mong-thu-bon-tien-185261223103300641.htm",
-      "date": "Wed, 23 Dec 26 10:58:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/messi-1797382571671375180904-175-391-979-1927-crop-17979966702371132414413.jpg",
-      "content": "CLB Cartagines của Costa Rica phải đổi sang sân mới có sức chứa lớn hơn (khoảng 42.000 chỗ ngồi) để tiếp đón Messi và Inter Miami tại vòng 1 CONCACAF Champions Cup 2027, ngay sau lễ bốc thăm ngày 23.12."
-    },
-    {
-      "id": 13,
-      "title": "Vinicius: Rất tệ khi tôi bị chế giễu là khỉ",
-      "link": "https://tuoitre.vn/vinicius-rat-te-khi-toi-bi-che-gieu-la-khi-100261223100205543.htm",
-      "date": "12/23/2026 10:22:00 AM",
+      "id": 20,
+      "title": "Ngôi sao bóng bàn Trung Quốc nhận án phạt nặng khó tin vì hành vi đập vợt",
+      "link": "https://tuoitre.vn/ngoi-sao-bong-ban-trung-quoc-nhan-an-phat-nang-kho-tin-vi-hanh-vi-dap-vot-100261223141202578.htm",
+      "date": "12/23/2026 2:26:00 PM",
       "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/vinicius11zon-1797994659302569012521-88-0-607-992-crop-17979947891851244474876.jpg",
-      "content": "Mới đây, Vinicius trải lòng về những tổn thương vì nạn phân biệt chủng tộc. Đồng thời, tiền đạo Real Madrid thừa nhận đang trải qua giai đoạn khó khăn nhất trong sự nghiệp tại Real Madrid."
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/vyypgppqaceqtc5ceoh7mqgsxjfga6u-ngzzbwkndnmohbs2q4ynennn4udj8-en7lti-1qakeycutwfgvpeuvn7iwgswksqrdyinxjpvduzqc-xe-d-1798009-0-0-1072-2048-crop-17980096482821818989837.jpg",
+      "content": "Tay vợt từng khoác áo đội tuyển bóng bàn Trung Quốc - Chu Vũ (Zhou Yu) bị cấm thi đấu 1 năm vì hành vi phi thể thao trong trận đấu tại giải vô địch quốc gia."
     },
     {
-      "id": 14,
-      "title": "Vì sao SEA Games có thể bỏ cả những môn Olympic?",
-      "link": "https://vnexpress.net/vi-sao-sea-games-co-the-bo-ca-nhung-mon-olympic-5159177.html",
-      "date": "Wed, 23 Dec 2026 10:13:23 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/23/va-t-1797993755.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9PO0PiTJCjxpJxgwIkj01g",
-      "content": "Vật mang về 10 HC vàng cho Việt Nam tại SEA Games 2025, nhưng sẽ vắng mặt ở kỳ đại hội tại Malaysia, cùng hai môn Olympic khác là rowing và canoeing."
+      "id": 21,
+      "title": "Thomas Muller nối gót Messi sở hữu bộ 3 chức vô địch ít người có",
+      "link": "https://tuoitre.vn/thomas-muller-noi-got-messi-so-huu-bo-3-chuc-vo-dich-it-nguoi-co-100261220091416258.htm",
+      "date": "12/23/2026 3:54:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/20/ap26353218260385-17977324004281874277676-36-0-1376-2560-crop-1797732420117203640863.jpg",
+      "content": "Một năm sau khi thua Inter Miami của Lionel Messi ở chung kết MLS Cup, Thomas Muller trở thành cầu thủ thứ ba trong lịch sử vô địch cả World Cup, Champions League và MLS Cup."
     },
     {
-      "id": 15,
+      "id": 22,
       "title": "Chuyển nhượng MU 23/12: Ngã ngửa vụ Osimhen; Mourinho chặn đường đón sao Real - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVRadzk4UHVQdWUtSVByOWRueDZKRVZvMHdRdFNKRzJMaVdycUtXOVNPb09KRW1NNWJ0d1Z3T3FkUTVTYmxCQ0ExTkkzT1BZMGlFMTNZc1pCTkxTb2UtOGJlX0lFZnZ0LW5yZ01RZlQtV1NuMVlKb3hPNlZIeTlJV0F5eVh4ODdNeGI0UkFnYjVoZk1vVDJnenI5M2JVTkNzM0pCOWpkSkRneHhza0NOQmJjZ2NNYnQyTlE?oc=5",
       "date": "Wed, 23 Dec 2026 01:46:00 GMT",
@@ -138,94 +201,13 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 16,
-      "title": "Bảng xếp hạng V-League mới nhất: Ninh Bình vươn lên tốp 3, Thể Công Viettel và Đồng Nai chìm rất sâu",
-      "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-ninh-binh-vuon-len-top-3-the-cong-viettel-va-dong-nai-chim-rat-sau-185261222201045154.htm",
-      "date": "Tue, 22 Dec 26 20:21:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/ngoc-my-nbfc-vs-tcvt-minh-tu1-179794447706628536635-247-0-1587-2560-crop-1797944740027512330832.jpg",
-      "content": "Vòng 13 đã khép lại bằng thất bại nghiệt ngã khiến Thể Công Viettel chìm sâu vào khủng hoảng, trong khi CLB Ninh Bình trở lại tốp 3 và cuộc đua vô địch V-League 2026 - 2027."
-    },
-    {
-      "id": 17,
-      "title": "Xabi Alonso phải giúp Chelsea trở lại Champions League bằng mọi giá",
-      "link": "https://laodong.vn/bong-da-quoc-te/xabi-alonso-phai-giup-chelsea-tro-lai-champions-league-bang-moi-gia-1821425.ldo",
-      "date": "Wednesday, 23 December 2026 09:54:22 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
-      "content": ""
-    },
-    {
-      "id": 18,
-      "title": "Việt Nam trở thành điểm đến hấp dẫn với nhiều cầu thủ ngoại",
-      "link": "https://laodong.vn/the-thao/viet-nam-tro-thanh-diem-den-hap-dan-voi-nhieu-cau-thu-ngoai-1821396.ldo",
-      "date": "Wednesday, 23 December 2026 09:24:43 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 19,
-      "title": "Bundesliga: Tin chuyển nhượng: 9 CLB để mắt Min-jae Kim, Bayern kiên quyết không bán và tính gia hạn - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85VEtKd2pDSV8wbkNVQUxjYVZfNVplWnNiWWpVMS0xZGkxc0NxVzJpeHVLVlUzSG8tbFl2blItUXVhVXlPeF9RbDZvTGlvZXR3d0pxRTFSVQ?oc=5",
-      "date": "Tue, 22 Dec 2026 23:46:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 20,
-      "title": "Tin nóng bóng đá 22.12: Messi hé lộ tương lại tại Mỹ",
-      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2212-messi-he-lo-tuong-lai-tai-my-1821182.ldo",
-      "date": "Tuesday, 22 December 2026 18:30:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": ""
-    },
-    {
-      "id": 21,
-      "title": "U17 nữ Việt Nam gặp khó trong giấc mơ World Cup",
-      "link": "https://tuoitre.vn/u17-nu-viet-nam-gap-kho-trong-giac-mo-world-cup-100261222172135716.htm",
-      "date": "12/22/2026 5:38:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/u17-nu-viet-nam-an-mung-1-17917236660641778543470-161-139-1053-1843-crop-17979359915511498455996.jpg",
-      "content": "Nằm ở bảng đấu khá nặng tại Giải U17 nữ châu Á 2027, đội tuyển U17 nữ Việt Nam càng thêm khó cho giấc mơ giành vé dự World Cup."
-    },
-    {
-      "id": 22,
-      "title": "Enzo Fernandez dẫn đầu dàn sao Argentina đắt giá nhất thế giới - Tạp chí Bóng đá",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa3Jub2FKSTFMNFNySGZZT2FNdmlKbkIwUVU4RUwwM1N6ZjRTWXFuOGZfSkkyM2hNNnltX1F4YmN6QjBMSGxJRUtDZnpibzZOMTFtVXZ2dEk0ODBmUjZSQWh4OWRkZkFKT0Z6UmxXY2VsTEpiNWRCSzUtOEJsblN6WFVkZzZ4Z09JVUh0X3paZ21tOVNUVUJsdVBPQkt5QVVLOXV6TVhwRUlVRUVCVjUzb29xYlRhVUFh?oc=5",
-      "date": "Wed, 23 Dec 2026 01:53:11 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 23,
-      "title": "Vụ án mạng siêu sao Maradona: Tuyên 3 bác sĩ tội giết người, tòa nhận định 'cái chết có thể tránh'",
-      "link": "https://tuoitre.vn/vu-an-mang-sieu-sao-maradona-tuyen-3-bac-si-toi-giet-nguoi-toa-nhan-dinh-cai-chet-co-the-tranh-100261222221417199.htm",
-      "date": "12/23/2026 7:12:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/luque-maradona-1797952292719710344217-15-0-417-768-crop-17979523092191850697993.jpg",
-      "content": "Hơn 6 năm sau cái chết gây chấn động làng bóng đá thế giới của Diego Maradona, tòa án ở Argentina đã tuyên án 6 thành viên trong đội ngũ y tế chăm sóc huyền thoại bóng đá này những ngày cuối đời."
-    },
-    {
-      "id": 24,
-      "title": "Jude Bellingham ra điều kiện ký mới với Real Madrid, không phải tiền - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHNZcmw1ZFZYQWY5V2ZmOThUdkRUT3FxUElYeUd4X3FQd1hxaEpwdDN2UmFiSXl1Q1FVVW9YU0tfRGtZMXdXMDUzZDlrTmR2alJqRTJHNEh0aUVubEtBVjNIZVgzREczV2ZwNWZ0T1p1YVZIVW5mdlQ3S0hneTF4VnMwVEZjQXItaDlYVkc4dFVQQmF2YVlMeXhVa2tmOTA?oc=5",
-      "date": "Wed, 23 Dec 2026 00:02:00 GMT",
-      "source": "Google News VN",
+      "title": "Michigan football Transfer Portal tracker: Who's leaving the Wolverines after the 2026 season - 247Sports",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2lrYVJfV3JFc09XdnFVTkY3VWswVWVXOUhqcEFId19uZG1CRnk4V2JGelk5V2VwQTIxTWpmbXltMTZleGJDYUVNUFBKbHhodTlhSzY1MGxERENvRVBYQVZEUTNJb016SXEzU3VOZl9NajVjOHoybjhjZkhqaEdBOTd0amtaM3dRUjNEM3ZCZE9vV1d0M25naXBQSjVJeG1CTFhLRko5UGVXVTQ0R210OXo0NkpSNE9kcDZSLUotZnJfUURLWDN2alJZcFdQRDU5T0xHMktQUmp6MmNEQS1pLXhhQ3NUNjBWZEhuUnlR?oc=5",
+      "date": "Wed, 23 Dec 2026 12:08:13 GMT",
+      "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 25,
-      "title": "Johan Manzambi là một trong những cầu thủ đáng xem nhất Premier League",
-      "link": "https://laodong.vn/bong-da-quoc-te/johan-manzambi-la-mot-trong-nhung-cau-thu-dang-xem-nhat-premier-league-1821369.ldo",
-      "date": "Wednesday, 23 December 2026 08:58:06 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
     }
   ]
 }
