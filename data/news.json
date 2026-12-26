@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-26 17:49:01 +0700",
-  "total": 24,
+  "updated_at": "2026-12-26 23:44:27 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
+      "title": "Bom tấn Erling Haaland sẽ tiêu tốn của Barca 310 triệu Euro - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHBEcjNSa29FckxDeHlDX0NTOHNuNkJpUjFta3NQNjlmTThDRlpTSjdQcDZISVBxREp4a3pLeU1vT2ItNl9wRk1kVEdWcklfWWdmcFF1Z2tOdFktN19kTzhJaWVUVGRpdlJXLW4xdHc4T1I1U0ZYREw5Z0R2S2oyRXFLRjRQX0NnZW1RS1NqUUFmRGJmR2lmRnlBNFl3OTJzMHVHUg?oc=5",
+      "date": "Sat, 26 Dec 2026 11:02:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 2,
       "title": "Cầu thủ gốc Việt đắt giá nhất thế giới bất ngờ về Việt Nam đá 'phủi'",
       "link": "https://tuoitre.vn/cau-thu-goc-viet-dat-gia-nhat-the-gioi-bat-ngo-ve-viet-nam-da-phui-100261226123531738.htm",
       "date": "12/26/2026 1:03:00 PM",
       "source": "Tuoi Tre",
       "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/95808574215345405420721462211926471367673945n-179826281719431371507-707-222-1270-1298-crop-17982631602121233079340.jpg",
       "content": "Tiền vệ Ibrahim Maza, cầu thủ gốc Việt đắt giá nhất thế giới, trở về Việt Nam tham gia đá bóng phong trào. Hình ảnh của anh lan truyền mạnh mẽ trên mạng xã hội."
-    },
-    {
-      "id": 2,
-      "title": "Mourinho gật đầu, Real ra quyết định cực sốc với ngôi sao 97 bàn thắng - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1dpZXFiZEtkdGduZDFiUmp2akp2VzFHT1E5TjhPX1RIcVYycUVOTnZBVzhocHJEMkszV3VSbWhnMGpFNUFHVHZsUkVTSXFWLUJwOWU2ZjY1OVdSN3prSDg3Y2hxeG1uRGtJT0Iyblprb0xMb0k3c2dVVVIySl9fWk5uaFk1U0kxVzRKVWRoZ2l3eEoyRFRoZGdlcVk2cXF4RUlRMnZLRmpxdGNBY09rLUJR?oc=5",
-      "date": "Sat, 26 Dec 2026 07:01:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 3,
@@ -40,6 +40,15 @@
     },
     {
       "id": 5,
+      "title": "Mourinho gật đầu, Real ra quyết định cực sốc với ngôi sao 97 bàn thắng - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1dpZXFiZEtkdGduZDFiUmp2akp2VzFHT1E5TjhPX1RIcVYycUVOTnZBVzhocHJEMkszV3VSbWhnMGpFNUFHVHZsUkVTSXFWLUJwOWU2ZjY1OVdSN3prSDg3Y2hxeG1uRGtJT0Iyblprb0xMb0k3c2dVVVIySl9fWk5uaFk1U0kxVzRKVWRoZ2l3eEoyRFRoZGdlcVk2cXF4RUlRMnZLRmpxdGNBY09rLUJR?oc=5",
+      "date": "Sat, 26 Dec 2026 07:01:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 6,
       "title": "Đội tuyển Việt Nam đá vòng loại World Cup trên sân Mỹ Đình hay sân Việt Trì?",
       "link": "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-tren-san-my-dinh-moi-doi-ten-hay-san-viet-tri-185261226130458529.htm",
       "date": "Sat, 26 Dec 26 13:11:00 +0700",
@@ -48,7 +57,7 @@
       "content": "Đội tuyển Việt Nam sẽ bước vào chiến dịch vòng loại World Cup 2030 vào năm sau, với 6 trận trong khuôn khổ vòng loại thứ hai."
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Đội tuyển Việt Nam phải thận trọng cao độ, không để mất lợi thế ở vòng loại World Cup",
       "link": "https://thanhnien.vn/doi-tuyen-viet-nam-phai-than-trong-cao-do-khong-de-mat-loi-the-o-vong-loai-world-cup-185261225025503275.htm",
       "date": "Sat, 26 Dec 26 12:56:00 +0700",
@@ -57,52 +66,7 @@
       "content": "Đội tuyển Việt Nam đang thuộc nhóm hạt giống số 2, trước lễ bốc thăm vòng loại thứ 2 World Cup 2030 khu vực châu Á. Nhưng vị trí này chưa chắc chắn, nếu đội tuyển Việt Nam thi đấu không tốt ngay đầu năm sau."
     },
     {
-      "id": 7,
-      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?",
-      "link": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "date": "Sat, 26 Dec 2026 04:06:42 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
       "id": 8,
-      "title": "Arsenal đối đầu PSG ở thương vụ chiêu mộ Vinicius - bongda.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1FERGQwR0cxMU9uOHdLUF96TUtvM1liaGZFaDI2U29sX09JaDVFcC0ydmxOZWpxOTA4dmQzZ2hjRjdiaWYxdmUwV3hhUXczQ1ctczlzU0FoTi1qUm5ra2ZHVUIyZklzTkxJRXg2SlpjQmtRd0VDTnQ0SVQzWkdpYklVaG1zVUdqNUVURg?oc=5",
-      "date": "Sat, 26 Dec 2026 08:43:42 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 9,
-      "title": "The Premier League has a transfer market bubble ... and it's going to pop",
-      "link": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
-      "date": "Sat, 26 Dec 2026 03:40:20 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 10,
-      "title": "January transfer needs for all 20 Premier League teams",
-      "link": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "date": "Sat, 26 Dec 2026 03:40:20 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 11,
-      "title": "Ibrahim Maza trở về Việt Nam đá bóng phủi",
-      "link": "https://laodong.vn/the-thao/ibrahim-maza-tro-ve-viet-nam-da-bong-phui-1823237.ldo",
-      "date": "Saturday, 26 December 2026 15:36:38 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 12,
       "title": "Đội tuyển Việt Nam phải giữ được tốp 100 FIFA trước lễ bốc thăm World Cup 2030: VFF 'đau đầu'",
       "link": "https://thanhnien.vn/doi-tuyen-viet-nam-phai-giu-duoc-top-100-fifa-truoc-le-boc-tham-world-cup-2030-vff-dau-dau-185261226083718788.htm",
       "date": "Sat, 26 Dec 26 08:46:00 +0700",
@@ -111,16 +75,16 @@
       "content": "Đội tuyển Việt Nam thi đấu từ vòng loại hai World Cup 2030 khu vực châu Á. Để tăng cơ hội đi tiếp, thầy trò HLV Kim Sang-sik cần đảm bảo nằm nhóm hạt giống số 2 trước lễ bốc thăm vào ngày 11.5.2027."
     },
     {
-      "id": 13,
-      "title": "Vì sao bóng đá bất lợi với cầu thủ sinh tháng 12?",
-      "link": "https://vnexpress.net/vi-sao-bong-da-bat-loi-voi-cau-thu-sinh-thang-12-5160431.html",
-      "date": "Sat, 26 Dec 2026 14:26:58 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/26/barca-1798252053-2595-1798253197.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=hAXQtIuBbNNtyT66YKUEIg",
-      "content": "Trong năm giải VĐQG hàng đầu châu Âu, số cầu thủ sinh tháng 1 nhiều hơn 85% so với tháng 12, cho thấy nguy cơ các học viện bỏ sót tài năng."
+      "id": 9,
+      "title": "Arsenal đối đầu PSG ở thương vụ chiêu mộ Vinicius - bongda.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1FERGQwR0cxMU9uOHdLUF96TUtvM1liaGZFaDI2U29sX09JaDVFcC0ydmxOZWpxOTA4dmQzZ2hjRjdiaWYxdmUwV3hhUXczQ1ctczlzU0FoTi1qUm5ra2ZHVUIyZklzTkxJRXg2SlpjQmtRd0VDTnQ0SVQzWkdpYklVaG1zVUdqNUVURg?oc=5",
+      "date": "Sat, 26 Dec 2026 08:43:42 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 14,
+      "id": 10,
       "title": "Bảng xếp hạng V-League mới nhất: Nam Định vô địch lượt đi, CLB CAHN ngậm ngùi tốp 2, HAGL thoát đáy",
       "link": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-vo-dich-luot-di-clb-cahn-ngam-ngui-top-2-hagl-thoat-day-185261225211647875.htm",
       "date": "Fri, 25 Dec 26 21:43:00 +0700",
@@ -129,91 +93,109 @@
       "content": "CLB Bắc Ninh dù thua vẫn chơi quật khởi đã ngáng chân khiến CLB CAHN hụt mất cơ hội đoạt ngôi đầu từ CLB Nam Định, nhìn đội bóng thành Nam trở thành nhà vô địch lượt đi V-League 2026 - 2027."
     },
     {
-      "id": 15,
-      "title": "Nhận định bóng đá Everton vs Sunderland tại Premier League",
-      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-everton-vs-sunderland-tai-premier-league-1823202.ldo",
-      "date": "Saturday, 26 December 2026 16:29:15 +07:00",
-      "source": "Lao Dong",
+      "id": 11,
+      "title": "La Liga: VI: Villarreal gửi lời đề nghị đáng kể cho Ilyes Hamache, đạt thỏa thuận cá nhân về nguyên tắc - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqRWxYdl9HN1Z4TWFIalpHTGFRYVg4Q245aWtFaG5aVUoyaVZkT1R1Rnlxa2pqU3hKRzVkVkstVEdSUmRmWTdteG1ZT3ZDd2FRbHVBZHZ6bw?oc=5",
+      "date": "Sat, 26 Dec 2026 12:38:00 GMT",
+      "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 16,
-      "title": "Fewer stars, lots of mediocrity: Is the English Premier League still the best around?",
-      "link": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
-      "date": "Sat, 26 Dec 2026 03:40:15 EST",
-      "source": "ESPN Soccer",
+      "id": 12,
+      "title": "What Antonio Nusa has said about Arsenal, the Premier League and RB Leipzig future - Football London",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmVMQWQyWl8xTmx3TEl1NGt5Vzc0SHN6Tk04NEo5Q2IxbjN2aGgydFJKU0cxZlI0UGw0c0EwVl8zWUVnR0tCSW85V0RkZFp3dWhGbWFvRTZ4dkhpRkcwVi1hNHhuN0ZFenRocWVHYTA3a1FNWDhfbVV5THdwbG5UdXRfSWhXVTZ5c1VkY3U1b2hldDJYcUJr0gGcAUFVX3lxTE0wQVRPR2xHd2FxVkNOR29CZE1TLUlPMnlCMmZlLTUtZzdHLVQxQXFmSnQ2YzZSOGV1RjBpVnRCTnAzV1lYdXB4X0hMZE0yZW1kQTA0aEFwWC1TV3F1bjJfUHRNVVJiWjV0cThnV0ZWMGRRakQ1aXJacVJZa1Z3TjVTTjEwM2l5clRmQWRuYlRvVzVYTFJ4WFVEUi1MdA?oc=5",
+      "date": "Sat, 26 Dec 2026 11:03:45 GMT",
+      "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 17,
-      "title": "Are refs trying to help certain Premier League teams win? What the data says",
-      "link": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-      "date": "Sat, 26 Dec 2026 03:40:15 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 18,
-      "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-      "link": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-      "date": "Sat, 26 Dec 2026 03:40:01 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 19,
-      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "link": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
-      "date": "Sat, 26 Dec 2026 03:39:51 EST",
-      "source": "ESPN Soccer",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 20,
-      "title": "Tuyển thủ gốc Việt được định giá 1.900 tỉ đồng về Việt Nam đá 'phủi', là ai?",
-      "link": "https://thanhnien.vn/tuyen-thu-goc-viet-duoc-dinh-gia-1900-ti-dong-ve-viet-nam-da-phui-la-ai-18526122613591449.htm",
-      "date": "Sat, 26 Dec 26 13:31:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/anh-chup-man-hinh-2026-12-26-luc-14905-ch-17982682568281797273316-296-260-637-910-crop-1798268306119601428319.png",
-      "content": "Ngôi sao gốc Việt Ibrahim Maza của Bayer Leverkusen đã tranh thủ kỳ nghỉ đông để trở về Việt Nam thăm gia đình và xỏ giày ra sân bóng 'phủi'."
-    },
-    {
-      "id": 21,
-      "title": "Nam Định tái ký với hai ngoại binh hay bậc nhất V-League, quyết vô địch Ngoại hạng Việt Nam",
-      "link": "https://thanhnien.vn/nam-dinh-tai-ky-voi-hai-ngoai-binh-hay-bac-nhat-v-league-quyet-vo-dich-ngoai-hang-viet-nam-185261226112537753.htm",
-      "date": "Sat, 26 Dec 26 11:39:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/img9534-1798259657333773725833-482-0-1255-1476-crop-17982600909091694562394.jpeg",
-      "content": "Thép Xanh Nam Định tiếp tục giữ chân hai nhân tố quan trọng trong đội hình khi chính thức đạt thỏa thuận gia hạn hợp đồng với tiền đạo Ezequiel và trung vệ Felix Eboa đến năm 2028."
-    },
-    {
-      "id": 22,
-      "title": "Cờ vua Việt Nam có 3 kỳ thủ dự Giải vô địch cờ nhanh, cờ chớp thế giới 2026",
-      "link": "https://laodong.vn/the-thao/co-vua-viet-nam-co-3-ky-thu-du-giai-vo-dich-co-nhanh-co-chop-the-gioi-2026-1823118.ldo",
-      "date": "Saturday, 26 December 2026 11:15:01 +07:00",
+      "id": 13,
+      "title": "K’Thủa nỗ lực cạnh tranh vị trí trong lần đầu tập trung U23 nữ Việt Nam",
+      "link": "https://laodong.vn/the-thao/kthua-no-luc-canh-tranh-vi-tri-trong-lan-dau-tap-trung-u23-nu-viet-nam-1823307.ldo",
+      "date": "Saturday, 26 December 2026 17:11:21 +07:00",
       "source": "Lao Dong",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
     },
     {
-      "id": 23,
-      "title": "U.23 nữ Việt Nam bất ngờ thắng đậm 3-0 đội U.18 Quảng Châu tại Trung Quốc",
-      "link": "https://thanhnien.vn/u23-nu-viet-nam-bat-ngo-thang-dam-3-0-doi-u18-quang-chau-tai-trung-quoc-18526122418123811.htm",
-      "date": "Thu, 24 Dec 26 18:20:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/65212eb131179b371c24c96abacf55c2-1798110885208225510599-0-0-1250-2000-crop-17981111784312014303048.jpeg",
-      "content": "Ngày 24.12, tại Phật Sơn (Trung Quốc), đội tuyển U.23 nữ Việt Nam đã có trận giao hữu đầu tiên trong đợt tập huấn, gặp đội U.18 Quảng Châu. Chung cuộc, thầy trò HLV Hoàng Văn Phúc giành chiến thắng 3-0 với các pha lập công của Vũ Thị Hoa, Minh Chuyên và Thu Phương."
+      "id": 14,
+      "title": "Serie A: Napoli còn hai suất đăng ký cầu thủ ngoài EU trước kỳ chuyển nhượng mùa đông - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aanM2UDhsMkhnVHRESjhtelZxQjc3bS13R3FMRFFyN3l4SnpqT0JaQng2Y0h0c2c4cDQ2UlNqWG9Kd1lNbGJlZEhCdjRna1VhMmdVMGtMaw?oc=5",
+      "date": "Sat, 26 Dec 2026 09:48:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 24,
+      "id": 15,
+      "title": "Nghịch lý bóng đá Việt Nam",
+      "link": "https://tuoitre.vn/nghich-ly-bong-da-viet-nam-100261226155818202.htm",
+      "date": "12/26/2026 4:21:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/xuan-son-va-dinh-bac-17870649774281541492203-231-0-1571-2560-crop-1798277248431714229310.jpg",
+      "content": "Trong khi cầu thủ các nước cố gắng tìm cơ hội ra nước ngoài thi đấu, lên chơi ở hạng cao hơn để nâng cao trình độ, thì nhiều cầu thủ Việt Nam lại chọn xuống chơi ở giải hạng thấp hơn."
+    },
+    {
+      "id": 16,
+      "title": "Ibrahim Maza trở về Việt Nam đá bóng phủi",
+      "link": "https://laodong.vn/the-thao/ibrahim-maza-tro-ve-viet-nam-da-bong-phui-1823237.ldo",
+      "date": "Saturday, 26 December 2026 15:36:38 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 17,
+      "title": "Mất suất đá chính dưới thời HLV Mourinho, Vinicius sẵn sàng rời Real Madrid",
+      "link": "https://tuoitre.vn/mat-suat-da-chinh-duoi-thoi-hlv-mourinho-vinicius-san-sang-roi-real-madrid-100261226152225159.htm",
+      "date": "12/26/2026 3:30:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/real-madrid-inter-milan-champions-league-1788776496565319752421-41-0-552-976-crop-17982731609791665294390.jpg",
+      "content": "Vinicius Junior có thể rời Real Madrid trong kỳ chuyển nhượng 2026. Arsenal quan tâm đến anh. Liệu HLV Mourinho có giữ được anh?"
+    },
+    {
+      "id": 18,
       "title": "chuyển nhượng bóng đá ngoại hạng anh mới nhất - Ứng dụng trên Google Play - Tạp chí Văn nghệ quân đội",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjdGdzBLX05XaUNCNkFZUG1fYzJxYkplUmg4bk5uek1Zck9taUFNalNFNVcxMFBUSE4wbzZlVHVRVjFPQUFYMFlzekR0SU02em4ya1pnaHZpOWpmcl9uWUxEdUdTWDNRaUY2cEt6SGJCa3V2X3lSdVJPMXNvekVHci1RWEhrX1cxaEZldjNKOWk5MUJZVVE?oc=5",
       "date": "Sat, 26 Dec 2026 02:30:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 19,
+      "title": "Real Madrid tính đem Vinicius cho mượn - Znews",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyTk02X0FDekZBMmttYS1iUzBGaEZDalFKSU1OcU5CSHhhTXEwaHdNTGVUMkg3OG5GVlkyNHc3SEt1LVpRLXJXZXNEOWFuT0YyblBlSGFCOWVUNTlTUWJMWmo2UEZTNUxBLURvNlBPUlNaVXNRYkRDZFN0TzU?oc=5",
+      "date": "Sat, 26 Dec 2026 01:44:35 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 20,
+      "title": "Andreas Schjelderup lọt tầm ngắm Liverpool, Barcelona và Chelsea trước kỳ chuyển nhượng đông - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ySjJSbkFscjdHYmZPUjdKRExiR21CRXpLTkdmWElTRkM2dUNrSG5Yc3JhdU53WER0UEVFd0RXdlVlalZxdy1fcTFmTUhXSFU?oc=5",
+      "date": "Sat, 26 Dec 2026 12:49:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 21,
+      "title": "Arsenal nhắm Antonio Nusa làm mục tiêu hàng đầu ở kỳ chuyển nhượng tháng 1/2027 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VcTM0ckNxVnJlY1ByYUI4d2QtZm41SjVVX012YTh4SzgySnBtU05qR0llUW8zWDJsM2VoMlc0UGUxeHFRSnd1Q1d1RXlkT3c?oc=5",
+      "date": "Sat, 26 Dec 2026 12:35:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 22,
+      "title": "Fenerbahçe rộ tin đồn 29 cầu thủ trị giá 567,8 triệu euro, Tresoldi dẫn đầu với 45 triệu euro - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xSDFQWWt5WFZVZlkyVnRWVWZKbDV5SzYyU09YalhqRDlNcnRubkVPWXdQT0NqSzVHNEo5WVNJczNpMmZ2eUxjdmNZNFNERTg?oc=5",
+      "date": "Sat, 26 Dec 2026 10:06:00 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
