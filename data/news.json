@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:40:02 +0700",
+  "updated_at": "2026-12-28 05:44:20 +0700",
   "total": 24,
   "items": [
     {
@@ -13,15 +13,6 @@
     },
     {
       "id": 2,
-      "title": "Patrik Lê Giang tiết lộ thói quen 15 năm không ăn sáng",
-      "link": "https://laodong.vn/bong-da/patrik-le-giang-tiet-lo-thoi-quen-15-nam-khong-an-sang-1823787.ldo",
-      "date": "Sunday, 27 December 2026 20:16:25 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 3,
       "title": "Tin nóng bóng đá 27.12: Haaland tiếp tục xô đổ kỷ lục ghi bàn ở Ngoại hạng Anh",
       "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2712-haaland-tiep-tuc-xo-do-ky-luc-ghi-ban-o-ngoai-hang-anh-1823687.ldo",
       "date": "Sunday, 27 December 2026 18:30:00 +07:00",
@@ -30,7 +21,25 @@
       "content": ""
     },
     {
+      "id": 3,
+      "title": "Patrik Lê Giang tiết lộ thói quen 15 năm không ăn sáng",
+      "link": "https://laodong.vn/bong-da/patrik-le-giang-tiet-lo-thoi-quen-15-nam-khong-an-sang-1823787.ldo",
+      "date": "Sunday, 27 December 2026 20:16:25 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
       "id": 4,
+      "title": "Chuyển nhượng MU 27/12: Bayern chốt sao 138 bàn của MU; Săn 'hung thần' 5 bàn/4 trận - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWm40OTNrRy1YZDc0ZUZRTUQ1YlVfYnA4Mk5QeV9NS2d6M0FxeGcwNlFscEJHQVZ2UnVlUTBFcm9NNGRnWHhHclhzckVRRDhJMEhuX2xNaEtjc1VQU0ZWZXYzc1lzU2Fub3JxLXpHLTdkdlZkM3QwV0JwLVhwa2I1VUY3WXdJY3JoTThuNks1ZkRmV2xCdHhRSEVScFl4cVQ2ZV8ycW5lVE54b0puLVVLRDI3cVBRRXI4RDRLQ3NnS20?oc=5",
+      "date": "Sun, 27 Dec 2026 20:01:32 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 5,
       "title": "Đội tuyển Việt Nam đá vòng loại World Cup 2030 trên siêu sân PVF 60.000 chỗ ngồi?",
       "link": "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-2030-tren-sieu-san-pvf-60000-cho-ngoi-185261227203438863.htm",
       "date": "Sun, 27 Dec 26 21:00:00 +0700",
@@ -39,34 +48,7 @@
       "content": "Sân PVF cực kỳ hiện đại với sức chứa 60.000 chỗ ngồi sau khi hoàn thành trong năm 2027, có thể sẽ trở thành sân nhà của đội tuyển Việt Nam tại vòng loại World Cup 2030 cũng như các kỳ FIFA Days."
     },
     {
-      "id": 5,
-      "title": "Chuyển nhượng V.League hôm nay 27/12: Nam Định công bố hợp đồng mới; Cựu sao CAHN cập bến Đồng Nai - Techz.vn",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHBkX2dsOUFwTUMwVk9tS3dPOENiaGFTeEQ4ZDBkRmJNVWRkVU02b0hLZEp6bXR2ZTJYTGdIenR6R0tLYVVJY2VieFdmMVlEVUNXNmdoSTFIYk9sNlJIYVp0bzNoaHU2TFRBRjhocUcwU0xwUDNnU1VnTHIxMmhKT0xNRU9WNkZsM0VCQkhUYVdlRDQtXzFEVWJTUHN5YjRPN1pNb0FvV3MyX0dxQnBqbHljZFhiQmdaQWtMZG4zUmVOWEVseTFTcmJobkdJSWg3Y3lFcU1IOWk5Zw?oc=5",
-      "date": "Sun, 27 Dec 2026 15:14:14 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 6,
-      "title": "Ai đang nắm 'sinh mệnh' đội tuyển Việt Nam?",
-      "link": "https://thanhnien.vn/ai-dang-nam-sinh-menh-doi-tuyen-viet-nam-185261227203253673.htm",
-      "date": "Mon, 28 Dec 26 00:01:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/vietnam-malaysia-fifa-4-17911985974861015555042-338-0-1678-2560-crop-17983798063812142493012.jpg",
-      "content": "Với 100% số tuyển thủ đang đá trong nước, V-League là đấu trường duy nhất để phát hiện và nhào nặn nhân tài cho đội tuyển Việt Nam."
-    },
-    {
-      "id": 7,
-      "title": "Điều còn thiếu để U.23 Việt Nam trở nên mạnh mẽ",
-      "link": "https://thanhnien.vn/dieu-con-thieu-de-u23-viet-nam-tro-nen-manh-me-185261227184130854.htm",
-      "date": "Mon, 28 Dec 26 00:00:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/1-1798371555694711344541-360-162-1576-2107-crop-17983715741831748525007.jpg",
-      "content": "U.23 VN có thể trở thành đội bóng mạnh để tranh tài châu lục nếu xây dựng được hệ thống chiến thuật lớp lang, chặt chẽ và phù hợp với nhân tố hiện có."
-    },
-    {
-      "id": 8,
       "title": "Phân tích tình huống gây tranh cãi trận Liverpool hòa Hull City",
       "link": "https://laodong.vn/bong-da-quoc-te/phan-tich-tinh-huong-gay-tranh-cai-tran-liverpool-hoa-hull-city-1823438.ldo",
       "date": "Sunday, 27 December 2026 08:48:34 +07:00",
@@ -75,7 +57,7 @@
       "content": ""
     },
     {
-      "id": 9,
+      "id": 7,
       "title": "Liverpool chia điểm trong trận đấu gây tranh cãi",
       "link": "https://laodong.vn/bong-da-quoc-te/liverpool-chia-diem-trong-tran-dau-gay-tranh-cai-1823428.ldo",
       "date": "Sunday, 27 December 2026 07:08:46 +07:00",
@@ -84,16 +66,16 @@
       "content": ""
     },
     {
-      "id": 10,
-      "title": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
-      "link": "https://vnexpress.net/liverpool-mat-diem-vi-luat-moi-gay-tranh-cai-o-ngoai-hang-anh-5160611.html",
-      "date": "Sun, 27 Dec 2026 03:54:52 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/27/a-nh-ma-n-hi-nh-lu-c-179831833-6214-1571-1798318420.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=bIFMypVT4RGdr-d7VG1u5A",
-      "content": "Anh- Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh."
+      "id": 8,
+      "title": "Vì sao MU tiến gần trung vệ 25 triệu bảng của Juventus? - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelpkUV9lWXZBcVNydVlZNDBYcmNWai1oYnpWSEVjRkVLc3VId090Q0pHTEFZVFJVQXR6dWRmdVJMYWFFZzBnZXdqUzVNelVOLTJicF9PR3VNTHRSUzRmcHhWcUxSWTlOcXE1RkVmaGNSMEFLLWpfV3MzeVNJaTBXaWxsYndFaEZyaFNyTTMwZGxkbGxDdTg2U2dHNmFoQQ?oc=5",
+      "date": "Sun, 27 Dec 2026 19:48:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 11,
+      "id": 9,
       "title": "Premier League rất cần Haaland ở lại Man City",
       "link": "https://laodong.vn/bong-da-quoc-te/premier-league-rat-can-haaland-o-lai-man-city-1823703.ldo",
       "date": "Sunday, 27 December 2026 18:12:07 +07:00",
@@ -102,7 +84,7 @@
       "content": ""
     },
     {
-      "id": 12,
+      "id": 10,
       "title": "Lịch thi đấu đội tuyển Việt Nam mới nhất tại vòng loại World Cup, có thể vẫn khung giờ rất đẹp",
       "link": "https://thanhnien.vn/lich-thi-dau-doi-tuyen-viet-nam-moi-nhat-tai-vong-loai-world-cup-co-the-van-khung-gio-rat-dep-185261226133814067.htm",
       "date": "Sun, 27 Dec 26 00:00:00 +0700",
@@ -111,22 +93,40 @@
       "content": "Đội tuyển Việt Nam sẽ đá vòng loại thứ hai World Cup 2030 từ tháng 9.2027 đến tháng 3.2028."
     },
     {
-      "id": 13,
-      "title": "Serie A: Chuyên gia L'Équipe phản đối AC Milan chiêu mộ thêm trung vệ sau chấn thương của Mario Gila - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BVXIxcVpKQzJRQkt0RG1BTUE4eV8yZEtmYTEyRlE0c3h6ZS0za2NGbjdBY2diZDlLZ2VBQ3JIUjRNaWpRSjk3cURubXRfbXFSOFl0NHdBOA?oc=5",
-      "date": "Sun, 27 Dec 2026 14:59:00 GMT",
+      "id": 11,
+      "title": "Chia tay Old Trafford, Rashford chọn gia nhập đội 6 lần vô địch Champions League - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcG9yNVVoa3c0NW9zSFF2VXhnM2V2ZEVOTmc5UV9PTEd6V2k4aHJ4aFB3SEc1RmxpS3lhU09veXhUYVJNVGVmTXRCLW1PdHdyeUNuSjdGX0xnbVJQb2hhbTVrb0ljdTZCajg4ZXVkMlVYdV9fZ3l6d3pXUVNmNWIxOHh5WFYwSk1zODNnOEtYQ2ZvVjNhc2xzcGhOX1V2VWRnb3dGOUNFbXBTSXpUaDhpZDBLTktyVU8tTFZ6VlNlU2RBVUk?oc=5",
+      "date": "Sun, 27 Dec 2026 19:29:08 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 14,
-      "title": "Bundesliga: Salihamidžić: Ở Bayern, Rummenigge và Hoeneß phải được cập nhật thường xuyên về chuyển nhượng - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlam9WZTFTY2dINGZrM3A2Q05SXzZMVXQzUGhPWk9TQUkxR1o4UF90NVZEZm5tb2NvRHJ3NWZNbnZuTUN4R2dNS2FLTEZjT1VRT0FxcFppSQ?oc=5",
-      "date": "Sun, 27 Dec 2026 13:53:00 GMT",
+      "id": 12,
+      "title": "Serie A: GdS: Lazio nhắm Dennis Man trong kỳ chuyển nhượng mùa đông, PSV muốn bán đứt - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpbjB4dW9UNTZMWlhaRUZLVkQwNkdWMW1rd2xYZXlIblpMRnZ2Yy1jNk9mbXZ4a1hBSGxESzlNQ2xzeW9wRFlvWnRrT0MxRmRYa3FPWUJlNA?oc=5",
+      "date": "Sun, 27 Dec 2026 17:56:00 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 13,
+      "title": "Ai đang nắm 'sinh mệnh' đội tuyển Việt Nam?",
+      "link": "https://thanhnien.vn/ai-dang-nam-sinh-menh-doi-tuyen-viet-nam-185261227203253673.htm",
+      "date": "Mon, 28 Dec 26 00:01:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/vietnam-malaysia-fifa-4-17911985974861015555042-338-0-1678-2560-crop-17983798063812142493012.jpg",
+      "content": "Với 100% số tuyển thủ đang đá trong nước, V-League là đấu trường duy nhất để phát hiện và nhào nặn nhân tài cho đội tuyển Việt Nam."
+    },
+    {
+      "id": 14,
+      "title": "Điều còn thiếu để U.23 Việt Nam trở nên mạnh mẽ",
+      "link": "https://thanhnien.vn/dieu-con-thieu-de-u23-viet-nam-tro-nen-manh-me-185261227184130854.htm",
+      "date": "Mon, 28 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/1-1798371555694711344541-360-162-1576-2107-crop-17983715741831748525007.jpg",
+      "content": "U.23 VN có thể trở thành đội bóng mạnh để tranh tài châu lục nếu xây dựng được hệ thống chiến thuật lớp lang, chặt chẽ và phù hợp với nhân tố hiện có."
     },
     {
       "id": 15,
@@ -166,57 +166,57 @@
     },
     {
       "id": 19,
-      "title": "Hansi Flick trực tiếp can thiệp, ngăn sao Barca đến Liverpool - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk0wMDVEU1ZqRWIzYXVPRm5qc3J5djFPZU03cWxuekFSWl9OR0NXVUNoTExRRUJmaHZnM3BwMkp5dC1fZVdFd1I0X1RWNHVqQ0dtSWNDMElrQV80Y1BzNXZDMHF0UDVfN2tqUjd6Y3R3RlJETFlEeWRyZWpFMFJUNk5NVVp6UmQ2b0FnYi03dHV1RXczVDFjRDdxdXcwc1VFSDY2VUpn?oc=5",
-      "date": "Sun, 27 Dec 2026 12:50:00 GMT",
+      "title": "Chuyển nhượng V.League hôm nay 27/12: Nam Định công bố hợp đồng mới; Cựu sao CAHN cập bến Đồng Nai - Techz.vn",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHBkX2dsOUFwTUMwVk9tS3dPOENiaGFTeEQ4ZDBkRmJNVWRkVU02b0hLZEp6bXR2ZTJYTGdIenR6R0tLYVVJY2VieFdmMVlEVUNXNmdoSTFIYk9sNlJIYVp0bzNoaHU2TFRBRjhocUcwU0xwUDNnU1VnTHIxMmhKT0xNRU9WNkZsM0VCQkhUYVdlRDQtXzFEVWJTUHN5YjRPN1pNb0FvV3MyX0dxQnBqbHljZFhiQmdaQWtMZG4zUmVOWEVseTFTcmJobkdJSWg3Y3lFcU1IOWk5Zw?oc=5",
+      "date": "Sun, 27 Dec 2026 15:14:14 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 20,
-      "title": "Tin đồn chuyển nhượng tối 27/12: Arsenal nhận đề nghị mượn Vinicius; Brentford báo giá Igor Thiago cho MU - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZU42Ql9oa09wbGI5RVpSR0FuOUlEV0kwT0NFM25rd2RqWkdkbW9NandLSWFCclZNbjBsaUR5a0xzUnFlQlpGeFNGMjRuSy1EdVRJampTMWl6MlhpNG5nR0xNeGlzd2dmUDEwMU5zeU5DbUJLQ1pEUTJXRE9MMkZSNlBkbXF4ZnJObGtaajlDVTRZUm1fZFdLOUIwTGxtWnN5ZHNhcVVickxQQ1lFV0lnaVhPTUF1eU1pRUtTRWh1WU5fa01Lb0tJY001bzduYndtQkwzYU1WcEs?oc=5",
-      "date": "Sun, 27 Dec 2026 09:03:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "title": "Texas A&M starting left tackle plans to enter transfer portal - Aggies Wire",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdUxZN0xYMXhuQkZrZnU1Z0NtZ2t0QUJRVW8tQ3Fpc2VFZXRCeEc5RVp4QllaLTQ2OW84LWFRNjBvZUkxQUVrUzFPLUVsa2xYZjQxSEpFNXJnaHJseHFoWlloaW9ZVWN2RWx3dFkwMVhaUXNGYkk3WXNSVjgxQjZaRlBpWFoxT1BXRTNaanp6aTY0N0UxSzVzcFdNYlA4YU52RHFZcWF2TjBoeXpNR2ZIRFNQVTJxVWRJUm9rRUxucUczQ0owVkNtR2p5M3JZMW91eVJyenZXbmRpOU5xaEozTA?oc=5",
+      "date": "Sun, 27 Dec 2026 20:57:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 21,
-      "title": "Indiana football rumors: Curt Cignetti ready to ‘swing big’ for another transfer QB even after Josh Hoover roller coaster - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVlUYkdYTVl6TkVWcUh2UnpZNTNldnJYRnItVzhZQjVGQ2ljRVBEVGRQSkpvM2FCeWptOU9YNUwwcUp5SEJ4Unh3SFUwN0V5TzdDaGVva3hjeFFTWWR0X05PRWVWSGVsZW15V1VVTnh3QWg0Mnh3WndjOEhLMjd4ellUbGVJeGRQRDhSN1A2VGRvWlVWQUxWMUw4bEFERFg1bzJENDV3?oc=5",
-      "date": "Sun, 27 Dec 2026 17:19:52 GMT",
+      "title": "UW Football: Washington Huskies Lose Backup Running Back to Transfer Portal - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjkyOVY3SUVhYXhNTkdIZmIwbkFyb25SLTB0NHVHWnExQjhrRHN0UW9LblVuVS1tZDJabmk4MFBneTdFMUw5VW9UVDdNOVJmVTN3S2gzV2JIQmJmU3UtS2NSNDgzYmVQNFFHNXIxTWxMcTN1WVhzVmhiQ3dBdnFVV2hMcjBXbHZmNUkyc1ZYQUp1VTRtY3M5SVl0V2haWElmeHpB?oc=5",
+      "date": "Sun, 27 Dec 2026 20:37:55 GMT",
       "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 22,
-      "title": "USC football rumors: Lincoln Riley ready to hit that QB transfer market to replace Jayden Maiava - ClutchPoints",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHA5emhGdlpqaVlmR25JN05XS1gxcWsyeTdyRzN5Z09JVnl3MnpNQ3RSeWh3Q2FHemZaTFVqVnYyN0VnV0tNYmtZRHE4MU84MmdmTzV4d1NqRTUtR2RxZXg0X3l4ZkpWRnhPZDdicThITTl2dFduYzl3QUxjakdIRERkNWdWWjY0VFBuZnJaNTd0d1pyWUl5UVRkNVdGQ3BpQzF4aW5kNERRSEpvVm4wOHRSTQ?oc=5",
-      "date": "Sun, 27 Dec 2026 17:06:38 GMT",
+      "title": "Indiana CB A.J. Harris enters the transfer portal - The Crimson Quarry",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0ZBTzdVdmZvN3FxTjg3VnZ1eXFpYWdzczZ4ZGkwQnFQRloyUEwzRDJrRWhqdTdXLWRhc2xWbHduMUVPc0RPLTFuSllXT216SlRTSlZ1UFQwVVJub0FIT2lZRC1jNHFnTy1QRkZTZkR2SV8xcEdGS3V2QUMwV1BsOExacHJCMlB2cnA5Zkp4TExfUDE2YnZ5UEdRRl9ZY1FkRkZV?oc=5",
+      "date": "Sun, 27 Dec 2026 20:36:22 GMT",
       "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 23,
-      "title": "SD Huesca chỉ còn cách vùng xuống hạng 2 điểm, 18 suất cầu thủ đã kín trước kỳ chuyển nhượng đông - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnVi0wQ1o0WjdnbXhWdEV4OWZudGxxWV84cm9keUR5RWJVYnF5SzNPMGR6dWV6MlRjRlRyZFBtczNHQl9NQnVNbi1EX1owMVE?oc=5",
-      "date": "Sun, 27 Dec 2026 16:49:00 GMT",
-      "source": "Google News VN",
+      "title": "USC football rumors: Lincoln Riley ready to hit that QB transfer market to replace Jayden Maiava - ClutchPoints",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHA5emhGdlpqaVlmR25JN05XS1gxcWsyeTdyRzN5Z09JVnl3MnpNQ3RSeWh3Q2FHemZaTFVqVnYyN0VnV0tNYmtZRHE4MU84MmdmTzV4d1NqRTUtR2RxZXg0X3l4ZkpWRnhPZDdicThITTl2dFduYzl3QUxjakdIRERkNWdWWjY0VFBuZnJaNTd0d1pyWUl5UVRkNVdGQ3BpQzF4aW5kNERRSEpvVm4wOHRSTQ?oc=5",
+      "date": "Sun, 27 Dec 2026 20:30:43 GMT",
+      "source": "Google News EN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 24,
-      "title": "Position Husky Football Needs To Bolster with Transfer - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVdiZ1M4YU1rYkpkc1d6a2lNa1pOeGFJS0RWeU1VdGZtS1NyQU5FLWZwakl3YWd3X1o3aHpHV0lKbGRtMzlyNDFOdGMyaXFFb3lucktIVVJjZTVxT3pCVEdTd2JLRVpIT2pSVUg2RDM1RUY0cW9kdWNZa2FEZ2I5dE11SlJZQnNoejNTWG1qR0E0V0RPX1pGb1BOeDBac1JkNE9SeGVEZmtaT2Q1cUFnRFZmY1k?oc=5",
-      "date": "Sun, 27 Dec 2026 16:48:36 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "CLB Thể Công - Viettel đua trụ hạng, V-League thật khó lường",
+      "link": "https://tuoitre.vn/clb-the-cong-viettel-dua-tru-hang-v-league-that-kho-luong-100261227173259261.htm",
+      "date": "12/27/2026 5:46:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/27/17979436128084284159376153925538g428685043937662532313970eea2e5e96b03b774b4f4954c34f-1798367082984395404822-85-0-1230-2187-crop-17983675506691146513459.jpg",
+      "content": "Đương kim á quân Thể Công - Viettel đã rơi xuống cuối bảng khi lượt đi V-League 2026-2027 kết thúc, khiến cuộc đua trụ hạng càng trở nên khó lường."
     }
   ]
 }
