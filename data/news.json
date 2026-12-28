@@ -1,9 +1,54 @@
 {
-  "updated_at": "2026-12-28 17:40:36 +0700",
+  "updated_at": "2026-12-29 04:17:24 +0700",
   "total": 24,
   "items": [
     {
       "id": 1,
+      "title": "Đang bị chỉ trích kịch liệt, sao Man City bất ngờ có đội bóng hỏi mua - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeVoweFY3bUF4OTZucDd4NC1sNmZaRWc1Tkc2ZF83anpwRktTSkw5djBRd3k2Y1RKOWg1WWkyOU5icXRUemhXS3FjRU1RekNyRld1cXIxT2pXRTlhaGFmZmUxVTlQTWVRZGtOUlQxRVZ0MGt0bVhxQ2U1V1AtUHZYcWhHMGk1VU1aQ3BLUlpRUTVXSXc3NmRKMzhONEQxWFZnR0cxelk3TXJ5UVU3RURRUw?oc=5",
+      "date": "Mon, 28 Dec 2026 11:55:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 2,
+      "title": "Chưa đá vòng loại World Cup 2030, đội tuyển Việt Nam đã phải chạy đua điểm số",
+      "link": "https://thanhnien.vn/chua-da-vong-loai-world-cup-2030-doi-tuyen-viet-nam-da-phai-chay-dua-diem-so-185261228193746756.htm",
+      "date": "Tue, 29 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/kim2ngoclinhtn15-10-26-17920524596441490631360-22-0-352-629-crop-1798461376269595945479.png",
+      "content": "Chỉ hơn đội xếp thứ 18 châu Á 8,39 điểm, đội tuyển Việt Nam chưa thể an tâm về vị trí hạt giống tại vòng loại World Cup 2030. HLV Kim Sang-sik còn phải tính đến bài toán trẻ hóa lực lượng cho Asian Cup 2027."
+    },
+    {
+      "id": 3,
+      "title": "AFC xếp Việt Nam vào nhóm '3 sao', ngang nhiều cường quốc bóng đá",
+      "link": "https://tuoitre.vn/afc-xep-viet-nam-vao-nhom-3-sao-ngang-nhieu-cuong-quoc-bong-da-100261228204133694.htm",
+      "date": "12/28/2026 9:03:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/92425771911537431303531061886411343375637989n11zon-17956078607472088225645-219-162-1105-1854-crop-1798466777255290943469.jpg",
+      "content": "Trong ấn phẩm tổng kết công tác đào tạo bóng đá trẻ 2025-2026 vừa được Liên đoàn Bóng đá châu Á (AFC) công bố, Việt Nam tiếp tục nằm trong nhóm 11 nền bóng đá đạt tiêu chuẩn 3 sao - cấp độ cao nhất trong hệ thống đánh giá của AFC."
+    },
+    {
+      "id": 4,
+      "title": "Ai đang làm nóng thị trường chuyển nhượng giữa mùa V.League? - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRndGS3FzQTZjMmx4RFc0ekZoTnJXRVNESXJhTFJvNTJDSTlmcURhR0ZtU0tzVHBiSTdSbGI3UWt4OHNCNHQ2Vm5NcWhFaEVURjJXV2wtWl9lMnZWQlJYbUsxZlRia1diajZDdHdPcTRydFZQY1hIV2gyUTFDVXc1UTFPZ2FWZGZxT2pGcEptczdWcFFZUGoxcVBqZDdxNHF0dXJfTmp5Rm5sUQ?oc=5",
+      "date": "Mon, 28 Dec 2026 17:04:40 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 5,
+      "title": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+      "link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "date": "Mon, 28 Dec 2026 10:55:05 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 6,
       "title": "Dàn sao bóng đá Việt Nam bước vào cuộc chiến trụ hạng - Bongda24h",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2JGLXgwYzQ1NHZLM0VkaDE4X2RCM1BBMVBlNk9UVFNCcExZODVKUVVyWHNuYU1KNHQ1Z3BnYTBrdVQ4UUpUdDVjRENoOG13RzZOVUNXd1JaVy1ybjczdXVsY0xuRDdOamNUdVJvQ091YWkta1ZudmlDVGNwVEN0cDFEU1NFbmxWZnJCeG9oWnVRSnhGSGN2NjdmU2FpMmlud1pIdE8tSmgwZlHSAbABQVVfeXFMTmRxeTFaOWVhN2twWXN0MWY0WFVGV1JtRjBiSFU5NlVPVjNVd1BlMjc5ZmE2cUtMamR0WHFuU2IzYmpvODhZYUVtNzJlQ212cXptaVY4M1NhY2tRdWoxdElGR1FIUG1UTFBwQjlZLW43c280MnFLQVFFUHdDMlB3V3RfM0t2RmVwYVhLZ1hiZEhxWkQ3bEZNMXNXcDd5emtTNUFwSzRCS0FhcW5SNjBFcnU?oc=5",
       "date": "Mon, 28 Dec 2026 07:04:27 GMT",
@@ -12,7 +57,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 2,
+      "id": 7,
       "title": "Ronaldo bất ngờ vắng mặt ở Al Nassr, chưa thể lập kỷ lục 1.000 bàn thắng",
       "link": "https://thanhnien.vn/ronaldo-bat-ngo-vang-mat-o-al-nassr-chua-the-lap-ky-luc-1000-ban-thang-185261228082915427.htm",
       "date": "Mon, 28 Dec 26 08:31:00 +0700",
@@ -21,201 +66,156 @@
       "content": "Ronaldo có cơ hội tiến gần kỷ lục 1.000 bàn thắng của mình, nhưng anh bất ngờ vắng mặt ở trận đấu bù tại AFC Champions League Elite khi Al Nassr thua Al Wasl (UAE) với tỷ số 1-2 ngày 28.12."
     },
     {
-      "id": 3,
+      "id": 8,
+      "title": "4 cầu thủ có thu nhập cao nhất Việt Nam: Những bản hợp đồng hàng chục tỷ đồng - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT0EwenlQYndiTUdhdG9mYldEc1phZ25NbG10TmVqRGIyNjNsOGNPbVhQVHEyVVVIdjAzT3p2UzE3VUVjdEZEUGlqZEd6Vi00ZVJTRU1oa0NabS1UQW9JbGttMVlhalRQQlcwdUluZ3BVdEppZkpaMG92X0pGTjZpMVpUZ194Qi1XTmdCdHhGTEp6bjNCb05ISTFMSTNLaHdZMEZKVWxCemVqTkE2UE14QUVRR3ROUkNHYllrSC1xaW1MUQ?oc=5",
+      "date": "Mon, 28 Dec 2026 17:09:43 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 9,
+      "title": "U.23 Việt Nam có thủ lĩnh mới: Gương mặt cực 'chất', thầy Kim tín nhiệm",
+      "link": "https://thanhnien.vn/u23-viet-nam-co-thu-linh-moi-guong-mat-cuc-chat-thay-kim-tin-nhiem-185261228161825648.htm",
+      "date": "Tue, 29 Dec 26 00:00:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/u23-vietnam-u23-han-quoc-6-17691956681201257419502-0-87-1209-2396-crop-1798458445685454919997.jpg",
+      "content": "Để vươn cao ở giải châu Á cũng như Đông Nam Á, U.23 Việt Nam cần một đội trưởng đủ tầm để dẫn dắt tập thể và khơi dậy tinh thần."
+    },
+    {
+      "id": 10,
+      "title": "Mbappe lần đầu đăng ảnh hôn bạn gái",
+      "link": "https://vnexpress.net/mbappe-lan-dau-dang-anh-hon-ban-gai-5161156.html",
+      "date": "Mon, 28 Dec 2026 18:56:49 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/28/mbappe-png-1798451070-1891-1798451420.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=xAVh_RBYSvNcYnzxDHsicA",
+      "content": "Maldives- Tiền đạo Kylian Mbappe lần đầu đăng ảnh hôn nữ diễn viên Tây Ban Nha Ester Exposito, sau khoảng chín tháng xuất hiện thông tin hai người hẹn hò."
+    },
+    {
+      "id": 11,
+      "title": "Mbappe được vinh danh ở Globe Soccer Awards nhưng vắng mặt vì... kẹt xe",
+      "link": "https://tuoitre.vn/mbappe-duoc-vinh-danh-o-globe-soccer-awards-nhung-vang-mat-vi-ket-xe-100261228231507898.htm",
+      "date": "12/28/2026 11:23:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/mbappe-bat-coc-17966465509341470321684-32-0-568-1024-crop-17984741833112059833445.jpg",
+      "content": "Nổi tiếng với những pha bứt tốc khiến các hậu vệ đối phương bất lực, tiền đạo Kylian Mbappe lại không thể chiến thắng nạn kẹt xe trên đường đến dự lễ trao giải Globe Soccer Awards 2026."
+    },
+    {
+      "id": 12,
+      "title": "Three Replacement Ideas for Oregon After Receiver Messiah Hampton's Transfer - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0xWLVZtbzZlUWZaZkIwQ1JuMUpjcll4dHdMVHhZV3hncGdfS1p4c3QtN0prV19aRlkyX2xRUVhNWFRsUWlUOTZsTUZ5UXo3US1CekgtYmptRFV6OGpFRnNWT05wNUV4emR3QTZKRzVZY3VwdGtjcTJselhDTlVTWENEUHZIcGZaeHlzZi16U3B2Wm1wSi1WZTBEWGhpcHphVEsybG1Bc1JDcndmUkxjaw?oc=5",
+      "date": "Mon, 28 Dec 2026 13:45:00 GMT",
+      "source": "Google News EN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 13,
+      "title": "Arsenal's boring attack making for forgettable Premier League title bid",
+      "link": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
+      "date": "Mon, 28 Dec 2026 11:46:13 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 14,
+      "title": "🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
+      "link": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
+      "date": "Mon, 28 Dec 2026 11:27:22 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 15,
+      "title": "Một thống kê đưa tuyển Việt Nam vượt qua Thái Lan, Indonesia",
+      "link": "https://laodong.vn/bong-da/mot-thong-ke-dua-tuyen-viet-nam-vuot-qua-thai-lan-indonesia-1824337.ldo",
+      "date": "Monday, 28 December 2026 21:00:46 +07:00",
+      "source": "Lao Dong",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": ""
+    },
+    {
+      "id": 16,
+      "title": "Đội của Xuân Son 'chơi lớn', chiêu mộ chân sút Brazil: Cú chuyển nhượng bom tấn mang tên Passira - Báo Thanh Niên",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFg2dllIaGFwQjN3ZkdhVjJRSExQOHlqemRSS0c3NS1hcEZJOEJEaGdjRWkwb0d3RTN2S2NrbEJfV1R3SXV3b0ZLWV9sSkdqcmg4UkZhQ1o5emdGR05wVTgzaUZsemh3ZnpDeUpLUXpCUldCbC1CVDZWX1IxVzgtVDA4X1RRUHdkOTNPYmQ3MGR1Uk1EODRDSkFLS1JZRjRIeThpOURGY0hUX3VIT00tblZEYjhyMHhXMXBmbTNhZDZ2M19heTVPY0k1ajhSMVNXT3c?oc=5",
+      "date": "Mon, 28 Dec 2026 09:59:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 17,
       "title": "Liệu có “bom tấn” trong kỳ chuyển nhượng giữa mùa giải V-League? - BÁO SÀI GÒN GIẢI PHÓNG",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzdUcjl2VjA2dnd6bUhLeFFaMVoxNzFsVGYtbE5yV1h4eC05UUhyNVA1dTNvY2FaUkg2YzZtMVRpWlpiZHBscFByX0stX0FiNVdqcXVsWnVrWTlXZi1lVW5Nejdlb1c2d0VyWEpyQ0JOSExzNVhvQjdSOEg0ODhpb1pWbEJFUFY4dDJveDVuSzNRNzJfMXNCNEpEOEhJM1ZTdFlV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmxNTW9EeFhTbUgyUjVIODlVbFV4LWE5OGtfUGRURVB5Q01Bc3BGWGpWeUM5N2o2QlhxZWxyNjJKbXlMd2RwemR6LUlaeHhrWGRrXzUxNWtyaG1Ua1JiSDQ5Skoyd0ZiQjNWNlk0NllDbGdWNVZxeHpSYVdwcWZNV2xXOWRnQ3VBZGxtU2Q0Y05SNlZQdDRPdjJmWXl1SVZFektZUXU2RXo?oc=5",
       "date": "Mon, 28 Dec 2026 08:18:34 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 4,
-      "title": "Tin nóng bóng đá 27.12: Haaland tiếp tục xô đổ kỷ lục ghi bàn ở Ngoại hạng Anh",
-      "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-2712-haaland-tiep-tuc-xo-do-ky-luc-ghi-ban-o-ngoai-hang-anh-1823687.ldo",
-      "date": "Sunday, 27 December 2026 18:30:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 5,
-      "title": "8 tân binh nổi bật ở lượt đi V-League 2026-2027",
-      "link": "https://vnexpress.net/8-tan-binh-noi-bat-o-luot-di-v-league-2026-2027-5160924.html",
-      "date": "Mon, 28 Dec 2026 15:57:03 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/28/2_1797863892-1798433791.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7XwAjyjO0y59yUGWzvxXvA",
-      "content": "Tuyển thủ Curacao dự World Cup 2026 Kevin Felida, cựu tiền đạo Lazio Brayan Perea cùng ba Việt kiều nằm trong nhóm tân binh ấn tượng ở nửa đầu V-League 2026-2027."
-    },
-    {
-      "id": 6,
-      "title": "Hình ảnh đầu tiên của Xuân Son trong màu áo CLB CAND, cuộc đua thăng hạng V-League sắp đổi chiều?",
-      "link": "https://thanhnien.vn/xuan-son-giup-clb-cand-dao-chieu-cuoc-dua-thang-hang-v-league-185261228154144415.htm",
-      "date": "Mon, 28 Dec 26 15:55:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/img9585-17984488083091027485258-17-0-777-1216-crop-17984489209971221261186.jpeg",
-      "content": "Bản hợp đồng với Xuân Son sẽ giúp CLB Công an Nhân dân (CAND) lấy lại vị thế trong cuộc đua thăng hạng V-League."
-    },
-    {
-      "id": 7,
-      "title": "Transfer window: How loans became big business for Premier League clubs - BBC",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ0Nab2c3RTkxVmNoeFV4amNEdGZSVVo4blpkT0NiNU1vSnQtMlpqVS1kRkFScmtOV2RGdGFpdDVwU3pTdWloQWFzZVVzcGltUmY0Xy13ZnRuTExVa1R4M2tpMld3M3ZGU185UmtHLTl6eTVrdy1OVnVCam8zd3A3djFPSGhteWhlSjdNZ2dfM0VKZVVlNHVadmtaOTZNcFgyNUZQTk5TeFpITm5Lby0wbE9UOEtCeml6ZFdlZkpMbnRfZWZFeHpTNkJ1enA1d2tUOFlaRHpFU05pSVY4cUNobW9BVmhGam9FQ1JSVlR4SlhzUQ?oc=5",
-      "date": "Mon, 28 Dec 2026 08:46:22 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 8,
-      "title": "Malen 41 trận 34 bàn: thương vụ thành công nhất Serie A mùa đông 2026 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JTnlvc1FLV1R3WmNzczl3RlNnVmNoWnJLRkpCSk5ISHdHQkJtdC1JZXBKeXl6bEhXbFVTYk52Uml5aGtLY0VudW5mZHYwYmM?oc=5",
-      "date": "Mon, 28 Dec 2026 08:35:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 9,
-      "title": "Patrik Lê Giang tiết lộ thói quen 15 năm không ăn sáng",
-      "link": "https://laodong.vn/bong-da/patrik-le-giang-tiet-lo-thoi-quen-15-nam-khong-an-sang-1823787.ldo",
-      "date": "Sunday, 27 December 2026 20:16:25 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 10,
-      "title": "Sao Việt kiều trị giá 1.800 tỉ đồng khiến fan khu vực xôn xao khi đá phủi tại Phú Quốc",
-      "link": "https://thanhnien.vn/sao-viet-kieu-tri-gia-1800-ti-dong-khien-fan-khu-vuc-xon-xao-khi-da-phui-tai-phu-quoc-185261228151546211.htm",
-      "date": "Mon, 28 Dec 26 15:26:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/ibra0-17984456626951536932942-0-0-362-692-crop-179844570278891670789.gif.png",
-      "content": "Tiền vệ Việt kiều đang thi đấu tại Bundesliga - Ibrahim Maza bất ngờ xỏ giày đá phủi ở Phú Quốc. Những hình ảnh này khiến cộng đồng người hâm mộ bóng đá Đông Nam Á xôn xao."
-    },
-    {
-      "id": 11,
-      "title": "Lịch thi đấu đội tuyển Việt Nam mới nhất tại vòng loại World Cup, có thể vẫn khung giờ rất đẹp",
-      "link": "https://thanhnien.vn/lich-thi-dau-doi-tuyen-viet-nam-moi-nhat-tai-vong-loai-world-cup-co-the-van-khung-gio-rat-dep-185261226133814067.htm",
-      "date": "Sun, 27 Dec 26 00:00:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/vietnam-kyrgyzstan-9-17949245996861219322279-63-72-1292-2039-crop-17982671226301055815567.jpg",
-      "content": "Đội tuyển Việt Nam sẽ đá vòng loại thứ hai World Cup 2030 từ tháng 9.2027 đến tháng 3.2028."
-    },
-    {
-      "id": 12,
-      "title": "Nhận định bóng đá Hull City vs Leeds United tại Premier League",
-      "link": "https://laodong.vn/the-thao/nhan-dinh-bong-da-hull-city-vs-leeds-united-tai-premier-league-1824083.ldo",
-      "date": "Monday, 28 December 2026 15:15:07 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
-      "id": 13,
-      "title": "V-League chứng kiến sự trỗi dậy của các chân sút trẻ",
-      "link": "https://tuoitre.vn/v-league-chung-kien-su-troi-day-cua-cac-chan-sut-tre-100261228110436177.htm",
-      "date": "12/28/2026 11:24:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/25538g42868504393766253239776fe692a00a033514813d35720eebc-17980819088191222747329-0-114-1119-2247-crop-17984306118111422592-78-0-1049-1855-crop-1798432599760591060816.jpg",
-      "content": "Bốn chân sút nội đang dẫn đầu danh sách ghi bàn ở lượt đi V-League 2026-2027 chỉ từ 19 - 25 tuổi, điều hiếm có trong nhiều mùa giải gần đây."
-    },
-    {
-      "id": 14,
-      "title": "Khơi mở tiềm năng kinh tế thể thao Việt Nam",
-      "link": "https://laodong.vn/the-thao/khoi-mo-tiem-nang-kinh-te-the-thao-viet-nam-1823708.ldo",
-      "date": "Monday, 28 December 2026 11:00:00 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 15,
-      "title": "Đội tuyển Việt Nam đá vòng loại World Cup 2030 trên siêu sân PVF 60.000 chỗ ngồi?",
-      "link": "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-2030-tren-sieu-san-pvf-60000-cho-ngoi-185261227203438863.htm",
-      "date": "Sun, 27 Dec 26 21:00:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/chu-tich-fifa-tham-du-an-san-van-dong-pvf-o-hung-yen-17878223312931382931210-107-0-1707-2560-crop-17983801872291256164413.jpg",
-      "content": "Sân PVF cực kỳ hiện đại với sức chứa 60.000 chỗ ngồi sau khi hoàn thành trong năm 2027, có thể sẽ trở thành sân nhà của đội tuyển Việt Nam tại vòng loại World Cup 2030 cũng như các kỳ FIFA Days."
-    },
-    {
-      "id": 16,
-      "title": "Đinh Anh Hoàng giúp CAND - T&T thống trị bóng bàn nam các cây vợt xuất sắc",
-      "link": "https://thanhnien.vn/dinh-anh-hoang-giup-cand-tt-thong-tri-bong-ban-nam-cac-cay-vot-xuat-sac-185261228144146197.htm",
-      "date": "Mon, 28 Dec 26 14:48:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/anh-hoang-17984434977352123354949-25-0-1305-2048-crop-17984436183821245472024.jpg",
-      "content": "Đội nam bóng bàn Công an Nhân dân (CAND) T&T chiến thắng áp đảo ở nội dung đơn nam giải bóng bàn các cây vợt xuất sắc toàn quốc 2026 nhờ các cá nhân xuất sắc như Đinh Anh Hoàng."
-    },
-    {
-      "id": 17,
-      "title": "KOL Hàn Quốc bị chỉ trích vì gian lận, chạy marathon nhanh hơn kỷ lục thế giới",
-      "link": "https://tuoitre.vn/kol-han-quoc-bi-chi-trich-vi-gian-lan-chay-marathon-nhanh-hon-ki-luc-the-gioi-100261228141647782.htm",
-      "date": "12/28/2026 2:43:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/runner-han-quoc-marathon-edit-no-text-17984440065411435523219-216-0-1556-2560-crop-17984440614661442316439.jpg",
-      "content": "Cộng đồng chạy bộ tại Hàn Quốc lẫn Đài Bắc Trung Hoa mới đây dậy sóng vì một chân chạy phong trào lại có thể đạt thành tích khó tin ở cự ly marathon (42,195km)."
-    },
-    {
       "id": 18,
-      "title": "Vì sao Ngoại hạng Anh ngày càng khó thắng?",
-      "link": "https://vnexpress.net/vi-sao-ngoai-hang-anh-ngay-cang-kho-thang-5160959.html",
-      "date": "Mon, 28 Dec 2026 11:22:37 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/28/ap26353674339635-1798430853-1905-1798431562.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=hvBau_QQxvwkl2yuQE0ong",
-      "content": "Anh- Sự trở lại của bóng dài, những cuộc đấu tay đôi và các tình huống cố định phản ánh giai đoạn chuyển giao chiến thuật của Ngoại hạng Anh sau thời Pep Guardiola và Jurgen Klopp."
+      "title": "4 cựu sao Man United góp mặt trong đội hình thất nghiệp - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDU3N2gycHpIeEE4WGxuV0NuY1FQYU16SXk0Q2huVXpIQ3hsSDh3NWVaWEhEbTdsT2R2a3Utb28taFBsdzN1LTM1MTcxYTd1YmJ3d09Dak5YejZqbkJ6cGpva1EzRXhDUG9ucG9nc2oyeGZmdU9ydFFnNjJqcTJ1UUZfOHNaV1dETHpqUmVKazBsei12Q0xCM0xBTTlYdC1TTk5ZcGlsSlFGdnhfdUVRNFRB0gG3AUFVX3lxTE9GM3ZfTWdnMTI5ekcwaGhneXFnV1pKeGlpOVFEdFhpbHpvT0FHWEVibExEei1Dd1VpaHNSd3dYZ3RjRHlWY0ZiQnNPeXVDcFVzdXRuOTRSUnFMX2VrTFpSRXFGREVaTEFBbWtMTm93bVN2UEFBYW9qenpxM3dZeXJIcnBQNDlTMTFtT28yeWtmVTZ4NWR6TXJfUXVrU05FdjVtSS1VQ29rUmNvaW5PNThWbnIybmo1MA?oc=5",
+      "date": "Mon, 28 Dec 2026 12:32:29 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 19,
-      "title": "Ai đang làm nóng thị trường chuyển nhượng giữa mùa V.League? - Báo Tiền Phong",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXhHY2dWYk9ZOE5OdHk1d01VVFJvWlAwc1dsVjVEX19fa2c4SXBjVXprNGYtTFVlOFRfRkVmcEczblc5LWxMd2RBOEF5YWxCdHBrcm5OMmVYNllsc1oyVXJxVC1UaUhsVVRGZ09tMUgxVU8yYnRXaW9pYXZuWVEwTFEtejZ2UHF6RlZvdEpsOTVqb2NxSkZVQTFGYw?oc=5",
-      "date": "Mon, 28 Dec 2026 03:22:38 GMT",
+      "title": "De Bruyne bỏ tập, đếm ngược ngày rời Napoli - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzI2T1VkOG1hRmVtdmdJdTBhTk5xQTBqRkx0SjItUElubVk1Slc4b2JOOWlaNUROUUFsdGl5a2JHS2JzLWpWdTVmU2RpUUpNQVdTMW5XOXlINmJBNng2a0NHSGtzZnhrUEhDanZRdExwaWtIOUdZQk5TbHRZUktTUkdlYll6WEg5cXNHM0ZGZTJUVUhxMXFuR1c1d1dCR3M?oc=5",
+      "date": "Mon, 28 Dec 2026 11:55:06 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 20,
-      "title": "chuyển nhượng bóng đá ngoại hạng anh mới nhất - Ứng dụng trên Google Play - Tạp chí Văn nghệ quân đội",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWFORUFlTlBTZElqOGhfVWZYdm1qRGlHUnBQdnltVWF0NERqU0NwQk1nQ1FIdEtvMHRteElZaVFoSWcxaUViNFA1anF3a3YtWlBxSUJCaFF6SnFvYTI3RVFnUmlFM1hNLXNnRjlUNl9wbDFWMUtGNkJ2R2FyQTdHMmlZMkpzOFJmV3VLbUlwUEVQNUhWeWc?oc=5",
-      "date": "Mon, 28 Dec 2026 02:30:00 GMT",
+      "title": "Hazard tự nhận ngang trình Ronaldo, nhưng kém Messi",
+      "link": "https://vnexpress.net/hazard-tu-nhan-ngang-trinh-ronaldo-nhung-kem-messi-5161192.html",
+      "date": "Mon, 28 Dec 2026 18:48:07 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/28/1-belgium-v-portugal-uefa-euro-5272-4391-1798457340.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=OwUBlAPYuxmVwPoxJ4sjrg",
+      "content": "Cựu tiền vệ Eden Hazard cho rằng ở thời kỳ đỉnh cao, anh không thua Cristiano Ronaldo về khả năng chơi bóng, nhưng chưa từng đạt đến trình độ của Lionel Messi."
+    },
+    {
+      "id": 21,
+      "title": "Điểm tin bóng đá tối 28/12: Barca có lợi thế ở thương vụ Haaland - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdS1iSGdhT25BeHhSX2RQVXBkZGFGS0VxRjg1ZHRmaGRPenNyajVxejc5bHFySV84cm1XbUtGMFBucjgwNFY4ZVl1bnUzTzJSZmFFVkhyRVh2MEhfSFJNWTVzY08tR0dOeGZxeXd6bUhCWlBOYzR0QlBiMGk3Q2VBbk0zLTY3SWFXNW5Td3Z5YXd2ZzRKclZDSXpaUkJLRzFWUnRuSnd3Q0xOenZubGlyYXFfbGvSAboBQVVfeXFMT25mRERaN0hJT1ZFUEhBSkNWLVJUOGJTSU9sLUJ4UERDNzNUbXEyTmtybTZsVHdSZ285WU1OM09LN2lfZ2poM0pSQjI4VDloaFktTnlGVzRkWDRKaG5ocWVVUjNKaVJoLWNvX2d3OV8ycmlFVGUyYU9ycldBbnE4WVBtd1ZjU0NmbkxfMnh2Tl9sVWFNNWVBWlpybU5mSzhyNl83NDVnUm40a2o5REZZbk9SZWlOVFFNQmNB?oc=5",
+      "date": "Mon, 28 Dec 2026 11:07:04 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 21,
-      "title": "Premier League rất cần Haaland ở lại Man City",
-      "link": "https://laodong.vn/bong-da-quoc-te/premier-league-rat-can-haaland-o-lai-man-city-1823703.ldo",
-      "date": "Sunday, 27 December 2026 18:12:07 +07:00",
-      "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": ""
-    },
-    {
       "id": 22,
-      "title": "Bom tấn chuyển nhượng giữa mùa V.League, anh là ai? - Bongda24h",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWFFnZ2x2N3pKTkt1RE1ScmNrSlo4Y29CWG9fOWZLV29aRE1JYkFYckFVRDNfcDJ6dlR1RXJlMmItWVVuWUlsWm9jTHdyclF6UVJmR1c0bWFCNDgxMFJldXZGVVNyTUtHSG9tV05udHk5SlNPWTZETlVhemFVTC1ZSzdMdE41aUdOR3pJLUdSVmxDTHNLaTFjT0JwOE90TTV2b29fMUZR0gGrAUFVX3lxTE9lZlhNTUNkVjJyb1JBVE4zUVJRUjdxelNlYUk3TWtRV0VqLVdpMW9aX2ZHZTg5QU93ZkcwcmJ3d2U5NW5GUTF1R1lYMTFYTWszSTB2SlRDZ1pzUDBPcWVCQ0tLdFQyUmFQLU1aTy1MbDV6QmZyZzVBOEoybjUxSVBzUVFQSU8xT3J5aWIwdzlkb0NjWVBSdkJHM2lWTjNhTUVPcjhIYl92ZTNkVQ?oc=5",
-      "date": "Mon, 28 Dec 2026 09:24:10 GMT",
+      "title": "Romano xác nhận Diallo muốn rời MU, người đại diện bắt đầu tìm bến đỗ mới - bongda.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmZKR3c5aFNwQ19FcjNQZUJsME50SlRoaFJGZUY4cGFzNXRFS0xnLU1ZWWpRVTNodlptTFI1Z0hPR1BENVA5U3c0RERiZDAxX3FQaE5UM0FaM3MtektSa016akt5bl8yNGhPTUtHNld5dXNUVkZXZWpORFM3U3lySXFBbU1ZQ2dNZ21pbEhjTlVJSDVyQ2tvTGxadGR6TWROZ0Y1QmtNdnFhNTg?oc=5",
+      "date": "Mon, 28 Dec 2026 10:47:48 GMT",
       "source": "Google News VN",
       "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 23,
-      "title": "Ranking Kansas State football's biggest transfer portal needs for 2027 - The Topeka Capital-Journal",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS1liWDFkanNpeWNsQkNyT040MDF3dk1tTUZxemlZRmplYUp5SFUwMU1RNTV3Z1FFLUVTVjZoU0tvZmpBQ3owMTIzc2dldktMcTI0enZqMVVDbjVzS0k3MU16Y2xubUQza1lwbEkyVWZIcjc4d01yYkJDQ3NKSE9MTDc5OHZWUGlYSlpPSVlnQlhWRDdMc0pDakM0M3g2cVhYRXNKVkVuVHMtOHJ1WWJoZVZVMThIWGJhRlJ6Q0haeGxFS2l0NTd3UEZYR2FEWWlQSmZEU0xnU3NsWjRZSFFET1pab0hZTm8?oc=5",
-      "date": "Mon, 28 Dec 2026 09:02:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 12:02:20 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
+      "content": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season."
     },
     {
       "id": 24,
-      "title": "Nhận định trận Tottenham vs Brighton tại Premier League",
-      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-tottenham-vs-brighton-tai-premier-league-1823967.ldo",
-      "date": "Monday, 28 December 2026 11:21:49 +07:00",
+      "title": "Herbalife Việt Nam khép lại chuỗi giải chạy VnExpress Marathon 2026 tại Hải Phòng",
+      "link": "https://laodong.vn/the-thao/herbalife-viet-nam-khep-lai-chuoi-giai-chay-vnexpress-marathon-2026-tai-hai-phong-1824052.ldo",
+      "date": "Monday, 28 December 2026 17:44:25 +07:00",
       "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
     }
   ]
