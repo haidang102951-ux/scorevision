@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 00:38:52 +0700",
-  "total": 21,
+  "updated_at": "2027-01-01 05:59:26 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
@@ -13,6 +13,24 @@
     },
     {
       "id": 2,
+      "title": "MU 2 trận sạch lưới vẫn chưa yên tâm, nhắm 2 sao Real vá hàng thủ (Clip tin nóng Bóng đá 24H) - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeG43NVY0RnNNRjItTUx0QXo1LTNOOVZORkJPWnFKQ3M1S2J3SXJpM0owelBIb3QzeHdFYndiZDNIeURkYmJSa1pGeHllTGdIWGs2ZTZzVHNxSkI4dGdSZDNmdlB0SnNkclhqcXdTLW1kSXBVS0swY2tMT2hqMnhQeXR3RF9ha3E0Tk00a2NxejJDUDBvc2MtWFJfNUhJZERJOWFVcUxnaEFrZFJlSHRyc3pTX1hGV0oyTXgtSV9DUEotck1nc1BoeUIxTjJXYVhLQll2Wg?oc=5",
+      "date": "Thu, 31 Dec 2026 21:11:08 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 3,
+      "title": "Từ 45 triệu euro đến 250 triệu euro: Transfermarkt nhìn lại 22 năm kỷ lục giá trị chuyển nhượng - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBQUdLc3lvanQ3S1FveVFCSmdTTUFJeGxXenhyQzhkTTJnby1JaVo1RFZ4d0tVUkc1ZXpIODl1bWFyU1pTdkRhZXRleFg3S21KNEl3R1ZsUQ?oc=5",
+      "date": "Thu, 31 Dec 2026 18:52:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 4,
       "title": "Chuyển nhượng V.League 31/12: HLV Kim Sang Sik nhận lương khủng; Xuân Son khiến sao nhập tịch rời đi - Techz.vn",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTzhYUm1UT19nek5najZlNG9WOEFLbDd3NUI1SzlENzVyeVlKLXlyYVY1VGU5bnRZM25rM0FBNXhZanFBSkFQcjBnOU9abTZOdS0tOTU5aTJ2MEliZi10X2dYUFJNNGR4WlJuOExrY1ZjU0JLRVo0N1oxWG94aUM0c09WbnhUYjNoa1JDQ2tuMTZWRERidEhUMTQ0VFhvdjBXU0h4SGFUek1NRTY0SktyTm8tSmo2M09pQkFaWEtGQWRQemdjcFc2Q0Zhc3FPWWtSQzBWNklYSVgyTllp?oc=5",
       "date": "Thu, 31 Dec 2026 14:29:26 GMT",
@@ -21,7 +39,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "Báo Indonesia bất ngờ nhắc đến hợp đồng của VFF với HLV Kim Sang-sik kèm mức lương",
       "link": "https://thanhnien.vn/bao-indonesia-bat-ngo-nhac-den-hop-dong-cua-vff-voi-hlv-kim-sang-sik-kem-muc-luong-185261231134928366.htm",
       "date": "Thu, 31 Dec 26 14:11:00 +0700",
@@ -30,7 +48,7 @@
       "content": "Trang báo Indonesia quan tâm đến việc Liên đoàn Bóng đá Việt Nam (VFF) sắp gia hạn hợp đồng với HLV Kim Sang-sik, đi kèm nhiều nhận định về chuỗi thành tích đã qua cũng như áp lực đang chờ vị thuyền trưởng người Hàn Quốc."
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "Tiền đạo Việt kiều bất ngờ với sự khắc nghiệt ở V-League",
       "link": "https://vnexpress.net/tien-dao-viet-kieu-bat-ngo-voi-su-khac-nghiet-o-v-league-5162279.html",
       "date": "Thu, 31 Dec 2026 14:01:02 +0700",
@@ -39,16 +57,7 @@
       "content": "Hà Nội- Aymeric Faurand-Tournaire ấn tượng với cường độ tranh chấp, khả năng thích nghi với thời tiết của các cầu thủ V-League và khao khát chơi cho đội tuyển Việt Nam."
     },
     {
-      "id": 5,
-      "title": "Tiết lộ thêm về vụ tai nạn làm thủ thành Brazil thiệt mạng trên biển",
-      "link": "https://tuoitre.vn/tiet-lo-them-ve-vu-tai-nan-lam-thu-thanh-brazil-thiet-mang-tren-bien-100261231150757607.htm",
-      "date": "12/31/2026 3:34:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/diogenes-thu-mon-santos-brazil-2-17987043081551406202057-0-0-524-1000-crop-179870436413679873164.jpg",
-      "content": "Chiếc tàu chở người đồng đội của Neymar là thủ môn Diogenes Vinicius và gia đình gặp nạn tại Brazil khi đang di chuyển với tốc độ cao, chỉ có một chiếc áo phao."
-    },
-    {
-      "id": 6,
+      "id": 7,
       "title": "Pochettino tiết lộ kế hoạch chuyển nhượng cầu thủ của MU - Bongda24h",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1ViUjV3YUdWN083aGJGUVYtczlGQ2Y0dlBFQ3k2N2luMEZFVVQ4dGhnaXZDSE1WTVY0d0pPcmk2dW8tckV2SGJsUnpuU1NFXzFSWXVTZ0ZDRzM4TzBjZ05MRVNxWUtsamtJcEU0OVhBdzVsX09sQ1pLdUYwUXBlS1BybzF6Y2dLdWl1LVEtZ1B3c09hMkEzMFhHZUJoaE9KdEljTzdiVzHSAa4BQVVfeXFMTjVyTVdsTDVrTHFtaG5ZbHhuLS1JUG1uYnVzMVFzSnk4UXFFTlFKSXpkbW9ZR0I4M0lUS1AxZHM4Vk90a0cyMjdjNG8yTDJ4WXpDY1RLNDJmczBLSWxGckZZMTB2MGoyb3JhNE1SMGxtbTllVW1DRWRUeDRvUHVqc19scldRSEhkZVNSUW53dmlKRFE0NURvdU5pV0NmTHU1T0pmNlBTN3E5R2Foc2t3?oc=5",
       "date": "Thu, 31 Dec 2026 03:02:52 GMT",
@@ -57,7 +66,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "MU bất ngờ săn sao Argentina, Tottenham cay đắng với \"cú lừa\" từ Man City (Clip tin nóng) - Tin tức 24h",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRDTzlJT3hvWEt2eUozZVBvM3ExMGpkTm1KTUtvSmlYNWk3WUZPbFRYTXdydTR6a1VBdHlIV1VmQmNWYUM1WTVLaVEzRURWdmozbE9yYWUyS05fbUVmdWxMcFBkU0xPT3FUU3RHbHhsUmdwMFRLUGN4LVdMMk5UUElYaDJNdHBQTmZpMW5ONUp4QzJ4cXVqaGhUUmpfc1I5dkpUcTBnaTVJZVhFUF9vMkF2Tk1yZlZfWThmS0xNRTRZSmpUZVR1cmZDNDA?oc=5",
       "date": "Tue, 29 Dec 2026 22:59:28 GMT",
@@ -66,7 +75,43 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 8,
+      "id": 9,
+      "title": "Ngoại hạng Anh: Cửa sổ chuyển nhượng mùa đông mở cửa, Vinicius Junior lại được liên hệ với Arsenal - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iaVdIN0lrLXVUSDU5SnRIRGNYWWVZQlc0MGRtWm44cDJVQnVDVENfWC1UbW5mX1R2RXRhcVAwSVRfcTVKSm51MENRTnBDYS1qODQzU002WQ?oc=5",
+      "date": "Thu, 31 Dec 2026 19:15:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 10,
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "link": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "date": "Thu, 31 Dec 2026 14:33:27 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 11,
+      "title": "Tiết lộ thêm về vụ tai nạn làm thủ thành Brazil thiệt mạng trên biển",
+      "link": "https://tuoitre.vn/tiet-lo-them-ve-vu-tai-nan-lam-thu-thanh-brazil-thiet-mang-tren-bien-100261231150757607.htm",
+      "date": "12/31/2026 3:34:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/diogenes-thu-mon-santos-brazil-2-17987043081551406202057-0-0-524-1000-crop-179870436413679873164.jpg",
+      "content": "Chiếc tàu chở người đồng đội của Neymar là thủ môn Diogenes Vinicius và gia đình gặp nạn tại Brazil khi đang di chuyển với tốc độ cao, chỉ có một chiếc áo phao."
+    },
+    {
+      "id": 12,
+      "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+      "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+      "date": "Thu, 31 Dec 2026 14:33:21 EST",
+      "source": "ESPN Soccer",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
+    },
+    {
+      "id": 13,
       "title": "Ngoại hạng Anh: Enzo Fernández lập kỷ lục chuyển nhượng 2026 với 145 triệu euro đến Man City - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5TjFiN3NiMzJVdUU0a0w0V1FRc2UtUUNVMnNBVFh5OU44U0ZvVkU0VjZ3VF9sbW5URUNjTmZEd3FENm41QWtmaGMyQWhQQVBJdUtIRmxtYw?oc=5",
       "date": "Thu, 31 Dec 2026 11:48:00 GMT",
@@ -75,7 +120,16 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 9,
+      "id": 14,
+      "title": "January transfer window 2027: what every Premier League club wants - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5",
+      "date": "Thu, 31 Dec 2026 17:56:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 15,
       "title": "Trật tự được lập lại ở V-League",
       "link": "https://thanhnien.vn/trat-tu-duoc-lap-lai-o-v-league-185261231205347683.htm",
       "date": "Fri, 01 Jan 27 00:00:00 +0700",
@@ -84,7 +138,7 @@
       "content": "Sau giai đoạn đầu đầy biến động, những 'ông lớn' đã dần trở lại các vị trí dẫn đầu quen thuộc trên bảng xếp hạng khi lượt đi V-League khép lại."
     },
     {
-      "id": 10,
+      "id": 16,
       "title": "Bóng đá Việt Nam khép lại năm 2026 với những cột mốc lịch sử",
       "link": "https://thanhnien.vn/bong-da-viet-nam-khep-lai-nam-2026-voi-nhung-cot-moc-lich-su-185261229164939529.htm",
       "date": "Fri, 01 Jan 27 00:00:00 +0700",
@@ -93,88 +147,7 @@
       "content": "Từ lần đầu bảo vệ thành công chức vô địch ASEAN Cup của đội tuyển, tấm HCĐ U.23 châu Á đến dấu mốc lịch sử tại U.17 World Cup, bóng đá nam chúng ta trải qua một năm 2026 nhiều cảm xúc."
     },
     {
-      "id": 11,
-      "title": "January transfer window 2027: what every Premier League club wants - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5",
-      "date": "Thu, 31 Dec 2026 15:38:00 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 12,
-      "title": "Cầu thủ Việt kiều của Hà Nội FC đặt mục tiêu lên tuyển Việt Nam",
-      "link": "https://laodong.vn/bong-da/cau-thu-viet-kieu-cua-ha-noi-fc-dat-muc-tieu-len-tuyen-viet-nam-1825970.ldo",
-      "date": "Thursday, 31 December 2026 22:26:37 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 13,
-      "title": "Sao 16 tuổi JJ Gabriel rời Man United sang Real từ 1/1 - yeuthethao.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNazIwbXhEZzJzRnBlUmUtbjJxNW5JbjEyV014SDcxZWVLRUFzVmtieXBhRldnazREdjlYRTgtazBERTlHV2t6S0t5ZVh0UUN4MDhmT1pDTlJKN0VjZGR6NDZCRXhzV2NiaGtLSjJsM0hhYjlMS01ZelZjNWkyeFVCVUdqSV9wMENMLXY2dXNXTzJKbzRoeGUw?oc=5",
-      "date": "Thu, 31 Dec 2026 15:53:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 14,
-      "title": "Chuyển nhượng MU 31/12: MU chọn 2 sao Real Madrid; Ngã ngửa vụ 'quái vật' 30 bàn/28 trận - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFBCb1hwQWt1SWIyUHlkMl91SW0zOXQ1Mk1jV2Nzd1NVcGdlbko4SDFDSjJhTi1hRHlBYlNFSlIzQnhvQm1fQWdpeDFwNUxNSnVySFJMUFlGaWV2UUxxTHlFNlppWEJLTl9SaWZCSmJ6ek1DbEVLRFlCTkpHZ3cxMnNXeVQ4RTdqQU5KYl9ZcXJHYzhZMno0bGhhaU1heWljd0psdHBMTWpiZGhGMFk4VDVNbUhKU1kwS3ktV1ZFMlFYYnJ4UXc?oc=5",
-      "date": "Thu, 31 Dec 2026 13:58:11 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 15,
-      "title": "Tin chuyển nhượng 31/12: MU tính lấy người của Amorim, Chelsea đẩy sao 75 triệu Bảng - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0NCVDJ3cENRZU9VN0Y5UXNSTmNBTldOOWpCcGpiNjlZdlRDMk13VXoyaGREYm9XWTREWm1Hb09aZVFjOFRYYi03ZUhRLVZycmhaTHRReUJfMlo2dE9Ya2hqZVF1YWU0WkU5bzJwQ0kxck53TzFXRWtlejlLMGNjTURwRDNNeS1wWFdrODg0c3FWRW4wOUpVejRtYVZKalQ1SVZtYXpqOXc2eWprWUxxREREblZfSlNrbjFwYU42UmQtTHE2NnBn?oc=5",
-      "date": "Thu, 31 Dec 2026 13:48:23 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 16,
-      "title": "Man City chi 145 triệu euro mua Enzo Fernández, thương vụ đắt nhất năm 2026 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44M3dqRUxibFB1eE4yRkItSE1wVElMVS1aTC00cWdmSjJKRWVvS1RyeGd5SnY1TkRhSjFDQ1o1WmNtWHBNekhxRmNKeGVDem8?oc=5",
-      "date": "Thu, 31 Dec 2026 14:35:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
       "id": 17,
-      "title": "Thể Công Viettel đón “công thần” trở lại để đua trụ hạng V-League 2026/27 - VOV.VN",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZk8tUDVJbTcyRU1HQy1zdWdfd2w3QXlXd1k4VVlyYU5mOXpaczdIQkgzS2djLTBzX0xkN3BWSk9iTzVNMFhncEJ4aUtUcDhoQWgtZUlCcjQ4Y2FvSXNIZkU0NGY4RkRoemtDVFRsOGFGSm1qWkJnM210SXZ3RXNJM2tVaWVLMEpRdE4tRFBYV21ITUs1MkxhMVhpeURBbWRobGhBU0xrU2c0T01wTlpv?oc=5",
-      "date": "Thu, 31 Dec 2026 13:32:06 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 18,
-      "title": "Những dấu ấn nổi bật của cờ vua Việt Nam năm 2026",
-      "link": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-co-vua-viet-nam-nam-2026-100261231130958267.htm",
-      "date": "12/31/2026 7:30:00 PM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/555550991207c49014d1ek-2-17986966741712014739716-0-368-735-1772-crop-179872103898221639070.jpg",
-      "content": "Khép lại năm 2026, cờ vua Việt Nam để lại nhiều cột mốc đáng nhớ trên bản đồ quốc tế lẫn đấu trường quốc nội."
-    },
-    {
-      "id": 19,
-      "title": "Cựu trợ lý HLV Polking bất ngờ làm thầy Xuân Son, CLB CAND biến động nhân sự cấp thượng tầng",
-      "link": "https://thanhnien.vn/cuu-tro-ly-hlv-polking-bat-ngo-lam-thay-xuan-son-clb-cand-bien-dong-nhan-su-cap-thuong-tang-185261231124519552.htm",
-      "date": "Thu, 31 Dec 26 13:25:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/1798695523945205546682428853036359234148946118374942ff6f2fd9688a7e8560ce56a75c18a0-17986955528901817684438-0-0-1047-2000-crop-17986958121672066869044.jpg",
-      "content": "Sau khi đưa Nguyễn Xuân Son về theo dạng cho mượn, CLB Công an nhân dân (CAND) tiếp tục có những động thái đáng chú ý nhằm củng cố lực lượng trước giai đoạn 2 giải hạng nhất 2026-2027."
-    },
-    {
-      "id": 20,
       "title": "Tin nóng bóng đá 30.12: Mbappe bám đuổi Raphinha tại La Liga",
       "link": "https://laodong.vn/video-the-thao/tin-nong-bong-da-3012-mbappe-bam-duoi-raphinha-tai-la-liga-1825279.ldo",
       "date": "Wednesday, 30 December 2026 18:30:00 +07:00",
@@ -183,13 +156,49 @@
       "content": ""
     },
     {
-      "id": 21,
-      "title": "Nhận định trận Leeds United vs Everton tại Premier League",
-      "link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-leeds-united-vs-everton-tai-premier-league-1825772.ldo",
-      "date": "Thursday, 31 December 2026 19:30:52 +07:00",
+      "id": 18,
+      "title": "Cầu thủ Việt kiều của Hà Nội FC đặt mục tiêu lên tuyển Việt Nam",
+      "link": "https://laodong.vn/bong-da/cau-thu-viet-kieu-cua-ha-noi-fc-dat-muc-tieu-len-tuyen-viet-nam-1825970.ldo",
+      "date": "Thursday, 31 December 2026 22:26:37 +07:00",
       "source": "Lao Dong",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": ""
+    },
+    {
+      "id": 19,
+      "title": "Thể Công Viettel đón “công thần” trở lại để đua trụ hạng V-League 2026/27 - VOV.VN",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZk8tUDVJbTcyRU1HQy1zdWdfd2w3QXlXd1k4VVlyYU5mOXpaczdIQkgzS2djLTBzX0xkN3BWSk9iTzVNMFhncEJ4aUtUcDhoQWgtZUlCcjQ4Y2FvSXNIZkU0NGY4RkRoemtDVFRsOGFGSm1qWkJnM210SXZ3RXNJM2tVaWVLMEpRdE4tRFBYV21ITUs1MkxhMVhpeURBbWRobGhBU0xrU2c0T01wTlpv?oc=5",
+      "date": "Thu, 31 Dec 2026 13:32:06 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 20,
+      "title": "Những dấu ấn nổi bật của cờ vua Việt Nam năm 2026",
+      "link": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-co-vua-viet-nam-nam-2026-100261231130958267.htm",
+      "date": "12/31/2026 7:30:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/555550991207c49014d1ek-2-17986966741712014739716-0-368-735-1772-crop-179872103898221639070.jpg",
+      "content": "Khép lại năm 2026, cờ vua Việt Nam để lại nhiều cột mốc đáng nhớ trên bản đồ quốc tế lẫn đấu trường quốc nội."
+    },
+    {
+      "id": 21,
+      "title": "Xuân Son đi Nghệ An, có thể sớm đá cho Công An Nhân Dân ở Cúp quốc gia",
+      "link": "https://tuoitre.vn/xuan-son-di-nghe-an-co-the-som-da-cho-cong-an-nhan-dan-o-cup-quoc-gia-100261231174813998.htm",
+      "date": "12/31/2026 6:26:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/nguyen-xuan-son-1757044345653975817010-0-0-1284-2452-crop-17987140297612060413106.jpeg",
+      "content": "Tiền đạo Nguyễn Xuân Son có tên trong danh sách cầu thủ CLB Công An Nhân Dân đi Vinh để chuẩn bị cho trận đấu Sông Lam Nghệ An tại Cúp quốc gia 2026-2027."
+    },
+    {
+      "id": 22,
+      "title": "Loạt chân sút đẳng cấp đổ bộ giải hạng nhất: Cựu vương V-League lo lắng",
+      "link": "https://thanhnien.vn/loat-chan-sut-dang-cap-do-bo-giai-hang-nhat-cuu-vuong-v-league-lo-lang-185261231160916731.htm",
+      "date": "Thu, 31 Dec 26 18:11:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/anh-man-hinh-2026-12-31-luc-16-01-12-17987079164651716806184-109-33-1073-1874-crop-17987079508261400952110.png",
+      "content": "Đưa về những chân sút đẳng cấp như Nguyễn Xuân Son, Daniel Passira, CLB Công an Nhân dân thực sự quyết tâm cho mục tiêu giành vé lên chơi V-League. Nhóm đầu bảng, nhất là cựu vương Becamex TP.HCM lập tức phải chịu sức ép."
     }
   ]
 }
