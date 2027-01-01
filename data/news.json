@@ -1,9 +1,27 @@
 {
-  "updated_at": "2027-01-01 19:00:31 +0700",
-  "total": 21,
+  "updated_at": "2027-01-02 02:39:05 +0700",
+  "total": 22,
   "items": [
     {
       "id": 1,
+      "title": "Lịch thi đấu đội tuyển Việt Nam năm 2027 mới nhất: Hai đơn vị mua bản quyền, phát kênh nào?",
+      "link": "https://thanhnien.vn/lich-thi-dau-doi-tuyen-viet-nam-nam-2027-moi-nhat-hai-don-vi-mua-ban-quyen-phat-kenh-nao-185270101172341523.htm",
+      "date": "Sat, 02 Jan 27 00:24:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/17906885185071541684032607809825g18604563220877664215bb90843fee16642a3bd49f2cdd34542-1798798707884809951289-58-115-1338-2560-crop-1798798944726817144999.jpg",
+      "content": "Năm 2027, đội tuyển Việt Nam sẽ chinh chiến ở 2 đấu trường quan trọng là vòng loại thứ hai World Cup 2030 và VCK Asian Cup 2027. Nhiệm vụ trước mắt của thầy trò HLV Kim Sang-sik là bảo vệ vị trí trong tốp 100 FIFA."
+    },
+    {
+      "id": 2,
+      "title": "10 ngôi sao ghi dấu ấn bóng đá Việt Nam 2026: Đình Bắc góp mặt - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFdjRUp2OHRBMFM2ZDMzeHZtUWdOUDkyMzJNTkhOS1dlalJScS1zbjF0ZGpfMDEwSEFTUDJOaE1haXcxSERnVGwxRHY0Ynp2UlJtdjA5dkFpQVRueU5qS2lfaEMxem9TSUhuS0p5V3MtZXZjc29VQ3B2NXpWTGZFcmY2MjNSUE9xSFJTeF9RNkRyNDNPMnVaYmRpNVlEZjNuZ1BmN9IBqgFBVV95cUxQck5rRnRudUI0UlFGbGxUdFpTY2NZOFZYaHM3bmZlaTFodDh1Y25OOTJxeHlCNmsyQ040V0JKcWVnY1ZlTHIxR1VKYnlKRjBoUmZrQ1JTNHRnMl9uRi1ZMldPOXNkXzRiZ1l1eVFoN3VVQ3U1UVU3bVVWYl93VWhpd2kyRnNrdlRINEhhRmVaVzc5Q1lVazZ0Ri1mQlEyNC1RaFJ4Z0Y1enQwQQ?oc=5",
+      "date": "Fri, 01 Jan 2027 11:45:36 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 3,
       "title": "Chờ 3 ngôi sao nhập tịch của đội tuyển Việt Nam 'trở lại đường đua'",
       "link": "https://thanhnien.vn/cho-3-ngoi-sao-nhap-tich-cua-doi-tuyen-viet-nam-tro-lai-duong-dua-185270101133558165.htm",
       "date": "Fri, 01 Jan 27 13:39:00 +0700",
@@ -12,7 +30,7 @@
       "content": "Xuân Son, Hoàng Hên, Tài Lộc đều góp công giúp đội tuyển Việt Nam bảo vệ thành công chức vô địch ASEAN Cup 2026. Nhưng bước sang giai đoạn cuối năm, cả 3 cùng đối diện bài toán thể trạng và phong độ, trong lúc phía sau, hàng loạt gương mặt khác đang chờ cơ hội."
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "Chuyển nhượng V-League mới nhất: CLB CA TP.HCM tăng cường ngoại binh \"mới toanh\" - VOV.VN",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU52YlVmRzJlRi1oY0pfWHNKUW9hNjhPR3Z0S1FzanN1bURheWZTSjBCTnhOM0Fra3I3Qml1U196aTQtNGJ5TUg2NFVxcENkY0ktalo5eGdrYlMwdmxKbW5UZHJGS3k2MEpKLW81X0Y3V08tZ3pkaGNsMnJNd1kzamtwRUIxa2NDYWh3bnFQSW5ueDlYa3RfaVRvRnVoWnR2ZjAwWUM5VG94ZWl2V3JwaVE3THE4dFk?oc=5",
       "date": "Fri, 01 Jan 2027 04:00:01 GMT",
@@ -21,16 +39,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 3,
-      "title": "Bóng đá Việt Nam lại săn vé World Cup: VFF chọn 'tướng' nào, Roland hay Hoàng Anh Tuấn?",
-      "link": "https://thanhnien.vn/bong-da-viet-nam-lai-san-world-cup-vff-chon-tuong-nao-roland-hay-hoang-anh-tuan-185270101151737902.htm",
-      "date": "Fri, 01 Jan 27 15:35:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/hat-17891119055491166971360-32-0-939-1733-crop-1798792097772790893801.jpeg",
-      "content": "Để trở lại hành trình đua vé World Cup, U.17 Việt Nam sẽ nhắm mục tiêu lọt vào tứ kết U.17 châu Á diễn ra vào tháng 5.2027."
-    },
-    {
-      "id": 4,
+      "id": 5,
       "title": "Ronaldo gặp thử thách lớn ngay đầu năm mới, Messi gây tò mò vì động thái bất ngờ",
       "link": "https://thanhnien.vn/ronaldo-gap-thu-thach-lon-ngay-dau-nam-moi-messi-mac-ao-la-gay-sot-185270101090333196.htm",
       "date": "Fri, 01 Jan 27 09:08:00 +0700",
@@ -39,124 +48,34 @@
       "content": "Ronaldo sẽ ra sân thi đấu cho Al Nassr trong trận derby Riyadh gặp đại kình địch Al Hilal tại vòng 17 Saudi Pro League lúc 23 giờ 30 ngày 1.1 đầu năm mới. Trong khi đó, Messi gây tò mò khi xuất hiện với trang phục lạ."
     },
     {
-      "id": 5,
-      "title": "Chu kỳ mới của đội tuyển Việt Nam",
-      "link": "https://thanhnien.vn/chu-ky-moi-cua-doi-tuyen-viet-nam-185270101143938262.htm",
-      "date": "Fri, 01 Jan 27 15:44:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/vietnam-dailoan-2-17944059745411954389043-337-175-1473-2344-crop-17987901236301840103872.jpg",
-      "content": "Để không 'ngợp' ở biển lớn châu Á, đội tuyển Việt Nam phải tự nâng tầm lên đẳng cấp mới trong năm 2027."
-    },
-    {
       "id": 6,
-      "title": "Serie A mở cửa chuyển nhượng đông 2027 sớm nhất từ 28/12, Ligue 1 đóng lúc 19h59 ngày 1/2 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rVUNoVXVLN0htcjl4NnZuVlhBb1VSdkRQdUd5LThJdzN1ZGdCVjRCVVlaOUllUjlHNGJxaDF5M1IwT3BuWEg4MkU2MVlYc0k?oc=5",
-      "date": "Fri, 01 Jan 2027 08:19:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "U.23 Việt Nam khát khao chinh phục vũ đài châu lục",
+      "link": "https://thanhnien.vn/u23-viet-nam-khat-khao-chinh-phuc-vu-dai-chau-luc-185261230172857125.htm",
+      "date": "Sat, 02 Jan 27 00:26:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/30/tnw-u23-vn-17986265075571001776755-8-0-544-1024-crop-1798626895018130802562-17986269192201388940137.jpg",
+      "content": "U.23 VN bước vào năm 2027 với hành trình mới, nơi 4 giải đấu liên tiếp với độ khó tăng dần sẽ là phép thử cho tham vọng vươn tầm châu Á của bóng đá trẻ nước nhà."
     },
     {
       "id": 7,
-      "title": "Dấu ấn chuyên nghiệp từ đội ngũ giám sát, trọng tài tại TNSV Việt Nam 2027",
-      "link": "https://thanhnien.vn/dau-an-chuyen-nghiep-tu-doi-ngu-giam-sat-trong-tai-tai-giai-tnsv-viet-nam-2027-185270101132147255.htm",
-      "date": "Fri, 01 Jan 27 13:46:00 +0700",
+      "title": "Bóng đá Việt Nam lại săn vé World Cup: VFF chọn 'tướng' nào, Roland hay Hoàng Anh Tuấn?",
+      "link": "https://thanhnien.vn/bong-da-viet-nam-lai-san-world-cup-vff-chon-tuong-nao-roland-hay-hoang-anh-tuan-185270101151737902.htm",
+      "date": "Fri, 01 Jan 27 15:35:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/tnw-anh-6-17987830261511137624358-54-0-1394-2560-crop-17987840870411124693037.jpg",
-      "content": "90 giám sát, trọng tài đã được VFF phân công làm nhiệm vụ tại vòng loại giải bóng đá Thanh Niên sinh viên Việt Nam 2027 - Cúp THACO. Trong đó có hơn một nửa là những người điều hành chuyên nghiệp."
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/hat-17891119055491166971360-32-0-939-1733-crop-1798792097772790893801.jpeg",
+      "content": "Để trở lại hành trình đua vé World Cup, U.17 Việt Nam sẽ nhắm mục tiêu lọt vào tứ kết U.17 châu Á diễn ra vào tháng 5.2027."
     },
     {
       "id": 8,
-      "title": "10 ngôi sao cần hồi sinh để cứu vãn mùa giải",
-      "link": "https://vnexpress.net/10-ngoi-sao-can-hoi-sinh-de-cuu-van-mua-giai-5156641.html",
-      "date": "Fri, 01 Jan 2027 14:00:00 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2027/01/01/vinicius-1798766190.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=BCFKVpimnkobWghGW6dueQ",
-      "content": "Vinicius Junior, Alexander Isak và Viktor Gyokeres nằm trong số những ngôi sao chưa đáp ứng kỳ vọng ở nửa đầu mùa 2026-2027, và cần tìm lại phong độ trong năm mới."
+      "title": "Enzo Fernández lập kỷ lục 145 triệu euro, Man City chi 375 triệu euro cho ba bản hợp đồng - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tazlTcFgyLUlTcGR2V2lBSVk5VXBQem8wNkw0X0Z2b2FwVDdwRzczY1hxTW5HU1hKVy01LV9RSGdDMjY1cTZ2dnI5b0dCYU0?oc=5",
+      "date": "Fri, 01 Jan 2027 13:35:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 9,
-      "title": "Chuyển nhượng mùa Đông mở cửa: Bayern hỏi mua Ngumoha, JJ Gabriel chính thức về Real Madrid - tin.skydoor.net",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlFON2dkUE1wMHFvSG5BUDBpQmZSbGg5VXFYZldfQi1LcFdfVlRfUVZGc0pDaE5yckZSSlE5RHFGTGxKYnRXeG9odktHUUhjM2ZTQk8yR3dWeUlhVjNsSTEyZ1FlQWlQU2p4TUhqZERVeXctcEs3VkQtanVtam13dTZHcW4yLU14MnFXWVZBdl9HOVlEWHNMNkl6T0RZQU11M0ZjckFKTQ?oc=5",
-      "date": "Fri, 01 Jan 2027 04:33:47 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 08:54:41 GMT",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6dbe/live/43618b70-fdff-11f1-b16b-6d56b4275ee4.jpg",
-      "content": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?"
-    },
-    {
-      "id": 11,
-      "title": "Arsenal 2027 predictions: Premier League glory, Champions League verdict, shock Luis Diaz transfer - Football London",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM2JYUjFqS2xHMGx3WXdoWVFYVlk2TDlVMjJ6NTZ4S3U0MmZsWDd4YzFySXNuenhmVTV1bDBQWklfYnBFQ2tkQVRvbzRseFFyTFZmSmtRc1p3MXJNYnZTb1pRWWJ0WllUdUJHa1ktWThYZE14WlRTS0h5dFE0R0o1YkltVU1TaDEwcGRDRUIyeWs1YThUcTA40gGcAUFVX3lxTE1Zbzlpa0U5RnNoTEpfQkZRZ0U0NnF3VnRYUnd1WUlLZ2VqRTBsX0dwN2VhVzU0MnZ4bDFXUlFITU01Z1BkZmZTSUc3aWlhclBsQXpJRDU0M0ZXLTRpeVQ5R3RjUGZJQ2lrRzY1ZlNGNTJ3blQ4Q2lOY2VnVC1XY2RVWFFpOTN5UV9wRTRNNUJIelNmaUFvb0didTd1eQ?oc=5",
-      "date": "Fri, 01 Jan 2027 06:03:15 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 12,
-      "title": "Re-ranking all 157 Premier League signings from the summer transfer window - The Athletic - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGl4b0tmX0hYQ2lIV2UtLUt3b042ZlFZcG5XNEpkNEtoSlRzcTBGb01Vb1BoWHZmbmpOaTJFUjU3NHVKVjBuOHlJWlBNYV83TlBUNE1jNVlsRzh1cXB6Uy1XVTNxV2ZFWTVVaFRjZWIwY1JvZmRocUh4Mnc5Tl9KTDdoRXBUbnhfZ09HVFI0MmtOaGNsUHZDM1IxZw?oc=5",
-      "date": "Fri, 01 Jan 2027 05:15:30 GMT",
-      "source": "Google News EN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 13,
-      "title": "Lịch chuyển nhượng mùa đông châu Âu 2027: Serie A mở cửa, top 5 giải đóng ngày 1/2 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vd3lmXzIzTE01bXdMY0hmSUdRSlNxLVhhRGxIZElCZC1CcHBwZUlTY1JaX1g4NkhRcC1TcmRHMlZDM01ScjljQXk5SzJkYlY3VENBcmhxQQ?oc=5",
-      "date": "Fri, 01 Jan 2027 05:09:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 14,
-      "title": "Báo Malaysia chua xót vì bê bối nhập tịch, gọi đội tuyển Việt Nam là 'đối thủ truyền kiếp'",
-      "link": "https://thanhnien.vn/bao-malaysia-chua-xot-vi-be-boi-nhap-tich-goi-doi-tuyen-vietnam-la-doi-thu-truyen-kiep-185270101112158138.htm",
-      "date": "Fri, 01 Jan 27 11:58:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/17911958944269084670912693770808g826178129474503540487f0622cf5bbb346bffd0c898eb1ae36-1798777105125316107974-0-0-1600-2560-crop-1798777206920871444893.jpg",
-      "content": "Nhìn lại năm 2026, New Straits Times (Malaysia) viết bằng giọng điệu chua xót: bóng đá Malaysia sa sút thê thảm vì bê bối nhập tịch, trong khi đối thủ truyền kiếp Việt Nam lại tăng điểm trên bảng xếp hạng FIFA nhiều nhất châu Á."
-    },
-    {
-      "id": 15,
-      "title": "Vừa về Việt Nam đá phủi, Ibrahim Maza lại lên tiếng về giấc mơ khoác áo PSG - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNENmbHQ2cVk0MC1tc2U1RmNYdTEtRUEydlJRTUttM2YyMjd3Y1RiekZSV01uZU9mNEgtQTFRR3h1X0pVWEU2akRXY2hPaDZJTWZKZVlSMmRLVnphMEN3LVBDYnRKS2VKT2FFa2piZG52akhyeXE4SjFvb0oySFphY2RBWFlJY0psQldXNmIwMW9rRG9jZTBydEdfR3NfRFhaMkhlYTYwU3g0X3F3eXRxc2gtYndwTmM?oc=5",
-      "date": "Fri, 01 Jan 2027 04:37:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 16,
-      "title": "Chờ màn ra mắt của Nguyễn Xuân Son tại CLB Công An Nhân Dân",
-      "link": "https://tuoitre.vn/cho-man-ra-mat-cua-nguyen-xuan-son-tai-clb-cong-an-nhan-dan-100270101102912676.htm",
-      "date": "1/1/2027 10:44:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/1/xuan-son-1798773944975308832956-34-0-668-1211-crop-17987740079011069537678.jpg",
-      "content": "Tiền đạo Nguyễn Xuân Son có thể thi đấu cho Công An Nhân Dân ngay trận gặp Sông Lam Nghệ An tại vòng 16 đội Cúp quốc gia 2026 - 2027, diễn ra chiều 2-1."
-    },
-    {
-      "id": 17,
-      "title": "Đình Bắc và những cầu thủ Việt Nam có thể tăng giá trị chuyển nhượng năm 2027",
-      "link": "https://laodong.vn/bong-da/dinh-bac-va-nhung-cau-thu-viet-nam-co-the-tang-gia-tri-chuyen-nhuong-nam-2027-1826028.ldo",
-      "date": "Friday, 01 January 2027 09:12:06 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 18,
       "title": "MU 2 trận sạch lưới vẫn chưa yên tâm, nhắm 2 sao Real vá hàng thủ (Clip tin nóng Bóng đá 24H) - Tin tức 24h",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeG43NVY0RnNNRjItTUx0QXo1LTNOOVZORkJPWnFKQ3M1S2J3SXJpM0owelBIb3QzeHdFYndiZDNIeURkYmJSa1pGeHllTGdIWGs2ZTZzVHNxSkI4dGdSZDNmdlB0SnNkclhqcXdTLW1kSXBVS0swY2tMT2hqMnhQeXR3RF9ha3E0Tk00a2NxejJDUDBvc2MtWFJfNUhJZERJOWFVcUxnaEFrZFJlSHRyc3pTX1hGV0oyTXgtSV9DUEotck1nc1BoeUIxTjJXYVhLQll2Wg?oc=5",
       "date": "Thu, 31 Dec 2026 21:11:08 GMT",
@@ -165,7 +84,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 19,
+      "id": 10,
       "title": "Báo Indonesia bất ngờ nhắc đến hợp đồng của VFF với HLV Kim Sang-sik kèm mức lương",
       "link": "https://thanhnien.vn/bao-indonesia-bat-ngo-nhac-den-hop-dong-cua-vff-voi-hlv-kim-sang-sik-kem-muc-luong-185261231134928366.htm",
       "date": "Thu, 31 Dec 26 14:11:00 +0700",
@@ -174,7 +93,7 @@
       "content": "Trang báo Indonesia quan tâm đến việc Liên đoàn Bóng đá Việt Nam (VFF) sắp gia hạn hợp đồng với HLV Kim Sang-sik, đi kèm nhiều nhận định về chuỗi thành tích đã qua cũng như áp lực đang chờ vị thuyền trưởng người Hàn Quốc."
     },
     {
-      "id": 20,
+      "id": 11,
       "title": "Tiền đạo Việt kiều bất ngờ với sự khắc nghiệt ở V-League",
       "link": "https://vnexpress.net/tien-dao-viet-kieu-bat-ngo-voi-su-khac-nghiet-o-v-league-5162279.html",
       "date": "Thu, 31 Dec 2026 14:01:02 +0700",
@@ -183,13 +102,103 @@
       "content": "Hà Nội- Aymeric Faurand-Tournaire ấn tượng với cường độ tranh chấp, khả năng thích nghi với thời tiết của các cầu thủ V-League và khao khát chơi cho đội tuyển Việt Nam."
     },
     {
-      "id": 21,
-      "title": "Chỉ đá 95 phút, không ghi nổi một bàn, cựu thần đồng MU vẫn bị hét giá 50 triệu euro - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1ZxYzdtRC1jYUF3TmhWX0lQN3laWjR3ZUZBMDVoLTBnWG4tRklJbHJZVjRfWTVIVk5IYnRiNlJrNTNDcGZIanBSWmxRaENIcUN5MkxDaExRWGJHV2JZMGxlaHd6eHFRMm1hQmxoWGF0bmtGa1dJUjBLR3ZtSUZYWkV6Sno4WURINDNldVNYWEJxa1VZc2JRVVpKdkhXdkFROEZXQnZvelI4bXVfRlNoOEY1ZEdjUlI3TkYzQ3V0Q1V1TjdTT2c?oc=5",
-      "date": "Fri, 01 Jan 2027 04:40:00 GMT",
+      "id": 12,
+      "title": "Pochettino tiết lộ kế hoạch chuyển nhượng cầu thủ của MU - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1ViUjV3YUdWN083aGJGUVYtczlGQ2Y0dlBFQ3k2N2luMEZFVVQ4dGhnaXZDSE1WTVY0d0pPcmk2dW8tckV2SGJsUnpuU1NFXzFSWXVTZ0ZDRzM4TzBjZ05MRVNxWUtsamtJcEU0OVhBdzVsX09sQ1pLdUYwUXBlS1BybzF6Y2dLdWl1LVEtZ1B3c09hMkEzMFhHZUJoaE9KdEljTzdiVzHSAa4BQVVfeXFMTjVyTVdsTDVrTHFtaG5ZbHhuLS1JUG1uYnVzMVFzSnk4UXFFTlFKSXpkbW9ZR0I4M0lUS1AxZHM4Vk90a0cyMjdjNG8yTDJ4WXpDY1RLNDJmczBLSWxGckZZMTB2MGoyb3JhNE1SMGxtbTllVW1DRWRUeDRvUHVqc19scldRSEhkZVNSUW53dmlKRFE0NURvdU5pV0NmTHU1T0pmNlBTN3E5R2Foc2t3?oc=5",
+      "date": "Thu, 31 Dec 2026 03:02:52 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 13,
+      "title": "Luis Enrique hé lộ tiêu chí đời tư khi chọn tân binh cho PSG - bongda.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkNjcElVZUNHN0NzUWpXeWRNUlNTdTBXa1RNVjF2Wm53aUwwVkpRd0J2QVVac0FEX1dhV1dLU2dfLW5nQVA0TnFraW9EQWVhU1B5X0FZTDV2M0MwbmoyODMxanBRSlFQWU5zUVEyN3oxbGw4VGQ4c3RRdHdmbDc1aGNiSEVJakRpY0pwbEdxRm1UZ3BJTVRBWWl2UQ?oc=5",
+      "date": "Fri, 01 Jan 2027 15:45:38 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 14,
+      "title": "Sao Việt kiều Pháp ví V.League như Ngoại hạng Anh - Bongda24h",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVZhVjB4QnJuaTdrdVhvODJPR2hfQzJMSnN1N0tSeWVJZUtUSFZTaWRjRUt6Z0xMd3Jya01ZeE40MmVVX3NRSTJHeERUWHZQd190U3AxeXdlNTVkLWhjMDVQdGtDZGltdTB6UkIzbkdDbE8xb3NPRzhVOEp3Nlk4eVlCcGVsRl9QNF91UERRODlxR3VOeVh2M1d2Zkt1TzRuR1c3NFd30gGrAUFVX3lxTE44dWs3dzFXSTFmSGMwSkdna2lHQUhVcVBMdk1GV3gycWRua2VydzFCR0lyV0FMblhUZEZtanlyUjNlRnBsdFpFVmRRakxEM1lzZldtU05qdFVDbTZrUVlKbGJSQ05wd0w0ZHlHTm5BZU1ubnc1T0RiUGpyTlhSWVJEYThkWWhPQnJiRXhrMTJ4UmNZN0E5RmlsUnVvNUdxVTFwc2RNT3hCRGZwcw?oc=5",
+      "date": "Fri, 01 Jan 2027 14:20:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 15,
+      "title": "Vì sao giá cầu thủ ở Ngoại hạng Anh liên tục tăng cao - BÁO SÀI GÒN GIẢI PHÓNG",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXhBOHlQRG9OckJmbERtS0o3RGJUVHpsVkdtUzM4TXdyRXQ3QjJCSmxoQXJCVjY4NVFOMjR2UXYyTHdzM0VTdk9wT3ZPbnBBci1qQTd5ZHZ3MmF1WHRJR0JpblFKZEdRUnJta1hoMTdHUEgwRjdCUXh1TkFDaTJ5YWVFSkh2S0JyUW5qRXJ2VFFrem03WXNKXw?oc=5",
+      "date": "Fri, 01 Jan 2027 12:59:11 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 16,
+      "title": "Tin chuyển nhượng tối 1/1: Bournemouth hét giá 120 triệu bảng cho sao trẻ, Man City đối mặt thêm bài toán chuyển nhượng - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHQwTXFTNkJwUkVWbkQ4RUlBY08wWWc0LWJIN1hnYUd4Q0wtT1VOLWNjVjZ2bXk3U2Y3bmNYN21lbmFjbjJ2ejFpdXRIVmVuNFVVdmxhdWc3R3hGcHFGLWh2TS1VSVFzT3hWZy03YXVxc2lfRzFsLWtTSFl0cktQdV84VTc5ekdmYm5mdzFOM0tOeEE3MXA5RDh2UWdIbXVQNzVuM19TNVF3WTNTWWNzWGUwMXZ2U01JQkRIcE5pRHUxTkNwaDlSelhxa2trQQ?oc=5",
+      "date": "Fri, 01 Jan 2027 10:44:00 GMT",
+      "source": "Google News VN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 17,
+      "title": "Carolina Football Transfer Portal Window Intel & Primer - On3",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEpCczY2dnU2UVNYTnBVOU9hVFI3djNMQktJUmFoZzI5WnBTNlIwR3BvODAydThjMmw1QjVBbTZ5cXQxdVMwT3czekwzWW5qN3dMcS1lMFpST0dlLVYzUzdGRjhhU19QT2t6S3lGUnBmOXpUaXJtWVFQNXEyTFZfU3AtbEhvVTNNclBLOWZDdVg1OS04WXY3YmdCWVJXVC1ReENNSm5QNGhqSjlzaDhR?oc=5",
+      "date": "Fri, 01 Jan 2027 17:29:45 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 18,
+      "title": "Michigan Football S Jordan Young entering the transfer portal - Maize n Brew",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm83OUVMc2QtZHUyRlk0TFlUQll3Um5BSG9GV00xc242Y21KMmhab2JNSUFtZmpIMWlFX1Z6ZTR4Ul9NdHlTMkE3VGhpQUIzVzctUGFaWVBBNUhTTmZsallOalgwYkY2Nms4LXdNSjNGMVZycTVlcjdVMXFVTElFRENwRnhiTEQ1RHNxTVM5VzQ5RnRDaWktQTlZNE9oUkJKbkdvZlhtMFdUZTVmck9wcHlQM3E2S0E?oc=5",
+      "date": "Fri, 01 Jan 2027 17:20:01 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 19,
+      "title": "Florida football transfer tracker | CB Cormani McClain reportedly entering portal - Bradenton Herald",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zSkctOV9jV1dQcHItY1dDb1Z3OURYdGQ3Wl9jaFgyVWFWQ19uYkNsQUd5U1g1Y0xwZHFrT1VNdVZIZnVtMzF1dndTajAzQmlLeEZ2WHpwWGdSdGdSXzZ5b1UtcmE?oc=5",
+      "date": "Fri, 01 Jan 2027 17:18:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 20,
+      "title": "DaShawn Stone, Semaj Turner announce decision to enter transfer portal - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclNBUVpDblQ0N3U3b2RFMTdBSkJpVzB5VWF3QjFBSktFcFBZTTlqUUc1Q2M5R0o5ZUozNmJJa0FyQ283cnNyWktHOW5CV0RpWGJkY2FWdXlLS0Y4V0U4ZkVWb1pOVENpZTBvbU9NU2tvRUppVVRKOWVjSUo3TDV0OXV5cUZzTEoyZVBUeDNIZDZRVXEyX3IwUm02akxvbUw4Z2FF?oc=5",
+      "date": "Fri, 01 Jan 2027 17:14:30 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 21,
+      "title": "Thể thao Việt Nam 2027: Kỳ vọng bứt phá từ SEA Games đến giấc mơ Olympic",
+      "link": "https://vtv.vn/the-thao-viet-nam-2027-ky-vong-but-pha-tu-sea-games-den-giac-mo-olympic-100270101131021416.htm",
+      "date": "Fri, 01 Jan 2027 17:45:00 +07",
+      "source": "VTV TheThao",
+      "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2027/01/01/img-7839-2-2-31222856315508049928145-44320665842407662572803-01835508354444106942629.webp",
+      "content": "VTV.vn - SEA Games 34, Asian Cup 2027 và hành trình giành vé Olympic 2028 đặt ra nhiều kỳ vọng, đồng thời là phép thử cho thể thao Việt Nam."
+    },
+    {
+      "id": 22,
+      "title": "Chu kỳ mới của đội tuyển Việt Nam",
+      "link": "https://thanhnien.vn/chu-ky-moi-cua-doi-tuyen-viet-nam-185270101143938262.htm",
+      "date": "Fri, 01 Jan 27 15:44:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/vietnam-dailoan-2-17944059745411954389043-337-175-1473-2344-crop-17987901236301840103872.jpg",
+      "content": "Để không 'ngợp' ở biển lớn châu Á, đội tuyển Việt Nam phải tự nâng tầm lên đẳng cấp mới trong năm 2027."
     }
   ]
 }
