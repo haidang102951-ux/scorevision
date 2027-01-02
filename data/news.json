@@ -1,27 +1,99 @@
 {
-  "updated_at": "2027-01-02 14:59:43 +0700",
-  "total": 23,
+  "updated_at": "2027-01-02 22:11:27 +0700",
+  "total": 24,
   "items": [
     {
       "id": 1,
+      "title": "Erling Haaland tiết lộ tặng David Beckham áo đấu của Manchester City",
+      "link": "https://vtv.vn/erling-haaland-tiet-lo-tang-david-beckham-ao-dau-cua-manchester-city-100270101115043607.htm",
+      "date": "Sat, 02 Jan 2027 18:20:00 +07",
+      "source": "VTV TheThao",
+      "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2027/01/02/package-media-79364486463394046389501-71950686046298387334165.png",
+      "content": "VTV.vn - Erling Haaland tiết lộ rằng đã tặng cựu danh thủ M.U một chiếc áo đấu của Manchester City. Nhưng món quà lại không được huyền thoại của \"Quỷ đỏ\" đón nhận nồng nhiệt."
+    },
+    {
+      "id": 2,
+      "title": "Tài Lộc bất ngờ tạm chia tay Ninh Bình, gia nhập tân binh V-League Bắc Ninh",
+      "link": "https://thanhnien.vn/tai-loc-bat-ngo-tam-chia-tay-ninh-binh-gia-nhap-tan-binh-v-league-bac-ninh-185270102123157025.htm",
+      "date": "Sat, 02 Jan 27 12:52:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/2/17988675893942055466824288530363592341489461183749a11bd31977866100e48a2e2867722f22-1798867609062113945807-151-0-1009-1639-crop-1798867737000180462665.jpg",
+      "content": "Tiền đạo Nguyễn Tài Lộc vừa bất ngờ chuyển đến khoác áo Bắc Ninh FC theo hợp đồng cho mượn đến hết mùa giải 2027 - 2028. Đây được xem là cơ hội để tuyển thủ Việt Nam tìm lại phong độ sau quãng thời gian gặp khó khăn vì chấn thương."
+    },
+    {
+      "id": 3,
+      "title": "Lập kỷ lục chuyển nhượng ở Việt Nam, Đình Bắc vẫn đứng ngoài top 20 Đông Nam Á - Tạp chí Bóng đá",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTlc3SjU3VUMwRjRZaFVLMUZweEsyYjZYckxuajFQNVVxTnpsaUdEMmtPdTBNZC12YjhJdkVvWEE0cTk2c0oydVh1eFl5QWdPM0U3LVE0ejVmM2JxUDFnZU14U3V3akltNDkzbHp2Ym1qR0lpRUxXbVhuaVZSdS1tVndndnR5a0Y0d3ItTm9nWHJJUVdmQnlValJPSnhTdm5XeW1yWWRHZjJ2bm5FclJpTzBHM1JjaGxDUURyZFFWQ1dyQXhFcjJjY3o0REk?oc=5",
+      "date": "Sat, 02 Jan 2027 09:36:15 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 4,
       "title": "Chuyển nhượng V-League: Tiền đạo ĐT Việt Nam chính thức có bến đỗ mới - VOV.VN",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnBKeVlmSExFVGgzSXVnNVFlajRqRFQwakVuaEFmdThtano5MDlXODBBSFFSdUctOE9MblJSMm5vems0RFpwaF9zMzFFNEx6ZnRrUG8tWkQyVV9aeW9BMU05eWlVdzl2aU5SNzFIYUlNS1g3czdmQUtlZEtGVzh4WS1NdGNzcUF6XzdxS0VYNUhaa2NmbkNDQk1YME9Eak95WXNGZWw5Njd1RWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTJoWVpiRDM3aVY1T1ZpMXV1dTNQRHF6OEFkMjQ2Q1E1eEtRS3RHd1VTa2o3M3hLazc1NS1SSjNaSzJ1MEdiellZOV81aU03djgteldXTGZiT1NYUjBYLVl4M3NKOE1teE1DZDlIekNBcEpya3pYRXoyWUwtcTRJYlJzRVAwODRXbVU5T29EcU81emdGYkNidTdDU0w1TUtlTGlDek1SQ3h5eFVX?oc=5",
       "date": "Sat, 02 Jan 2027 03:01:35 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 2,
-      "title": "CHÍNH THỨC: Arsenal ký hợp đồng với thần đồng được Messi chọn mặt - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdC1SZW9SSTdVMnpNbktJT21Nd3VFb0gwV2xkZUxOa0xJOXl3bjJPTU1RbG8waGk2M2JZZFlucDNmQ2I5a1JCdVpGdjQwcWpKeTlvbHhtSU1FWHhjTnZOWW1tQ3Fua2tCQlNzcmhZM20yUl9sV1Eyc2tER2RlZ0piTy00Y1Z6SzB5aW1ET0JOODIzNzZNQXpmeTRGMkY5X09maWlwX2hmQ3puNjg?oc=5",
-      "date": "Sat, 02 Jan 2027 00:45:00 GMT",
+      "id": 5,
+      "title": "Xuân Son hay không tưởng, Lê Viktor bùng nổ: Đội CAND bất ngờ đánh bại SLNA, hiên ngang vào tứ kết",
+      "link": "https://thanhnien.vn/xuan-son-hay-khong-tuong-le-viktor-bung-no-doi-cand-bat-ngo-danh-bai-slna-hien-ngang-vao-tu-ket-185270102163031691.htm",
+      "date": "Sat, 02 Jan 27 20:06:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/2/edit-17988919858542011252928327755324335781027615204231618cbbe91edc14da7de3d5de9e54e4cde-1798892182956562672119-0-117-1200-2037-crop-17988932010752544010.jpeg",
+      "content": "Vào sân ở hiệp 2, tân binh Nguyễn Xuân Son ghi bàn thắng góp công giúp đội Công an Nhân dân (CAND) đánh bại SLNA 3-1 ở vòng 16 đội Cúp quốc gia diễn ra hôm nay trên sân Vinh."
+    },
+    {
+      "id": 6,
+      "title": "HLV Benitez bất ngờ tái xuất ở Ngoại hạng Anh",
+      "link": "https://vnexpress.net/hlv-benitez-bat-ngo-tai-xuat-o-ngoai-hang-anh-5162875.html",
+      "date": "Sat, 02 Jan 2027 19:20:34 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2027/01/02/benitez-1798892336-8901-1798892365.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7YGh2CvSng9GExw2j3FgmA",
+      "content": "Gần 5 năm sau khi bị Everton sa thải, HLV Rafael Benitez trở lại Ngoại hạng Anh, với nhiệm vụ giúp đội cuối bảng Ipswich Town trụ hạng."
+    },
+    {
+      "id": 7,
+      "title": "Khó tin: Đội có hàng công kém bậc nhất V-League thắng 7-0 ở Cúp quốc gia",
+      "link": "https://thanhnien.vn/kho-tin-doi-co-hang-cong-kem-bac-nhat-v-league-thang-7-0-o-cup-quoc-gia-185270102195047108.htm",
+      "date": "Sat, 02 Jan 27 20:10:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/2/anh-man-hinh-2027-01-02-luc-200105-17988948802981585016032-0-0-1518-2428-crop-1798894922407846383801.png",
+      "content": "Tối 2.1, ở vòng 16 đội Cúp quốc gia 2026-2027, CLB Nam Định giành chiến thắng nhẹ nhàng 3-0 trước Phú Thọ để tiến bước vào tứ kết. Trong khi đó, CLB Bắc Ninh 'vùi dập' đội ĐH Văn Hiến 7 bàn không gỡ."
+    },
+    {
+      "id": 8,
+      "title": "Xuân Son ghi bàn đầu cho Công an Nhân dân",
+      "link": "https://vnexpress.net/xuan-son-ghi-ban-dau-cho-cong-an-nhan-dan-5162878.html",
+      "date": "Sat, 02 Jan 2027 20:07:44 +0700",
+      "source": "VnExpress",
+      "image": "https://vcdn1-thethao.vnecdn.net/2027/01/02/1798895159719-g516778508619769-6183-8193-1798896288.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=bEc_kHNa6deokMi5F09hEg",
+      "content": "Nghệ An- Nguyễn Xuân Son vào sân từ ghế dự bị rồi ghi bàn ấn định chiến thắng 3-1 cho Công an Nhân dân trước SLNA ở vòng 1/8 Cup Quốc gia 2026-2027 tối 2/1."
+    },
+    {
+      "id": 9,
+      "title": "Mourinho descarta salida de Vinicius; detalla lesión de Endrick",
+      "link": "https://www.espn.com/futbol/espana/nota/_/id/17693275/mourinho-descarta-salida-vinicius-real-madrid-endrick",
+      "date": "Sat, 2 Jan 2027 07:15:01 EST",
+      "source": "ESPN Soccer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
+      "content": ""
+    },
+    {
+      "id": 10,
+      "title": "Mourinho: 'Nếu giỏi hơn Vinicius, cậu ấy sẽ được thi đấu' - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXJiZU55eUFCVWNBZ1lIQ2RBcjhSTnhScXNlQWpMM2JHRUJSWmdXQ2J0R2pNMkJpVW8yNmx1RGxPeXhJRzBacWxQdTRRTHlNdm1iZl9zVEViR1l1bW9LYTVOa2F5MVVxZXZWbFhjbUZuWXNReFB1cGlxbDJMZUZfR1pDdWNXbDhrdlRQVV9Wanpvd2wwSHcxWjFYTQ?oc=5",
+      "date": "Sat, 02 Jan 2027 11:22:22 GMT",
       "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Mourinho_2019.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 3,
+      "id": 11,
       "title": "Ngôi sao ghi bàn đẹp nhất World Cup ra quyết định về việc gia nhập MU - Thể Thao 247",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGNYVTljWjNWVHcyWnoxM2VqN1h0RU9pS0VCajkxNFJOOUZiZVVPVUhOaXpRNTU1VDduTTVwY21UcHY4a245MTUzY1VxMEl4empQRzZKWVJ3dnI3ZkVMcWV5ZkllX2hJRHVVV0RxemhHM2RDeHdfR2NNM1Rzd3ZZS09GNHVnUGhvRjZ0alVnbTV5ZXVMaVdFYlVSNFA2dEI5cENMNUpYUGJ3WHJNd3hUZU9R?oc=5",
       "date": "Sat, 02 Jan 2027 04:18:00 GMT",
@@ -30,106 +102,7 @@
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 4,
-      "title": "Tin chuyển nhượng tối 1/1: Bournemouth hét giá 120 triệu bảng cho sao trẻ, Man City đối mặt thêm bài toán chuyển nhượng - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHQwTXFTNkJwUkVWbkQ4RUlBY08wWWc0LWJIN1hnYUd4Q0wtT1VOLWNjVjZ2bXk3U2Y3bmNYN21lbmFjbjJ2ejFpdXRIVmVuNFVVdmxhdWc3R3hGcHFGLWh2TS1VSVFzT3hWZy03YXVxc2lfRzFsLWtTSFl0cktQdV84VTc5ekdmYm5mdzFOM0tOeEE3MXA5RDh2UWdIbXVQNzVuM19TNVF3WTNTWWNzWGUwMXZ2U01JQkRIcE5pRHUxTkNwaDlSelhxa2trQQ?oc=5",
-      "date": "Sat, 02 Jan 2027 04:52:35 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 5,
-      "title": "CHÍNH THỨC: HLV Pochettino chốt số phận 2 công thần MU - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDlwcUFoSHFRMTNCWmg4dXZCeGl6dUpWZEZFd3dkbmhpWmdRZGhPYUp0UGpDNUpwSk52a0FWV20xcHdnT0ZLdXNXN1oyOEl5OGZKQTJMa3EtS0lWd3YybkJfRkFrZFZYNXVOemVUNWY2VU1scUpxV3luMjhTYzFRUHdPbEZUZlJVeFFTSWRka1VmblMxeVlfdFVxemM?oc=5",
-      "date": "Sat, 02 Jan 2027 04:12:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 6,
-      "title": "HLV Kim Sang-sik của năm 2027 và bài toán khó nhất kể từ khi đến Việt Nam",
-      "link": "https://thanhnien.vn/hlv-kim-sang-sik-cua-nam-2027-va-bai-toan-kho-nhat-ke-tu-khi-den-viet-nam-185270101103320073.htm",
-      "date": "Sat, 02 Jan 27 11:41:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/hlv-kim-sang-sik-tra-loi-bao-chi-vao-sang-176944292925477245345-42-0-1382-2560-crop-1798774053712367708450.jpg",
-      "content": "Sau 2 chức vô địch ASEAN Cup liên tiếp, HLV Kim Sang-sik sẽ phải chứng minh năng lực của đội tuyển Việt Nam ở vòng loại World Cup 2030 và Asian Cup 2027, đồng thời thực hiện cuộc chuyển giao thế hệ."
-    },
-    {
-      "id": 7,
-      "title": "Bóng đá Việt Nam bước vào năm 2027 bận rộn",
-      "link": "https://laodong.vn/bong-da/bong-da-viet-nam-buoc-vao-nam-2027-ban-ron-1826441.ldo",
-      "date": "Saturday, 02 January 2027 10:17:32 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
-      "content": ""
-    },
-    {
-      "id": 8,
-      "title": "Đội hình tiêu biểu Đông Nam Á của ASEAN Football: Việt Nam 'áp đảo'",
-      "link": "https://tuoitre.vn/doi-hinh-tieu-bieu-dong-nam-a-cua-asean-football-viet-nam-ap-dao-100270102074849723.htm",
-      "date": "1/2/2027 9:38:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/2/dinh-bac-17971736031611717863216-129-0-1201-2048-crop-1798850833005201563926.jpg",
-      "content": "Ngày 1-1, diễn đàn bóng đá Đông Nam Á ASEAN Football có hơn 700.000 người theo dõi đã công bố đội hình tiêu biểu bóng đá nam khu vực trong năm 2026."
-    },
-    {
-      "id": 9,
-      "title": "Lukaku bất ngờ đổi ý - Znews",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04dXV3UElZeXR5c1ZNakpGWlZZWVYzX2dkRTcxMkJGWEdmZ184cnhZN0Z0ZFNfaVB6Qm9XOVFOZFk1M0lEeGRNSVgxVnc5d0IwRE5wdjNmSFAzdXJFUzZSRDNqb28?oc=5",
-      "date": "Sat, 02 Jan 2027 01:28:03 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 10,
-      "title": "Mbappe và bạn gái diễn viên thách thức vị thế của Ronaldo - Georgina",
-      "link": "https://vnexpress.net/mbappe-va-ban-gai-dien-vien-thach-thuc-vi-the-cua-ronaldo-georgina-5162676.html",
-      "date": "Sat, 02 Jan 2027 07:21:33 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2027/01/01/mbappe-png-1798798065-1333-1798798881.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=q2r-Ab5DHnoHETGESqcP8Q",
-      "content": "Tiền đạo Kylian Mbappe và nữ diễn viên Ester Exposito được truyền thông Tây Ban Nha ví như cặp sao quyền lực mới của làng bóng đá, kế thừa Cristiano Ronaldo và Georgina Rodriguez."
-    },
-    {
-      "id": 11,
-      "title": "Cổ động viên Al-Hilal hô vang tên Messi để gây sức ép với Ronaldo",
-      "link": "https://laodong.vn/the-thao/co-dong-vien-al-hilal-ho-vang-ten-messi-de-gay-suc-ep-voi-ronaldo-1826451.ldo",
-      "date": "Saturday, 02 January 2027 09:57:04 +07:00",
-      "source": "Lao Dong",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
-      "content": ""
-    },
-    {
       "id": 12,
-      "title": "Chuyển nhượng MU 2/1: Biến lớn vụ Bruno Fernandes; Amorim ra tay với sao 50 triệu Bảng - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2pKWUxOcFVqQ2l6Qlo0YzhoYWgtaUxRRGlrM0pnOV9UMmF3bE1FTTc0N2QzaFJsaWpWVFZHQmhUUER2NUFGV2ZRVHRhN05VblRrN28wYmRDSUdDMjdhRVpmRXZlbkhrc21BWE5nLVJORXptMWdVZERpeGZtV2hodUdrMnNCVExVTF9UazdjOGRzQVV0Umd2R3k1VUxMelQtR3FGMVF2WjBMaWczLXV1czdxU0k5NEdBcFFRbHVRTU5NeGZnN1E?oc=5",
-      "date": "Sat, 02 Jan 2027 01:41:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 13,
-      "title": "chuyển nhượng bóng đá ngoại hạng anh mới nhất - Ứng dụng trên Google Play - Tạp chí Văn nghệ quân đội",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDJvTUZVUnhieDZPS1VyOXhNU2hyZDBYcnlQaXVtcV9XaFBnZnNwVm45ZG90ZHNWOUJ3b0FCVTlibzAyWnczOHpIT0FwejkxeWhxTWQ4b0NJVEhYUjJnLVhRWFc5N0x6RW5yVmtZbjBzSnJNX3hRM09la2pnek40X25xcGhTVEVyeW9FUWt0a19pcTg5TWc?oc=5",
-      "date": "Sat, 02 Jan 2027 00:48:16 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 14,
-      "title": "Tin chuyển nhượng hôm nay 1/1: Liverpool đón tiền đạo 4,3 triệu bảng, mở đường cho hai sao trẻ rời Anfield - Thể Thao 247",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN05HbnNmSDNDamtKU19qZmxtNE94V0ZFekVBc3F1VDlqMjBrOTRqMmFfU0M2T0xJYXRaQ0YyRTAwaXBtY0NaS01tNmRCb0hiMTNrZUQ4YmtMMFMzUVhYdVVlbDZBcEI3YW5sUXIxWlJiWklqU3hZd3hxOXoycTJxMjlRdFd5N255QjZTRUs3OTlhRlJ4dTBDUlc1c2JRWWpKelJlc3pmVEFvdHBhNEhnektaUTRjdw?oc=5",
-      "date": "Sat, 02 Jan 2027 00:48:00 GMT",
-      "source": "Google News VN",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
-    },
-    {
-      "id": 15,
       "title": "Lịch thi đấu đội tuyển Việt Nam năm 2027 mới nhất: Hai đơn vị mua bản quyền, phát kênh nào?",
       "link": "https://thanhnien.vn/lich-thi-dau-doi-tuyen-viet-nam-nam-2027-moi-nhat-hai-don-vi-mua-ban-quyen-phat-kenh-nao-185270101172341523.htm",
       "date": "Sat, 02 Jan 27 00:24:00 +0700",
@@ -138,76 +111,112 @@
       "content": "Năm 2027, đội tuyển Việt Nam sẽ chinh chiến ở 2 đấu trường quan trọng là vòng loại thứ hai World Cup 2030 và VCK Asian Cup 2027. Nhiệm vụ trước mắt của thầy trò HLV Kim Sang-sik là bảo vệ vị trí trong tốp 100 FIFA."
     },
     {
-      "id": 16,
-      "title": "Chờ 3 ngôi sao nhập tịch của đội tuyển Việt Nam 'trở lại đường đua'",
-      "link": "https://thanhnien.vn/cho-3-ngoi-sao-nhap-tich-cua-doi-tuyen-viet-nam-tro-lai-duong-dua-185270101133558165.htm",
-      "date": "Fri, 01 Jan 27 13:39:00 +0700",
+      "id": 13,
+      "title": "Bất ngờ hơn 5.500 em nhỏ đăng ký tuyển sinh tại CLB Công An TP.HCM",
+      "link": "https://tuoitre.vn/bat-ngo-hon-5500-em-nho-dang-ky-tuyen-sinh-tai-clb-cong-an-tphcm-100270102123511641.htm",
+      "date": "1/2/2027 2:17:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/2/clb-cong-an-tphcm-1798867901130632128148-173-0-1225-2010-crop-1798868025891748853296.jpg",
+      "content": "Sáng 2-1, Trung tâm Bóng đá trẻ CLB Công An TP.HCM chính thức khai mạc vòng loại đợt tuyển sinh bổ sung năm 2027 tại Trung tâm Thể thao Công An TP.HCM."
+    },
+    {
+      "id": 14,
+      "title": "Chu Ngọc Nguyễn Lực bất ngờ vào 'mắt xanh' trang tuyển trạch quốc tế, được ví như Isco",
+      "link": "https://thanhnien.vn/chu-ngoc-nguyen-luc-bat-ngo-vao-mat-xanh-trang-tuyen-trach-quoc-te-duoc-vi-nhu-isco-185270102135231295.htm",
+      "date": "Sat, 02 Jan 27 14:05:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/tnw-dnkl0844-17987852291231952950684-0-0-1600-2560-crop-1798785324937455421308.jpg",
-      "content": "Xuân Son, Hoàng Hên, Tài Lộc đều góp công giúp đội tuyển Việt Nam bảo vệ thành công chức vô địch ASEAN Cup 2026. Nhưng bước sang giai đoạn cuối năm, cả 3 cùng đối diện bài toán thể trạng và phong độ, trong lúc phía sau, hàng loạt gương mặt khác đang chờ cơ hội."
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/2/anh-man-hinh-2027-01-02-luc-134931-17988726033801706864229-0-0-1460-2336-crop-1798872727024907029870.png",
+      "content": "Chu Ngọc Nguyễn Lực trở thành cầu thủ Việt Nam đầu tiên được Football Talent Scout, trang tuyển trạch bóng đá trẻ uy tín thế giới do Jacek Kulig sáng lập, thực hiện báo cáo chuyên sâu."
+    },
+    {
+      "id": 15,
+      "title": "Vợ sao Ngoại hạng Anh bị đe dọa sau khi chồng rời Everton",
+      "link": "https://tuoitre.vn/vo-sao-ngoai-hang-anh-bi-de-doa-sau-khi-chong-roi-everton-100270102112340818.htm",
+      "date": "1/2/2027 1:45:00 PM",
+      "source": "Tuoi Tre",
+      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/2/calvert-lewin-edit-1798872731398758842189-103-0-1305-2295-crop-1798872798147843703684.jpg",
+      "content": "Ngôi sao của Leeds United - Dominic Calvert-Lewin tiết lộ gia đình anh từng nhận những lời đe dọa nghiêm trọng sau khi tiền đạo này chia tay Everton."
+    },
+    {
+      "id": 16,
+      "title": "Trường ĐH Sư phạm TP.HCM 1-1 Trường ĐH Tân Tạo: Tân binh gây bất ngờ",
+      "link": "https://thanhnien.vn/truong-dh-su-pham-tphcm-vs-truong-dh-tan-tao-giai-ma-tan-binh-185270101111213926.htm",
+      "date": "Sat, 02 Jan 27 13:21:00 +0700",
+      "source": "Thanh Nien",
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/tnw-dh-su-pham-tphcm-nhat-thinh-1798776580742912825430-458-566-1262-2102-crop-1798776688947583581943.jpg",
+      "content": "Chiều 2.1, đội Trường ĐH Tân Tạo, tân binh của giải, gây bất ngờ lớn khi khiến đối thủ mạnh Trường ĐH Sư phạm TP.HCM phải chia điểm với trận hòa tỷ số 1-1, ở nhóm 1 thuộc bảng D vòng loại khu vực TP.HCM, TNSV THACO CUP 2027."
     },
     {
       "id": 17,
-      "title": "Lịch thi đấu và trực tiếp bóng đá Việt Nam hôm nay 2/1 - VOV.VN",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeW16bUZ3MEdXazdlSndjbzBqR1gzNzZMcEVJR2pNUHdUNU9UQkllTExRd09rZWRWRy1ycWFLNFJNSE9GSDBxbU5BXzZlb011LXhlOXQwelFZVlpmZXRNVUJWUmpXQS1oMTJtamxFNkp6Q3RUV2ZFaURrZ29WcFRJUE9HYzlEV2dPbDZ6bldBbUNZVzVyR1BFUw?oc=5",
-      "date": "Sat, 02 Jan 2027 01:00:01 GMT",
+      "title": "Chuyển nhượng MU 2/1: Biến lớn vụ Bruno Fernandes; Amorim ra tay với sao 50 triệu Bảng - Thể Thao 247",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2pKWUxOcFVqQ2l6Qlo0YzhoYWgtaUxRRGlrM0pnOV9UMmF3bE1FTTc0N2QzaFJsaWpWVFZHQmhUUER2NUFGV2ZRVHRhN05VblRrN28wYmRDSUdDMjdhRVpmRXZlbkhrc21BWE5nLVJORXptMWdVZERpeGZtV2hodUdrMnNCVExVTF9UazdjOGRzQVV0Umd2R3k1VUxMelQtR3FGMVF2WjBMaWczLXV1czdxU0k5NEdBcFFRbHVRTU5NeGZnN1E?oc=5",
+      "date": "Sat, 02 Jan 2027 01:41:00 GMT",
+      "source": "Google News VN",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+    },
+    {
+      "id": 18,
+      "title": "Chuyển nhượng V-League mới nhất: CLB CA TP.HCM tăng cường ngoại binh \"mới toanh\" - VOV.VN",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU52YlVmRzJlRi1oY0pfWHNKUW9hNjhPR3Z0S1FzanN1bURheWZTSjBCTnhOM0Fra3I3Qml1U196aTQtNGJ5TUg2NFVxcENkY0ktalo5eGdrYlMwdmxKbW5UZHJGS3k2MEpKLW81X0Y3V08tZ3pkaGNsMnJNd1kzamtwRUIxa2NDYWh3bnFQSW5ueDlYa3RfaVRvRnVoWnR2ZjAwWUM5VG94ZWl2V3JwaVE3THE4dFk?oc=5",
+      "date": "Fri, 01 Jan 2027 04:00:01 GMT",
       "source": "Google News VN",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vietnam_national_football_team_at_2019_AFC_Asian_Cup.jpg",
       "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
-      "id": 18,
-      "title": "Bóng đá Việt Nam lại săn vé World Cup: VFF chọn 'tướng' nào, Roland hay Hoàng Anh Tuấn?",
-      "link": "https://thanhnien.vn/bong-da-viet-nam-lai-san-world-cup-vff-chon-tuong-nao-roland-hay-hoang-anh-tuan-185270101151737902.htm",
-      "date": "Fri, 01 Jan 27 15:35:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/hat-17891119055491166971360-32-0-939-1733-crop-1798792097772790893801.jpeg",
-      "content": "Để trở lại hành trình đua vé World Cup, U.17 Việt Nam sẽ nhắm mục tiêu lọt vào tứ kết U.17 châu Á diễn ra vào tháng 5.2027."
-    },
-    {
       "id": 19,
-      "title": "Báo Indonesia bất ngờ nhắc đến hợp đồng của VFF với HLV Kim Sang-sik kèm mức lương",
-      "link": "https://thanhnien.vn/bao-indonesia-bat-ngo-nhac-den-hop-dong-cua-vff-voi-hlv-kim-sang-sik-kem-muc-luong-185261231134928366.htm",
-      "date": "Thu, 31 Dec 26 14:11:00 +0700",
+      "title": "Ronaldo gặp thử thách lớn ngay đầu năm mới, Messi gây tò mò vì động thái bất ngờ",
+      "link": "https://thanhnien.vn/ronaldo-gap-thu-thach-lon-ngay-dau-nam-moi-messi-mac-ao-la-gay-sot-185270101090333196.htm",
+      "date": "Fri, 01 Jan 27 09:08:00 +0700",
       "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/17909436489591541684032607809825g1860456322087766421165e5b377a838256386345785a6bfd23-17987000138981106370890-63-0-1403-2560-crop-17987001233641910853453.jpg",
-      "content": "Trang báo Indonesia quan tâm đến việc Liên đoàn Bóng đá Việt Nam (VFF) sắp gia hạn hợp đồng với HLV Kim Sang-sik, đi kèm nhiều nhận định về chuỗi thành tích đã qua cũng như áp lực đang chờ vị thuyền trưởng người Hàn Quốc."
+      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/1/ronaldo-1796779052316230573973-211-575-1015-2111-crop-1798768954883450144273.jpg",
+      "content": "Ronaldo sẽ ra sân thi đấu cho Al Nassr trong trận derby Riyadh gặp đại kình địch Al Hilal tại vòng 17 Saudi Pro League lúc 23 giờ 30 ngày 1.1 đầu năm mới. Trong khi đó, Messi gây tò mò khi xuất hiện với trang phục lạ."
     },
     {
       "id": 20,
-      "title": "Tiền đạo Việt kiều bất ngờ với sự khắc nghiệt ở V-League",
-      "link": "https://vnexpress.net/tien-dao-viet-kieu-bat-ngo-voi-su-khac-nghiet-o-v-league-5162279.html",
-      "date": "Thu, 31 Dec 2026 14:01:02 +0700",
-      "source": "VnExpress",
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/1796993470307aa81b787399344398-6284-9578-1798696280.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=zvdPGNGL6kVop9hk21lbyQ",
-      "content": "Hà Nội- Aymeric Faurand-Tournaire ấn tượng với cường độ tranh chấp, khả năng thích nghi với thời tiết của các cầu thủ V-League và khao khát chơi cho đội tuyển Việt Nam."
+      "title": "Indiana football loses reserve QB to transfer portal; what it means at the position - IndyStar",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb2M3bXpheFhKQ3NHeHRJLUltdks1M1M5d3dlcXE5R1RxZlhlTUQ4NzVYUFZlZFM2alJMRWJoOGU3ckZMYWlmRDN5NmZMa0NHQTdIbTNMN2kxbkpLeHR2dzJlOTBOTHd5S3Z0V0FjakE4NzQyUWlSei1ZemtybHFlQkhkNHp0b2FfWEVRckZRTDZzRnZhNk9BMnZPR1EwbnRWd0JteF9qenVLOHFGZVM2bW9VNTlmRG5aemZRWU1NZnN3M3BlVGNVS1lZX2tXVHdxUVlndmhjdEFFLVAtd3RrYWQ1cjViTXkwdUhZ?oc=5",
+      "date": "Sat, 02 Jan 2027 13:25:00 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 21,
-      "title": "Ronaldo 'đen' ngày đầu năm, Al Nassr thất bại trước kình địch",
-      "link": "https://tuoitre.vn/ronaldo-den-ngay-dau-nam-al-nassr-that-bai-truoc-kinh-dich-10027010207225316.htm",
-      "date": "1/2/2027 7:45:00 AM",
-      "source": "Tuoi Tre",
-      "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2027/1/2/capture-17988494014111040369849-0-0-368-703-crop-1798849406575482385045.jpg",
-      "content": "Trong trận đầu tiên của năm 2027, siêu sao 41 tuổi Cristiano Ronaldo đã bị xà ngang từ chối một bàn thắng và bỏ lỡ khá nhiều cơ hội, khiến Al Nassr thất bại 0-1 trước Al Hilal vào đêm 1-1 ở vòng 17 Giải vô địch Saudi Arabia (Saudi Pro League)."
+      "title": "GoldandBlack.com Saturday Simulcast: Purdue football transfer portal preview - On3",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUW95Z1ZGYmpvb2JTY1NUZDBiODctQlVhN0xfbEJGM2FhMEpUVms4ZDVYaDJIRVh3LTVzc0tGVXVvbVFybW5wemR3Mi1IRU5qS1diMUhXOFFUYzgxZUN2Q0xmd3BpWUZsQ2d3Y09FQ2dNYnR2STlzQlYtd2hCU1NGR25SZFRxTVZUcTREZVgzVWVadVpTUE9PbXM2ODkxNmExTlFFWGJOWEdkQXp6Tzc0QmtETEdWTkJqM0tINjFMQWhuQTdUVGc?oc=5",
+      "date": "Sat, 02 Jan 2027 13:00:14 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 22,
-      "title": "CĐV lại hô vang ‘Messi’ để trêu tức Ronaldo trong ngày Al Nassr bại trận đau đớn",
-      "link": "https://thanhnien.vn/cdv-lai-ho-vang-messi-de-treu-tuc-ronaldo-trong-ngay-al-nassr-bai-tran-dau-don-185270102073027527.htm",
-      "date": "Sat, 02 Jan 27 07:39:00 +0700",
-      "source": "Thanh Nien",
-      "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2027/1/2/ronaldo-17988494888902135925604-76-396-775-1732-crop-17988497889782015714163.jpg",
-      "content": "Các CĐV CLB Al Hilal liên tục hô vang 'Messi, Messi' gây áp lực cho Ronaldo trong suốt trận cầu đinh vòng 17 Saudi Pro League. Al Hilal thắng Al Nassr với tỷ số 1-0 ngày 2.1, để bỏ xa đối thủ 6 điểm trong cuộc đua vô địch."
+      "title": "Two more Tennessee football players set to enter transfer portal - On3",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0lfVHJIRlhDN2NwcW9MMUlHSThHYlZ1NFFTUTdSYkN6TFRFWjhDNk1JMVhxbk9YUkxNNF9VWTVucU5qMVhMOEtuS0poX2hubWdnQUo1RHo1SFdqdVlQaExKR3VBVmFZMmhtWGwxNzNrZTM1Z1J1VUhBdHVvbGlLd2RhWUNFbDlPcXdqQ1pVdmdyODBZTWF1WkRUdjVBWlUxRjhlaDdkUmUtV1B0QWt0NnJsR29oZE5XSjZz?oc=5",
+      "date": "Sat, 02 Jan 2027 12:30:08 GMT",
+      "source": "Google News EN",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
     },
     {
       "id": 23,
-      "title": "Pochettino gửi thông điệp đanh thép đến dàn sao MU - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVc3R25PZ09MQUR1bVd1QmlqOTZYX3VCalN5RG5uOWVTRUdPckRKYU5Tak1VWUpVdzdwWUlCOUNuZDZOTDJPWGlPNDNTeWJjaU94VEgwb3l2NHV1SFlJcEQ4VWFORGVrRk00UTJTQW1qNVE1T1g0cUpWc0FxeXMxNlh2RXlUSkdTNkdYdlZn?oc=5",
-      "date": "Sat, 02 Jan 2027 00:30:00 GMT",
-      "source": "Google News VN",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-      "content": "Tổng hợp tin tức đầy đủ, được cập nhật, do Google News lấy từ nhiều nguồn trên toàn thế giới."
+      "title": "Littler 'might not' play in 2027 Premier League",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 02 Jan 2027 07:59:25 GMT",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e442/live/1c426a60-067d-11f2-8230-fbd81835ad29.jpg",
+      "content": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days."
+    },
+    {
+      "id": 24,
+      "title": "Dự đoán kết quả Espanyol vs Barcelona La Liga 2026/2027",
+      "link": "https://laodong.vn/infographic/du-doan-ket-qua-espanyol-vs-barcelona-la-liga-20262027-1826368.ldo",
+      "date": "Saturday, 02 January 2027 14:45:25 +07:00",
+      "source": "Lao Dong",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80",
+      "content": ""
     }
   ]
 }
